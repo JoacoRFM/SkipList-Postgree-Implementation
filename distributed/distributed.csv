@@ -1,0 +1,3001 @@
+strategy,scenario,rep,op,type,source,targets,status,elapsed_ms,simulated_rtt_ms,returned_payload_bytes,result
+region,normal,1,0,write,C,C,ok,4.4703,0,0,
+region,normal,1,1,point,C,C,ok,0.8544,0,32,829324
+region,normal,1,2,write,A,A,ok,3.239,0,0,
+region,normal,1,3,point,C,C,ok,0.7912,0,33,727699
+region,normal,1,4,point,B,B,ok,0.9806,0,32,348955
+region,normal,1,5,global,B,"A,B,C",ok,297.1684,45,36,780500000
+region,normal,1,6,point,A,A,ok,1.1406,0,31,330231
+region,normal,1,7,write,C,C,ok,4.7103,0,0,
+region,normal,1,8,write,C,C,ok,3.1685,0,0,
+region,normal,1,9,write,C,C,ok,4.1012,0,0,
+region,normal,1,10,point,A,A,ok,0.8647,0,32,142931
+region,normal,1,11,write,A,A,ok,2.9774,0,0,
+region,normal,1,12,point,B,B,ok,0.8682,0,31,510981
+region,normal,1,13,write,C,C,ok,4.2308,0,0,
+region,normal,1,14,point,A,A,ok,0.8442,0,32,319480
+region,normal,1,15,write,C,C,ok,4.0012,0,0,
+region,normal,1,16,write,B,B,ok,4.3841,0,0,
+region,normal,1,17,point,B,B,ok,0.8103,0,33,666198
+region,normal,1,18,regional,A,A,ok,84.407,0,12,260085045
+region,normal,1,19,point,A,A,ok,1.0309,0,31,36877
+region,normal,1,20,global,C,"A,B,C",ok,300.4755,65,36,780500000
+region,normal,1,21,global,B,"A,B,C",ok,277.2133,45,36,780500000
+region,normal,1,22,point,A,A,ok,1.2539,0,31,81559
+region,normal,1,23,write,A,A,ok,4.3376,0,0,
+region,normal,1,24,point,A,A,ok,1.4045,0,31,89617
+region,normal,1,25,point,C,C,ok,0.8305,0,32,725916
+region,normal,1,26,point,C,C,ok,0.754,0,32,882989
+region,normal,1,27,regional,C,C,ok,92.4734,0,12,260249832
+region,normal,1,28,write,A,A,ok,4.8711,0,0,
+region,normal,1,29,global,C,"A,B,C",ok,293.1163,65,36,780500000
+region,normal,1,30,regional,C,C,ok,79.0665,0,12,260249832
+region,normal,1,31,write,B,B,ok,3.6671,0,0,
+region,normal,1,32,regional,B,B,ok,88.3683,0,12,260165123
+region,normal,1,33,point,A,A,ok,0.9641,0,32,201971
+region,normal,1,34,point,C,C,ok,0.8635,0,32,766207
+region,normal,1,35,write,A,A,ok,4.3551,0,0,
+region,normal,1,36,point,C,C,ok,1.2923,0,32,721017
+region,normal,1,37,point,A,A,ok,0.7134,0,32,209279
+region,normal,1,38,regional,B,B,ok,83.3711,0,12,260165123
+region,normal,1,39,point,B,B,ok,1.0571,0,32,549166
+region,normal,1,40,point,B,B,ok,0.9871,0,33,539496
+region,normal,1,41,global,B,"A,B,C",ok,289.2843,45,36,780500000
+region,normal,1,42,write,C,C,ok,3.4424,0,0,
+region,normal,1,43,point,C,C,ok,0.7923,0,32,892772
+region,normal,1,44,point,C,C,ok,0.6841,0,32,801177
+region,normal,1,45,point,B,B,ok,1.3892,0,32,518752
+region,normal,1,46,write,A,A,ok,4.99,0,0,
+region,normal,1,47,point,B,B,ok,0.7818,0,32,588516
+region,normal,1,48,global,B,"A,B,C",ok,339.0596,45,36,780500000
+region,normal,1,49,write,C,C,ok,4.5963,0,0,
+region,normal,1,50,point,B,B,ok,0.8443,0,32,458626
+region,normal,1,51,point,C,C,ok,0.7523,0,32,779674
+region,normal,1,52,global,C,"A,B,C",ok,323.1782,65,36,780500000
+region,normal,1,53,write,B,B,ok,5.1173,0,0,
+region,normal,1,54,point,C,C,ok,0.9054,0,31,710319
+region,normal,1,55,point,B,B,ok,0.8566,0,32,426407
+region,normal,1,56,regional,C,C,ok,94.6922,0,12,260249832
+region,normal,1,57,write,B,B,ok,3.8463,0,0,
+region,normal,1,58,point,B,B,ok,0.8581,0,32,433244
+region,normal,1,59,regional,A,A,ok,82.1603,0,12,260085045
+region,normal,1,60,point,C,C,ok,1.0438,0,32,944049
+region,normal,1,61,point,B,B,ok,0.8017,0,32,576806
+region,normal,1,62,write,B,B,ok,4.4816,0,0,
+region,normal,1,63,point,C,C,ok,0.6345,0,32,966785
+region,normal,1,64,write,C,C,ok,2.9212,0,0,
+region,normal,1,65,write,A,A,ok,4.3347,0,0,
+region,normal,1,66,point,A,A,ok,0.9153,0,31,34662
+region,normal,1,67,point,C,C,ok,0.722,0,32,991422
+region,normal,1,68,point,B,B,ok,0.6276,0,32,629775
+region,normal,1,69,point,C,C,ok,0.564,0,33,819195
+region,normal,1,70,point,B,B,ok,0.554,0,32,416327
+region,normal,1,71,write,B,B,ok,4.2052,0,0,
+region,normal,1,72,point,B,B,ok,0.655,0,32,606167
+region,normal,1,73,point,A,A,ok,0.7779,0,32,243986
+region,normal,1,74,point,B,B,ok,0.6024,0,32,441139
+region,normal,1,75,point,B,B,ok,0.5722,0,32,547915
+region,normal,1,76,write,B,B,ok,4.0693,0,0,
+region,normal,1,77,global,B,"A,B,C",ok,299.6886,45,36,780500000
+region,normal,1,78,point,B,B,ok,0.8586,0,32,516269
+region,normal,1,79,point,B,B,ok,0.6789,0,32,574147
+region,normal,1,80,point,C,C,ok,0.7808,0,32,937827
+region,normal,1,81,point,C,C,ok,0.7428,0,32,865129
+region,normal,1,82,write,B,B,ok,3.4437,0,0,
+region,normal,1,83,regional,A,A,ok,99.4616,0,12,260085045
+region,normal,1,84,write,C,C,ok,4.7574,0,0,
+region,normal,1,85,point,A,A,ok,0.9778,0,32,226372
+region,normal,1,86,point,B,B,ok,0.6427,0,32,382923
+region,normal,1,87,regional,C,C,ok,89.9672,0,12,260249832
+region,normal,1,88,global,A,"A,B,C",ok,320.6074,60,36,780500000
+region,normal,1,89,point,A,A,ok,1.0619,0,31,26429
+region,normal,1,90,write,C,C,ok,4.453,0,0,
+region,normal,1,91,write,C,C,ok,2.9359,0,0,
+region,normal,1,92,write,C,C,ok,4.1536,0,0,
+region,normal,1,93,point,A,A,ok,0.9579,0,31,22060
+region,normal,1,94,point,C,C,ok,0.6132,0,32,959268
+region,normal,1,95,write,C,C,ok,3.0148,0,0,
+region,normal,1,96,point,A,A,ok,0.6621,0,31,87630
+region,normal,1,97,global,A,"A,B,C",ok,305.5124,60,36,780500000
+region,normal,1,98,write,B,B,ok,4.3586,0,0,
+region,normal,1,99,regional,C,C,ok,80.4047,0,12,260249832
+region,normal,2,0,regional,A,A,ok,89.9111,0,12,260085045
+region,normal,2,1,point,C,C,ok,1.0081,0,32,858228
+region,normal,2,2,regional,C,C,ok,89.1404,0,12,260249832
+region,normal,2,3,point,B,B,ok,0.8886,0,33,637193
+region,normal,2,4,point,B,B,ok,0.628,0,32,567442
+region,normal,2,5,point,C,C,ok,0.65,0,32,925558
+region,normal,2,6,write,B,B,ok,3.7176,0,0,
+region,normal,2,7,point,B,B,ok,0.7961,0,32,492331
+region,normal,2,8,global,B,"A,B,C",ok,270.8405,45,36,780500000
+region,normal,2,9,point,B,B,ok,0.8882,0,32,611935
+region,normal,2,10,write,B,B,ok,4.3829,0,0,
+region,normal,2,11,point,A,A,ok,0.6802,0,32,175148
+region,normal,2,12,point,C,C,ok,0.5941,0,32,924223
+region,normal,2,13,write,A,A,ok,2.945,0,0,
+region,normal,2,14,write,C,C,ok,4.185,0,0,
+region,normal,2,15,point,B,B,ok,0.7039,0,32,337347
+region,normal,2,16,write,C,C,ok,3.0777,0,0,
+region,normal,2,17,write,C,C,ok,3.9131,0,0,
+region,normal,2,18,write,A,A,ok,3.1401,0,0,
+region,normal,2,19,point,C,C,ok,0.6168,0,33,825091
+region,normal,2,20,global,B,"A,B,C",ok,263.1249,45,36,780500000
+region,normal,2,21,point,C,C,ok,0.7525,0,32,976437
+region,normal,2,22,write,A,A,ok,3.4382,0,0,
+region,normal,2,23,point,B,B,ok,0.6645,0,32,621110
+region,normal,2,24,point,B,B,ok,0.6889,0,32,435388
+region,normal,2,25,global,B,"A,B,C",ok,251.7513,45,36,780500000
+region,normal,2,26,write,C,C,ok,5.1836,0,0,
+region,normal,2,27,write,A,A,ok,3.2624,0,0,
+region,normal,2,28,point,A,A,ok,0.6093,0,31,100779
+region,normal,2,29,point,C,C,ok,0.6083,0,32,956434
+region,normal,2,30,point,C,C,ok,0.55,0,32,676402
+region,normal,2,31,point,C,C,ok,0.5465,0,32,906046
+region,normal,2,32,point,C,C,ok,0.5436,0,33,765596
+region,normal,2,33,write,C,C,ok,3.8773,0,0,
+region,normal,2,34,point,C,C,ok,0.6075,0,32,969352
+region,normal,2,35,regional,A,A,ok,83.0166,0,12,260085045
+region,normal,2,36,write,A,A,ok,3.4476,0,0,
+region,normal,2,37,global,A,"A,B,C",ok,261.5214,60,36,780500000
+region,normal,2,38,point,B,B,ok,0.8117,0,32,438661
+region,normal,2,39,point,A,A,ok,0.7673,0,32,312261
+region,normal,2,40,point,A,A,ok,0.606,0,33,153999
+region,normal,2,41,global,C,"A,B,C",ok,273.2607,65,36,780500000
+region,normal,2,42,regional,B,B,ok,88.3019,0,12,260165123
+region,normal,2,43,point,B,B,ok,0.7623,0,32,414782
+region,normal,2,44,point,C,C,ok,0.6815,0,32,967624
+region,normal,2,45,write,A,A,ok,4.3692,0,0,
+region,normal,2,46,point,B,B,ok,0.6828,0,32,601634
+region,normal,2,47,point,B,B,ok,0.5943,0,32,484364
+region,normal,2,48,write,C,C,ok,3.068,0,0,
+region,normal,2,49,write,A,A,ok,3.9781,0,0,
+region,normal,2,50,point,B,B,ok,0.6415,0,32,643545
+region,normal,2,51,point,C,C,ok,0.6052,0,32,708925
+region,normal,2,52,regional,B,B,ok,79.5885,0,12,260165123
+region,normal,2,53,global,C,"A,B,C",ok,271.6006,65,36,780500000
+region,normal,2,54,global,A,"A,B,C",ok,269.43,60,36,780500000
+region,normal,2,55,point,C,C,ok,0.769,0,31,990427
+region,normal,2,56,point,B,B,ok,0.7192,0,31,610712
+region,normal,2,57,regional,A,A,ok,81.3212,0,12,260085045
+region,normal,2,58,point,B,B,ok,0.7874,0,32,608647
+region,normal,2,59,write,C,C,ok,4.7475,0,0,
+region,normal,2,60,point,C,C,ok,0.6472,0,32,848543
+region,normal,2,61,write,A,A,ok,3.0203,0,0,
+region,normal,2,62,regional,C,C,ok,97.4676,0,12,260249832
+region,normal,2,63,write,C,C,ok,5.2279,0,0,
+region,normal,2,64,write,B,B,ok,3.3951,0,0,
+region,normal,2,65,write,B,B,ok,4.0151,0,0,
+region,normal,2,66,global,C,"A,B,C",ok,287.7465,65,36,780500000
+region,normal,2,67,point,B,B,ok,0.8432,0,32,337473
+region,normal,2,68,write,B,B,ok,3.1768,0,0,
+region,normal,2,69,regional,C,C,ok,78.2179,0,12,260249832
+region,normal,2,70,point,C,C,ok,0.8775,0,32,811937
+region,normal,2,71,point,B,B,ok,0.6765,0,32,593525
+region,normal,2,72,global,A,"A,B,C",ok,280.2741,60,36,780500000
+region,normal,2,73,write,A,A,ok,4.1966,0,0,
+region,normal,2,74,point,A,A,ok,0.7927,0,32,233783
+region,normal,2,75,write,B,B,ok,4.644,0,0,
+region,normal,2,76,point,A,A,ok,0.8395,0,31,68311
+region,normal,2,77,write,B,B,ok,3.4649,0,0,
+region,normal,2,78,write,C,C,ok,4.2143,0,0,
+region,normal,2,79,regional,A,A,ok,85.5176,0,12,260085045
+region,normal,2,80,point,B,B,ok,0.8257,0,32,545383
+region,normal,2,81,write,B,B,ok,3.2536,0,0,
+region,normal,2,82,point,B,B,ok,0.6836,0,32,656567
+region,normal,2,83,point,C,C,ok,0.6502,0,32,754656
+region,normal,2,84,point,A,A,ok,0.6311,0,31,64083
+region,normal,2,85,point,A,A,ok,0.6523,0,32,177758
+region,normal,2,86,point,C,C,ok,0.6829,0,32,893834
+region,normal,2,87,point,C,C,ok,0.6318,0,32,989041
+region,normal,2,88,write,A,A,ok,4.2885,0,0,
+region,normal,2,89,write,C,C,ok,5.0783,0,0,
+region,normal,2,90,global,C,"A,B,C",ok,280.0382,65,36,780500000
+region,normal,2,91,point,A,A,ok,0.8628,0,32,222673
+region,normal,2,92,point,A,A,ok,0.5888,0,32,275512
+region,normal,2,93,regional,A,A,ok,84.6963,0,12,260085045
+region,normal,2,94,write,C,C,ok,3.4692,0,0,
+region,normal,2,95,point,A,A,ok,0.6653,0,30,240010
+region,normal,2,96,point,B,B,ok,0.684,0,32,389713
+region,normal,2,97,point,A,A,ok,0.6253,0,32,163551
+region,normal,2,98,write,B,B,ok,3.9588,0,0,
+region,normal,2,99,point,B,B,ok,0.5908,0,32,569248
+region,normal,3,0,point,C,C,ok,0.6412,0,32,679388
+region,normal,3,1,point,A,A,ok,0.6257,0,31,150843
+region,normal,3,2,global,B,"A,B,C",ok,265.4588,45,36,780500000
+region,normal,3,3,point,B,B,ok,0.7859,0,32,637738
+region,normal,3,4,point,C,C,ok,0.6809,0,32,728400
+region,normal,3,5,write,B,B,ok,4.1736,0,0,
+region,normal,3,6,point,B,B,ok,0.6085,0,32,438125
+region,normal,3,7,write,C,C,ok,3.1051,0,0,
+region,normal,3,8,write,B,B,ok,4.1413,0,0,
+region,normal,3,9,regional,A,A,ok,84.3381,0,12,260085045
+region,normal,3,10,point,C,C,ok,0.8261,0,32,746216
+region,normal,3,11,write,C,C,ok,4.2043,0,0,
+region,normal,3,12,global,B,"A,B,C",ok,249.7821,45,36,780500000
+region,normal,3,13,point,B,B,ok,0.8421,0,31,430853
+region,normal,3,14,write,B,B,ok,4.4629,0,0,
+region,normal,3,15,regional,B,B,ok,83.0784,0,12,260165123
+region,normal,3,16,point,B,B,ok,0.9217,0,32,536209
+region,normal,3,17,point,B,B,ok,0.9603,0,32,481541
+region,normal,3,18,write,A,A,ok,3.2208,0,0,
+region,normal,3,19,point,A,A,ok,0.642,0,32,122947
+region,normal,3,20,write,C,C,ok,3.9528,0,0,
+region,normal,3,21,regional,B,B,ok,80.5985,0,12,260165123
+region,normal,3,22,point,C,C,ok,0.7752,0,32,904802
+region,normal,3,23,regional,C,C,ok,83.8258,0,12,260249832
+region,normal,3,24,point,A,A,ok,1.0327,0,30,6880
+region,normal,3,25,point,B,B,ok,0.6489,0,32,340597
+region,normal,3,26,point,A,A,ok,0.5628,0,32,215684
+region,normal,3,27,point,A,A,ok,0.5829,0,32,165917
+region,normal,3,28,regional,B,B,ok,81.166,0,12,260165123
+region,normal,3,29,point,B,B,ok,0.8072,0,32,367343
+region,normal,3,30,write,A,A,ok,4.4052,0,0,
+region,normal,3,31,point,A,A,ok,0.639,0,32,122342
+region,normal,3,32,global,C,"A,B,C",ok,268.2381,65,36,780500000
+region,normal,3,33,write,A,A,ok,4.6674,0,0,
+region,normal,3,34,write,B,B,ok,3.1526,0,0,
+region,normal,3,35,write,A,A,ok,3.9855,0,0,
+region,normal,3,36,write,B,B,ok,4.0872,0,0,
+region,normal,3,37,point,C,C,ok,0.7719,0,32,678175
+region,normal,3,38,point,B,B,ok,0.6211,0,33,418498
+region,normal,3,39,point,C,C,ok,0.6314,0,32,959368
+region,normal,3,40,write,A,A,ok,3.1289,0,0,
+region,normal,3,41,point,C,C,ok,0.6046,0,32,908163
+region,normal,3,42,regional,C,C,ok,81.589,0,12,260249832
+region,normal,3,43,global,C,"A,B,C",ok,288.1745,65,36,780500000
+region,normal,3,44,point,C,C,ok,0.7926,0,32,911400
+region,normal,3,45,regional,B,B,ok,90.1336,0,12,260165123
+region,normal,3,46,global,A,"A,B,C",ok,310.0231,60,36,780500000
+region,normal,3,47,point,B,B,ok,0.9544,0,33,335696
+region,normal,3,48,regional,C,C,ok,81.2938,0,12,260249832
+region,normal,3,49,point,B,B,ok,0.8746,0,32,565181
+region,normal,3,50,point,A,A,ok,0.7739,0,32,309262
+region,normal,3,51,write,C,C,ok,4.2872,0,0,
+region,normal,3,52,write,B,B,ok,4.2842,0,0,
+region,normal,3,53,global,B,"A,B,C",ok,290.6332,45,36,780500000
+region,normal,3,54,point,B,B,ok,0.8566,0,32,383785
+region,normal,3,55,point,B,B,ok,0.6745,0,32,526626
+region,normal,3,56,regional,B,B,ok,96.6692,0,12,260165123
+region,normal,3,57,point,C,C,ok,0.9024,0,32,872878
+region,normal,3,58,point,B,B,ok,0.7479,0,32,420895
+region,normal,3,59,write,C,C,ok,4.6197,0,0,
+region,normal,3,60,point,A,A,ok,0.7615,0,32,258528
+region,normal,3,61,point,C,C,ok,0.6537,0,32,943241
+region,normal,3,62,point,B,B,ok,0.6855,0,32,395318
+region,normal,3,63,write,A,A,ok,3.4795,0,0,
+region,normal,3,64,point,A,A,ok,0.6603,0,31,170288
+region,normal,3,65,point,C,C,ok,0.6634,0,32,807177
+region,normal,3,66,global,C,"A,B,C",ok,307.8628,65,36,780500000
+region,normal,3,67,write,B,B,ok,4.925,0,0,
+region,normal,3,68,point,C,C,ok,0.7461,0,32,928710
+region,normal,3,69,point,A,A,ok,1.0734,0,30,7033
+region,normal,3,70,write,B,B,ok,3.2086,0,0,
+region,normal,3,71,point,A,A,ok,0.659,0,32,243701
+region,normal,3,72,point,A,A,ok,0.6593,0,32,202472
+region,normal,3,73,write,C,C,ok,4.4437,0,0,
+region,normal,3,74,write,B,B,ok,3.3755,0,0,
+region,normal,3,75,regional,B,B,ok,91.3891,0,12,260165123
+region,normal,3,76,global,A,"A,B,C",ok,311.2835,60,36,780500000
+region,normal,3,77,write,B,B,ok,4.5471,0,0,
+region,normal,3,78,write,A,A,ok,4.4896,0,0,
+region,normal,3,79,write,C,C,ok,3.6039,0,0,
+region,normal,3,80,point,C,C,ok,0.6309,0,32,781452
+region,normal,3,81,point,B,B,ok,0.7071,0,32,555152
+region,normal,3,82,point,B,B,ok,0.6277,0,32,411857
+region,normal,3,83,write,C,C,ok,4.3696,0,0,
+region,normal,3,84,write,B,B,ok,3.2846,0,0,
+region,normal,3,85,point,C,C,ok,0.6804,0,31,920675
+region,normal,3,86,point,C,C,ok,0.6254,0,32,823255
+region,normal,3,87,point,A,A,ok,0.6378,0,31,210135
+region,normal,3,88,write,B,B,ok,4.2092,0,0,
+region,normal,3,89,point,A,A,ok,0.7241,0,32,327974
+region,normal,3,90,global,C,"A,B,C",ok,304.6952,65,36,780500000
+region,normal,3,91,write,B,B,ok,4.9875,0,0,
+region,normal,3,92,global,A,"A,B,C",ok,307.6368,60,36,780500000
+region,normal,3,93,point,C,C,ok,0.9408,0,32,991309
+region,normal,3,94,write,B,B,ok,4.6731,0,0,
+region,normal,3,95,point,A,A,ok,0.7323,0,31,64147
+region,normal,3,96,point,A,A,ok,0.6304,0,31,310240
+region,normal,3,97,point,B,B,ok,0.6603,0,33,452793
+region,normal,3,98,write,B,B,ok,3.0834,0,0,
+region,normal,3,99,point,C,C,ok,0.7083,0,32,988786
+region,normal,4,0,point,A,A,ok,0.7563,0,32,153429
+region,normal,4,1,point,B,B,ok,0.6595,0,32,598317
+region,normal,4,2,write,C,C,ok,4.3827,0,0,
+region,normal,4,3,point,C,C,ok,0.8515,0,33,914890
+region,normal,4,4,point,A,A,ok,0.9507,0,31,11137
+region,normal,4,5,regional,B,B,ok,87.6055,0,12,260165123
+region,normal,4,6,point,A,A,ok,0.8774,0,31,300310
+region,normal,4,7,write,C,C,ok,3.5538,0,0,
+region,normal,4,8,point,C,C,ok,0.6393,0,31,770718
+region,normal,4,9,write,B,B,ok,4.4327,0,0,
+region,normal,4,10,point,B,B,ok,0.6892,0,32,569801
+region,normal,4,11,write,C,C,ok,4.6804,0,0,
+region,normal,4,12,global,A,"A,B,C",ok,330.689,60,36,780500000
+region,normal,4,13,point,A,A,ok,1.081,0,32,129866
+region,normal,4,14,global,C,"A,B,C",ok,326.3648,65,36,780500000
+region,normal,4,15,point,B,B,ok,0.9038,0,32,641382
+region,normal,4,16,point,A,A,ok,0.8084,0,32,111809
+region,normal,4,17,regional,A,A,ok,96.8626,0,12,260085045
+region,normal,4,18,point,C,C,ok,0.9606,0,32,827704
+region,normal,4,19,point,B,B,ok,0.728,0,31,460351
+region,normal,4,20,point,C,C,ok,0.6703,0,32,707020
+region,normal,4,21,point,A,A,ok,0.7052,0,31,83046
+region,normal,4,22,write,A,A,ok,3.3198,0,0,
+region,normal,4,23,write,B,B,ok,5.0954,0,0,
+region,normal,4,24,point,C,C,ok,0.7444,0,32,974182
+region,normal,4,25,point,B,B,ok,0.7147,0,32,659985
+region,normal,4,26,point,C,C,ok,0.6299,0,32,735856
+region,normal,4,27,global,C,"A,B,C",ok,311.4655,65,36,780500000
+region,normal,4,28,write,B,B,ok,4.8317,0,0,
+region,normal,4,29,point,B,B,ok,0.8446,0,32,422548
+region,normal,4,30,point,B,B,ok,0.7292,0,32,371128
+region,normal,4,31,regional,A,A,ok,86.4608,0,12,260085045
+region,normal,4,32,write,B,B,ok,3.692,0,0,
+region,normal,4,33,point,B,B,ok,0.6803,0,32,474858
+region,normal,4,34,write,A,A,ok,4.483,0,0,
+region,normal,4,35,write,A,A,ok,3.2338,0,0,
+region,normal,4,36,global,B,"A,B,C",ok,288.5238,45,36,780500000
+region,normal,4,37,point,C,C,ok,0.9751,0,32,918755
+region,normal,4,38,point,B,B,ok,0.7897,0,32,532241
+region,normal,4,39,point,C,C,ok,0.706,0,32,910193
+region,normal,4,40,point,B,B,ok,0.6526,0,32,447232
+region,normal,4,41,point,B,B,ok,0.66,0,32,347973
+region,normal,4,42,write,A,A,ok,5.1745,0,0,
+region,normal,4,43,point,C,C,ok,0.7653,0,32,733256
+region,normal,4,44,write,C,C,ok,4.2955,0,0,
+region,normal,4,45,point,C,C,ok,0.7651,0,32,748354
+region,normal,4,46,point,C,C,ok,0.6671,0,32,972334
+region,normal,4,47,point,C,C,ok,0.5911,0,32,807150
+region,normal,4,48,point,B,B,ok,0.6453,0,32,372267
+region,normal,4,49,point,A,A,ok,0.6734,0,32,253049
+region,normal,4,50,point,C,C,ok,0.6272,0,33,937099
+region,normal,4,51,point,A,A,ok,0.5696,0,32,310794
+region,normal,4,52,write,C,C,ok,3.1177,0,0,
+region,normal,4,53,point,C,C,ok,0.6288,0,32,873631
+region,normal,4,54,regional,C,C,ok,83.9468,0,12,260249832
+region,normal,4,55,point,A,A,ok,0.8432,0,31,240712
+region,normal,4,56,point,C,C,ok,0.7147,0,32,884156
+region,normal,4,57,regional,B,B,ok,79.18,0,12,260165123
+region,normal,4,58,write,B,B,ok,3.6308,0,0,
+region,normal,4,59,write,B,B,ok,4.32,0,0,
+region,normal,4,60,global,C,"A,B,C",ok,315.2024,65,36,780500000
+region,normal,4,61,point,B,B,ok,0.8491,0,32,629878
+region,normal,4,62,point,B,B,ok,0.6649,0,32,493783
+region,normal,4,63,write,C,C,ok,3.7518,0,0,
+region,normal,4,64,global,A,"A,B,C",ok,311.9985,60,36,780500000
+region,normal,4,65,regional,C,C,ok,102.543,0,12,260249832
+region,normal,4,66,write,B,B,ok,4.8887,0,0,
+region,normal,4,67,point,C,C,ok,0.8713,0,33,992591
+region,normal,4,68,point,A,A,ok,0.6877,0,31,77841
+region,normal,4,69,write,A,A,ok,3.601,0,0,
+region,normal,4,70,point,B,B,ok,0.7736,0,32,638152
+region,normal,4,71,write,B,B,ok,4.5705,0,0,
+region,normal,4,72,regional,B,B,ok,101.7763,0,12,260165123
+region,normal,4,73,write,C,C,ok,4.8111,0,0,
+region,normal,4,74,point,C,C,ok,0.7259,0,32,781457
+region,normal,4,75,regional,B,B,ok,81.5227,0,12,260165123
+region,normal,4,76,write,A,A,ok,5.3001,0,0,
+region,normal,4,77,write,C,C,ok,4.6423,0,0,
+region,normal,4,78,regional,C,C,ok,90.2972,0,12,260249832
+region,normal,4,79,point,A,A,ok,1.016,0,32,244056
+region,normal,4,80,global,A,"A,B,C",ok,323.3565,60,36,780500000
+region,normal,4,81,regional,B,B,ok,83.1312,0,12,260165123
+region,normal,4,82,global,A,"A,B,C",ok,314.1738,60,36,780500000
+region,normal,4,83,point,B,B,ok,0.952,0,32,454665
+region,normal,4,84,point,B,B,ok,0.6889,0,32,657489
+region,normal,4,85,write,B,B,ok,4.4832,0,0,
+region,normal,4,86,write,B,B,ok,3.4216,0,0,
+region,normal,4,87,global,B,"A,B,C",ok,296.0909,45,36,780500000
+region,normal,4,88,point,B,B,ok,0.8906,0,33,551898
+region,normal,4,89,point,C,C,ok,0.7325,0,33,892597
+region,normal,4,90,point,B,B,ok,0.6657,0,33,516792
+region,normal,4,91,write,B,B,ok,3.3758,0,0,
+region,normal,4,92,write,A,A,ok,4.4144,0,0,
+region,normal,4,93,write,B,B,ok,4.3712,0,0,
+region,normal,4,94,point,C,C,ok,0.7817,0,32,983072
+region,normal,4,95,point,B,B,ok,0.634,0,32,571083
+region,normal,4,96,global,C,"A,B,C",ok,310.9929,65,36,780500000
+region,normal,4,97,write,A,A,ok,3.6617,0,0,
+region,normal,4,98,write,A,A,ok,4.6404,0,0,
+region,normal,4,99,write,A,A,ok,3.4291,0,0,
+region,normal,5,0,regional,A,A,ok,97.3146,0,12,260085045
+region,normal,5,1,write,A,A,ok,10.1422,0,0,
+region,normal,5,2,write,C,C,ok,3.5946,0,0,
+region,normal,5,3,global,C,"A,B,C",ok,344.9436,65,36,780500000
+region,normal,5,4,global,A,"A,B,C",ok,326.9681,60,36,780500000
+region,normal,5,5,point,A,A,ok,0.8545,0,31,160985
+region,normal,5,6,point,B,B,ok,0.6916,0,31,480211
+region,normal,5,7,point,C,C,ok,0.6429,0,32,822379
+region,normal,5,8,write,B,B,ok,4.1,0,0,
+region,normal,5,9,write,C,C,ok,4.5036,0,0,
+region,normal,5,10,global,B,"A,B,C",ok,295.0398,45,36,780500000
+region,normal,5,11,point,A,A,ok,0.8927,0,31,130821
+region,normal,5,12,point,B,B,ok,0.7094,0,32,338829
+region,normal,5,13,point,C,C,ok,0.6466,0,32,694233
+region,normal,5,14,write,C,C,ok,3.5184,0,0,
+region,normal,5,15,point,A,A,ok,0.692,0,32,241146
+region,normal,5,16,write,C,C,ok,4.3301,0,0,
+region,normal,5,17,point,B,B,ok,0.7229,0,32,449281
+region,normal,5,18,write,C,C,ok,3.2188,0,0,
+region,normal,5,19,write,B,B,ok,4.2786,0,0,
+region,normal,5,20,point,B,B,ok,0.7124,0,33,451792
+region,normal,5,21,regional,A,A,ok,93.5355,0,12,260085045
+region,normal,5,22,regional,C,C,ok,87.0831,0,12,260249832
+region,normal,5,23,global,C,"A,B,C",ok,327.6887,65,36,780500000
+region,normal,5,24,write,C,C,ok,3.7122,0,0,
+region,normal,5,25,write,B,B,ok,4.5242,0,0,
+region,normal,5,26,point,C,C,ok,0.7548,0,31,770878
+region,normal,5,27,point,C,C,ok,0.6315,0,32,803277
+region,normal,5,28,point,A,A,ok,0.6838,0,32,219357
+region,normal,5,29,write,C,C,ok,3.2332,0,0,
+region,normal,5,30,write,B,B,ok,4.2489,0,0,
+region,normal,5,31,point,A,A,ok,0.8605,0,31,46188
+region,normal,5,32,regional,A,A,ok,96.8736,0,12,260085045
+region,normal,5,33,write,C,C,ok,3.9005,0,0,
+region,normal,5,34,point,B,B,ok,0.7883,0,32,482973
+region,normal,5,35,point,A,A,ok,0.7411,0,32,266580
+region,normal,5,36,point,A,A,ok,1.5231,0,30,2273
+region,normal,5,37,point,C,C,ok,0.7062,0,32,973668
+region,normal,5,38,point,B,B,ok,0.7336,0,32,633589
+region,normal,5,39,write,B,B,ok,4.4156,0,0,
+region,normal,5,40,point,A,A,ok,0.7856,0,32,184736
+region,normal,5,41,point,A,A,ok,0.9023,0,30,10705
+region,normal,5,42,write,B,B,ok,4.5728,0,0,
+region,normal,5,43,write,C,C,ok,4.5742,0,0,
+region,normal,5,44,point,B,B,ok,0.7883,0,32,493327
+region,normal,5,45,regional,A,A,ok,92.2763,0,12,260085045
+region,normal,5,46,write,B,B,ok,3.6982,0,0,
+region,normal,5,47,point,B,B,ok,0.6715,0,32,532709
+region,normal,5,48,point,A,A,ok,0.6686,0,31,63459
+region,normal,5,49,point,A,A,ok,0.6304,0,32,261764
+region,normal,5,50,point,A,A,ok,0.6533,0,32,311979
+region,normal,5,51,point,B,B,ok,0.6479,0,32,653401
+region,normal,5,52,global,A,"A,B,C",ok,293.7926,60,36,780500000
+region,normal,5,53,point,C,C,ok,0.8626,0,32,746747
+region,normal,5,54,write,A,A,ok,4.9264,0,0,
+region,normal,5,55,point,B,B,ok,0.7887,0,31,400430
+region,normal,5,56,point,A,A,ok,0.7498,0,32,143542
+region,normal,5,57,point,A,A,ok,0.8318,0,30,8154
+region,normal,5,58,point,A,A,ok,0.6355,0,32,258372
+region,normal,5,59,write,B,B,ok,3.1829,0,0,
+region,normal,5,60,point,C,C,ok,0.723,0,33,786494
+region,normal,5,61,point,B,B,ok,0.6195,0,33,617498
+region,normal,5,62,point,A,A,ok,0.857,0,32,141179
+region,normal,5,63,point,B,B,ok,0.6816,0,32,521259
+region,normal,5,64,point,B,B,ok,0.6145,0,32,357155
+region,normal,5,65,point,B,B,ok,0.7015,0,33,409792
+region,normal,5,66,global,B,"A,B,C",ok,299.777,45,36,780500000
+region,normal,5,67,point,B,B,ok,1.2483,0,32,353142
+region,normal,5,68,write,A,A,ok,5.4721,0,0,
+region,normal,5,69,write,A,A,ok,4.3442,0,0,
+region,normal,5,70,write,A,A,ok,3.136,0,0,
+region,normal,5,71,regional,A,A,ok,84.0946,0,12,260085045
+region,normal,5,72,write,B,B,ok,5.0084,0,0,
+region,normal,5,73,point,C,C,ok,0.7488,0,31,910656
+region,normal,5,74,point,C,C,ok,0.6136,0,32,941611
+region,normal,5,75,global,A,"A,B,C",ok,318.879,60,36,780500000
+region,normal,5,76,global,B,"A,B,C",ok,303.3106,45,36,780500000
+region,normal,5,77,write,A,A,ok,4.9378,0,0,
+region,normal,5,78,point,B,B,ok,0.7903,0,33,531095
+region,normal,5,79,point,B,B,ok,0.6331,0,32,626471
+region,normal,5,80,point,A,A,ok,0.8585,0,32,329587
+region,normal,5,81,write,B,B,ok,3.2373,0,0,
+region,normal,5,82,point,A,A,ok,0.6654,0,32,297812
+region,normal,5,83,global,B,"A,B,C",ok,297.8486,45,36,780500000
+region,normal,5,84,point,A,A,ok,0.9672,0,32,277256
+region,normal,5,85,point,C,C,ok,0.7515,0,31,810786
+region,normal,5,86,write,C,C,ok,4.6411,0,0,
+region,normal,5,87,regional,C,C,ok,79.2531,0,12,260249832
+region,normal,5,88,global,A,"A,B,C",ok,307.2291,60,36,780500000
+region,normal,5,89,point,B,B,ok,0.9023,0,32,628448
+region,normal,5,90,write,C,C,ok,3.4788,0,0,
+region,normal,5,91,regional,A,A,ok,94.958,0,12,260085045
+region,normal,5,92,write,A,A,ok,4.8502,0,0,
+region,normal,5,93,point,A,A,ok,0.7467,0,32,301860
+region,normal,5,94,point,C,C,ok,0.6635,0,33,931296
+region,normal,5,95,write,C,C,ok,3.1621,0,0,
+region,normal,5,96,regional,B,B,ok,85.8572,0,12,260165123
+region,normal,5,97,write,B,B,ok,5.0772,0,0,
+region,normal,5,98,point,B,B,ok,0.7302,0,31,660773
+region,normal,5,99,regional,C,C,ok,95.5723,0,12,260249832
+region,hotA,1,0,write,C,C,ok,3.3577,0,0,
+region,hotA,1,1,point,B,B,ok,0.8564,0,31,560845
+region,hotA,1,2,write,A,A,ok,4.6146,0,0,
+region,hotA,1,3,point,C,C,ok,1.0293,0,32,816608
+region,hotA,1,4,point,A,A,ok,1.0292,0,31,16917
+region,hotA,1,5,global,B,"A,B,C",ok,299.7342,45,36,780500000
+region,hotA,1,6,point,A,A,ok,0.8625,0,32,126674
+region,hotA,1,7,write,A,A,ok,3.4829,0,0,
+region,hotA,1,8,write,A,A,ok,4.4739,0,0,
+region,hotA,1,9,write,A,A,ok,3.344,0,0,
+region,hotA,1,10,point,A,A,ok,0.6515,0,31,89925
+region,hotA,1,11,write,A,A,ok,4.4344,0,0,
+region,hotA,1,12,point,A,A,ok,0.6736,0,32,313906
+region,hotA,1,13,write,A,A,ok,2.9921,0,0,
+region,hotA,1,14,point,A,A,ok,0.6079,0,31,81559
+region,hotA,1,15,write,A,A,ok,3.9252,0,0,
+region,hotA,1,16,write,A,A,ok,2.9718,0,0,
+region,hotA,1,17,point,A,A,ok,0.6193,0,32,302940
+region,hotA,1,18,regional,A,A,ok,87.8848,0,12,260085045
+region,hotA,1,19,point,A,A,ok,0.8756,0,31,34521
+region,hotA,1,20,global,C,"A,B,C",ok,317.6396,65,36,780500000
+region,hotA,1,21,global,A,"A,B,C",ok,324.0015,60,36,780500000
+region,hotA,1,22,point,A,A,ok,0.9802,0,31,94268
+region,hotA,1,23,write,B,B,ok,5.3393,0,0,
+region,hotA,1,24,point,A,A,ok,0.8406,0,31,54350
+region,hotA,1,25,point,A,A,ok,0.6833,0,31,240097
+region,hotA,1,26,point,C,C,ok,0.8909,0,33,882499
+region,hotA,1,27,regional,A,A,ok,90.8222,0,12,260085045
+region,hotA,1,28,write,A,A,ok,3.9333,0,0,
+region,hotA,1,29,global,A,"A,B,C",ok,319.6143,60,36,780500000
+region,hotA,1,30,regional,C,C,ok,82.2538,0,12,260249832
+region,hotA,1,31,write,A,A,ok,4.8485,0,0,
+region,hotA,1,32,regional,A,A,ok,88.2312,0,12,260085045
+region,hotA,1,33,point,C,C,ok,0.9218,0,32,923942
+region,hotA,1,34,point,A,A,ok,0.862,0,30,70341
+region,hotA,1,35,write,A,A,ok,3.4063,0,0,
+region,hotA,1,36,point,A,A,ok,0.7019,0,32,167371
+region,hotA,1,37,point,A,A,ok,0.6274,0,31,43652
+region,hotA,1,38,regional,C,C,ok,87.0498,0,12,260249832
+region,hotA,1,39,point,C,C,ok,0.8187,0,32,836934
+region,hotA,1,40,point,A,A,ok,0.7433,0,31,99910
+region,hotA,1,41,global,A,"A,B,C",ok,330.1499,60,36,780500000
+region,hotA,1,42,write,A,A,ok,4.6049,0,0,
+region,hotA,1,43,point,A,A,ok,0.7152,0,31,300118
+region,hotA,1,44,point,B,B,ok,0.6892,0,33,446891
+region,hotA,1,45,point,A,A,ok,0.5762,0,31,99220
+region,hotA,1,46,write,A,A,ok,4.4223,0,0,
+region,hotA,1,47,point,C,C,ok,0.767,0,32,963108
+region,hotA,1,48,global,C,"A,B,C",ok,304.0779,65,36,780500000
+region,hotA,1,49,write,C,C,ok,3.6671,0,0,
+region,hotA,1,50,point,A,A,ok,0.9742,0,30,10939
+region,hotA,1,51,point,A,A,ok,0.6171,0,32,188268
+region,hotA,1,52,global,A,"A,B,C",ok,307.0986,60,36,780500000
+region,hotA,1,53,write,A,A,ok,4.7936,0,0,
+region,hotA,1,54,point,A,A,ok,0.9861,0,31,13582
+region,hotA,1,55,point,A,A,ok,0.6348,0,32,276222
+region,hotA,1,56,regional,A,A,ok,81.329,0,12,260085045
+region,hotA,1,57,write,A,A,ok,3.7733,0,0,
+region,hotA,1,58,point,A,A,ok,0.6894,0,32,161114
+region,hotA,1,59,regional,A,A,ok,85.1208,0,12,260085045
+region,hotA,1,60,point,A,A,ok,0.8046,0,31,64964
+region,hotA,1,61,point,A,A,ok,0.6685,0,32,226372
+region,hotA,1,62,write,A,A,ok,4.5295,0,0,
+region,hotA,1,63,point,A,A,ok,0.7377,0,31,66729
+region,hotA,1,64,write,B,B,ok,3.4294,0,0,
+region,hotA,1,65,write,A,A,ok,4.35,0,0,
+region,hotA,1,66,point,A,A,ok,0.657,0,31,49665
+region,hotA,1,67,point,A,A,ok,0.6394,0,32,103614
+region,hotA,1,68,point,A,A,ok,0.605,0,32,149955
+region,hotA,1,69,point,A,A,ok,0.6109,0,32,151338
+region,hotA,1,70,point,A,A,ok,0.5972,0,32,196078
+region,hotA,1,71,write,A,A,ok,3.2663,0,0,
+region,hotA,1,72,point,B,B,ok,0.6654,0,32,486182
+region,hotA,1,73,point,A,A,ok,0.7075,0,31,93565
+region,hotA,1,74,point,A,A,ok,0.6039,0,31,12259
+region,hotA,1,75,point,A,A,ok,0.7473,0,32,296252
+region,hotA,1,76,write,A,A,ok,4.3119,0,0,
+region,hotA,1,77,global,A,"A,B,C",ok,296.7457,60,36,780500000
+region,hotA,1,78,point,A,A,ok,0.8487,0,33,132891
+region,hotA,1,79,point,A,A,ok,0.6964,0,32,189936
+region,hotA,1,80,point,A,A,ok,0.6704,0,32,316753
+region,hotA,1,81,point,C,C,ok,0.6915,0,32,852871
+region,hotA,1,82,write,A,A,ok,3.4173,0,0,
+region,hotA,1,83,regional,A,A,ok,82.4651,0,12,260085045
+region,hotA,1,84,write,A,A,ok,5.2526,0,0,
+region,hotA,1,85,point,A,A,ok,0.7643,0,32,135956
+region,hotA,1,86,point,A,A,ok,0.6988,0,31,170747
+region,hotA,1,87,regional,A,A,ok,80.5653,0,12,260085045
+region,hotA,1,88,global,B,"A,B,C",ok,307.4319,45,36,780500000
+region,hotA,1,89,point,A,A,ok,0.863,0,32,216527
+region,hotA,1,90,write,A,A,ok,5.3453,0,0,
+region,hotA,1,91,write,A,A,ok,3.2459,0,0,
+region,hotA,1,92,write,A,A,ok,3.217,0,0,
+region,hotA,1,93,point,C,C,ok,0.7779,0,32,734879
+region,hotA,1,94,point,A,A,ok,0.6097,0,31,22425
+region,hotA,1,95,write,A,A,ok,4.266,0,0,
+region,hotA,1,96,point,B,B,ok,0.829,0,32,626879
+region,hotA,1,97,global,A,"A,B,C",ok,319.854,60,36,780500000
+region,hotA,1,98,write,B,B,ok,4.7441,0,0,
+region,hotA,1,99,regional,A,A,ok,91.02,0,12,260085045
+region,hotA,2,0,regional,C,C,ok,83.3329,0,12,260249832
+region,hotA,2,1,point,A,A,ok,0.858,0,32,215361
+region,hotA,2,2,regional,A,A,ok,90.675,0,12,260085045
+region,hotA,2,3,point,A,A,ok,0.8071,0,33,258891
+region,hotA,2,4,point,A,A,ok,0.609,0,32,249537
+region,hotA,2,5,point,A,A,ok,0.626,0,33,158997
+region,hotA,2,6,write,C,C,ok,3.5477,0,0,
+region,hotA,2,7,point,A,A,ok,0.6936,0,32,318748
+region,hotA,2,8,global,A,"A,B,C",ok,300.8592,60,36,780500000
+region,hotA,2,9,point,C,C,ok,0.8858,0,32,777258
+region,hotA,2,10,write,A,A,ok,4.4497,0,0,
+region,hotA,2,11,point,A,A,ok,0.7228,0,32,311215
+region,hotA,2,12,point,A,A,ok,0.6013,0,32,279927
+region,hotA,2,13,write,C,C,ok,3.2444,0,0,
+region,hotA,2,14,write,A,A,ok,4.3952,0,0,
+region,hotA,2,15,point,A,A,ok,0.7451,0,32,116386
+region,hotA,2,16,write,A,A,ok,3.2297,0,0,
+region,hotA,2,17,write,B,B,ok,4.3831,0,0,
+region,hotA,2,18,write,A,A,ok,3.4629,0,0,
+region,hotA,2,19,point,A,A,ok,0.7034,0,32,119953
+region,hotA,2,20,global,A,"A,B,C",ok,295.335,60,36,780500000
+region,hotA,2,21,point,A,A,ok,0.8637,0,32,289767
+region,hotA,2,22,write,B,B,ok,3.6243,0,0,
+region,hotA,2,23,point,A,A,ok,0.7258,0,31,37775
+region,hotA,2,24,point,B,B,ok,0.6452,0,32,602583
+region,hotA,2,25,global,A,"A,B,C",ok,299.8001,60,36,780500000
+region,hotA,2,26,write,B,B,ok,3.9084,0,0,
+region,hotA,2,27,write,A,A,ok,4.3652,0,0,
+region,hotA,2,28,point,A,A,ok,0.7282,0,32,312261
+region,hotA,2,29,point,A,A,ok,0.6327,0,33,153999
+region,hotA,2,30,point,A,A,ok,0.5857,0,31,21465
+region,hotA,2,31,point,A,A,ok,0.6032,0,31,160905
+region,hotA,2,32,point,B,B,ok,0.6783,0,33,634291
+region,hotA,2,33,write,A,A,ok,3.1803,0,0,
+region,hotA,2,34,point,C,C,ok,0.7005,0,33,817697
+region,hotA,2,35,regional,A,A,ok,83.2768,0,12,260085045
+region,hotA,2,36,write,A,A,ok,4.8647,0,0,
+region,hotA,2,37,global,A,"A,B,C",ok,292.9307,60,36,780500000
+region,hotA,2,38,point,A,A,ok,0.8731,0,32,321362
+region,hotA,2,39,point,A,A,ok,0.6314,0,32,232252
+region,hotA,2,40,point,C,C,ok,0.6839,0,32,944045
+region,hotA,2,41,global,A,"A,B,C",ok,309.0029,60,36,780500000
+region,hotA,2,42,regional,A,A,ok,111.9506,0,12,260085045
+region,hotA,2,43,point,A,A,ok,0.9522,0,30,8978
+region,hotA,2,44,point,A,A,ok,0.8245,0,31,92529
+region,hotA,2,45,write,A,A,ok,4.7903,0,0,
+region,hotA,2,46,point,A,A,ok,0.777,0,32,126636
+region,hotA,2,47,point,A,A,ok,0.655,0,32,69095
+region,hotA,2,48,write,A,A,ok,3.3678,0,0,
+region,hotA,2,49,write,A,A,ok,4.561,0,0,
+region,hotA,2,50,point,B,B,ok,0.9437,0,32,648205
+region,hotA,2,51,point,C,C,ok,0.7717,0,32,901118
+region,hotA,2,52,regional,A,A,ok,91.8364,0,12,260085045
+region,hotA,2,53,global,A,"A,B,C",ok,314.562,60,36,780500000
+region,hotA,2,54,global,C,"A,B,C",ok,319.8126,65,36,780500000
+region,hotA,2,55,point,A,A,ok,0.9934,0,31,68311
+region,hotA,2,56,point,C,C,ok,0.6823,0,32,705779
+region,hotA,2,57,regional,A,A,ok,82.2727,0,12,260085045
+region,hotA,2,58,point,A,A,ok,0.9189,0,32,217038
+region,hotA,2,59,write,A,A,ok,5.3397,0,0,
+region,hotA,2,60,point,C,C,ok,0.7659,0,32,989900
+region,hotA,2,61,write,A,A,ok,3.1907,0,0,
+region,hotA,2,62,regional,B,B,ok,83.5276,0,12,260165123
+region,hotA,2,63,write,C,C,ok,5.0859,0,0,
+region,hotA,2,64,write,A,A,ok,3.5351,0,0,
+region,hotA,2,65,write,C,C,ok,4.4988,0,0,
+region,hotA,2,66,global,A,"A,B,C",ok,326.1866,60,36,780500000
+region,hotA,2,67,point,A,A,ok,0.938,0,32,248466
+region,hotA,2,68,write,A,A,ok,4.7215,0,0,
+region,hotA,2,69,regional,A,A,ok,89.284,0,12,260085045
+region,hotA,2,70,point,A,A,ok,0.851,0,32,163551
+region,hotA,2,71,point,A,A,ok,0.6815,0,31,79237
+region,hotA,2,72,global,A,"A,B,C",ok,304.5344,60,36,780500000
+region,hotA,2,73,write,A,A,ok,4.7324,0,0,
+region,hotA,2,74,point,A,A,ok,0.7757,0,32,191640
+region,hotA,2,75,write,A,A,ok,4.4906,0,0,
+region,hotA,2,76,point,A,A,ok,0.8318,0,32,149672
+region,hotA,2,77,write,B,B,ok,3.2928,0,0,
+region,hotA,2,78,write,A,A,ok,7.3567,0,0,
+region,hotA,2,79,regional,A,A,ok,81.5763,0,12,260085045
+region,hotA,2,80,point,A,A,ok,0.8354,0,32,296418
+region,hotA,2,81,write,A,A,ok,3.6871,0,0,
+region,hotA,2,82,point,B,B,ok,0.8824,0,32,429571
+region,hotA,2,83,point,A,A,ok,0.597,0,32,143306
+region,hotA,2,84,point,B,B,ok,0.6185,0,32,553850
+region,hotA,2,85,point,A,A,ok,0.6481,0,30,40772
+region,hotA,2,86,point,A,A,ok,0.6469,0,31,54763
+region,hotA,2,87,point,A,A,ok,0.5632,0,30,40825
+region,hotA,2,88,write,A,A,ok,4.2335,0,0,
+region,hotA,2,89,write,A,A,ok,3.1784,0,0,
+region,hotA,2,90,global,A,"A,B,C",ok,304.1262,60,36,780500000
+region,hotA,2,91,point,A,A,ok,0.8939,0,32,238571
+region,hotA,2,92,point,A,A,ok,0.6699,0,32,102781
+region,hotA,2,93,regional,A,A,ok,81.4921,0,12,260085045
+region,hotA,2,94,write,A,A,ok,3.7414,0,0,
+region,hotA,2,95,point,C,C,ok,0.7313,0,32,693646
+region,hotA,2,96,point,A,A,ok,0.7231,0,31,76631
+region,hotA,2,97,point,A,A,ok,0.7722,0,31,92361
+region,hotA,2,98,write,A,A,ok,4.3823,0,0,
+region,hotA,2,99,point,A,A,ok,0.6933,0,32,157389
+region,hotA,3,0,point,A,A,ok,0.8016,0,31,34423
+region,hotA,3,1,point,C,C,ok,0.8223,0,32,848429
+region,hotA,3,2,global,A,"A,B,C",ok,305.7326,60,36,780500000
+region,hotA,3,3,point,A,A,ok,0.9797,0,31,61733
+region,hotA,3,4,point,A,A,ok,0.7436,0,31,83006
+region,hotA,3,5,write,A,A,ok,4.2215,0,0,
+region,hotA,3,6,point,A,A,ok,0.6837,0,32,307212
+region,hotA,3,7,write,A,A,ok,4.2209,0,0,
+region,hotA,3,8,write,A,A,ok,3.159,0,0,
+region,hotA,3,9,regional,A,A,ok,81.9908,0,12,260085045
+region,hotA,3,10,point,A,A,ok,0.9046,0,31,330465
+region,hotA,3,11,write,A,A,ok,4.6583,0,0,
+region,hotA,3,12,global,A,"A,B,C",ok,315.9821,60,36,780500000
+region,hotA,3,13,point,A,A,ok,0.8901,0,30,60843
+region,hotA,3,14,write,A,A,ok,4.5372,0,0,
+region,hotA,3,15,regional,A,A,ok,87.8775,0,12,260085045
+region,hotA,3,16,point,A,A,ok,0.9109,0,33,232797
+region,hotA,3,17,point,A,A,ok,0.744,0,32,216251
+region,hotA,3,18,write,B,B,ok,3.5805,0,0,
+region,hotA,3,19,point,A,A,ok,0.7864,0,32,165917
+region,hotA,3,20,write,A,A,ok,4.3749,0,0,
+region,hotA,3,21,regional,A,A,ok,86.7743,0,12,260085045
+region,hotA,3,22,point,A,A,ok,0.8272,0,31,290200
+region,hotA,3,23,regional,B,B,ok,83.0556,0,12,260165123
+region,hotA,3,24,point,A,A,ok,0.8714,0,31,46302
+region,hotA,3,25,point,A,A,ok,0.6726,0,33,154798
+region,hotA,3,26,point,A,A,ok,0.6144,0,31,11508
+region,hotA,3,27,point,A,A,ok,0.8246,0,32,292701
+region,hotA,3,28,regional,A,A,ok,96.8193,0,12,260085045
+region,hotA,3,29,point,A,A,ok,0.8301,0,32,276852
+region,hotA,3,30,write,A,A,ok,3.4691,0,0,
+region,hotA,3,31,point,A,A,ok,0.6938,0,32,244733
+region,hotA,3,32,global,A,"A,B,C",ok,306.7116,60,36,780500000
+region,hotA,3,33,write,C,C,ok,3.6473,0,0,
+region,hotA,3,34,write,A,A,ok,4.4009,0,0,
+region,hotA,3,35,write,A,A,ok,3.5498,0,0,
+region,hotA,3,36,write,A,A,ok,4.2779,0,0,
+region,hotA,3,37,point,A,A,ok,0.7733,0,32,173950
+region,hotA,3,38,point,A,A,ok,0.6666,0,32,124476
+region,hotA,3,39,point,A,A,ok,0.6346,0,32,238631
+region,hotA,3,40,write,C,C,ok,3.4368,0,0,
+region,hotA,3,41,point,A,A,ok,0.69,0,32,231374
+region,hotA,3,42,regional,A,A,ok,91.3637,0,12,260085045
+region,hotA,3,43,global,C,"A,B,C",ok,315.6545,65,36,780500000
+region,hotA,3,44,point,A,A,ok,1.0872,0,31,61984
+region,hotA,3,45,regional,A,A,ok,81.568,0,12,260085045
+region,hotA,3,46,global,A,"A,B,C",ok,301.0852,60,36,780500000
+region,hotA,3,47,point,A,A,ok,0.8955,0,32,109526
+region,hotA,3,48,regional,A,A,ok,94.5214,0,12,260085045
+region,hotA,3,49,point,A,A,ok,0.8981,0,32,262043
+region,hotA,3,50,point,A,A,ok,0.7416,0,30,7033
+region,hotA,3,51,write,A,A,ok,4.6573,0,0,
+region,hotA,3,52,write,B,B,ok,3.7429,0,0,
+region,hotA,3,53,global,A,"A,B,C",ok,316.1191,60,36,780500000
+region,hotA,3,54,point,A,A,ok,0.8308,0,32,254123
+region,hotA,3,55,point,A,A,ok,0.6917,0,32,168627
+region,hotA,3,56,regional,A,A,ok,81.513,0,12,260085045
+region,hotA,3,57,point,A,A,ok,0.8704,0,32,225463
+region,hotA,3,58,point,A,A,ok,0.7156,0,32,197285
+region,hotA,3,59,write,C,C,ok,4.4388,0,0,
+region,hotA,3,60,point,C,C,ok,0.6891,0,32,888485
+region,hotA,3,61,point,A,A,ok,0.7665,0,31,51301
+region,hotA,3,62,point,A,A,ok,0.6334,0,32,264102
+region,hotA,3,63,write,A,A,ok,4.6971,0,0,
+region,hotA,3,64,point,A,A,ok,0.7015,0,31,210135
+region,hotA,3,65,point,A,A,ok,0.6424,0,30,30270
+region,hotA,3,66,global,C,"A,B,C",ok,315.0368,65,36,780500000
+region,hotA,3,67,write,A,A,ok,3.836,0,0,
+region,hotA,3,68,point,A,A,ok,0.7209,0,32,253165
+region,hotA,3,69,point,A,A,ok,0.6865,0,31,64147
+region,hotA,3,70,write,B,B,ok,4.4925,0,0,
+region,hotA,3,71,point,A,A,ok,0.7926,0,32,119459
+region,hotA,3,72,point,A,A,ok,0.6686,0,32,208214
+region,hotA,3,73,write,A,A,ok,3.2844,0,0,
+region,hotA,3,74,write,A,A,ok,4.3978,0,0,
+region,hotA,3,75,regional,A,A,ok,91.5261,0,12,260085045
+region,hotA,3,76,global,A,"A,B,C",ok,337.972,60,36,780500000
+region,hotA,3,77,write,C,C,ok,3.8114,0,0,
+region,hotA,3,78,write,A,A,ok,4.4229,0,0,
+region,hotA,3,79,write,A,A,ok,3.2593,0,0,
+region,hotA,3,80,point,A,A,ok,0.6686,0,31,57528
+region,hotA,3,81,point,A,A,ok,0.6577,0,32,166233
+region,hotA,3,82,point,A,A,ok,0.6226,0,32,241586
+region,hotA,3,83,write,A,A,ok,4.2784,0,0,
+region,hotA,3,84,write,A,A,ok,3.4005,0,0,
+region,hotA,3,85,point,A,A,ok,0.6759,0,32,189102
+region,hotA,3,86,point,A,A,ok,0.6379,0,32,237776
+region,hotA,3,87,point,B,B,ok,0.7783,0,32,506476
+region,hotA,3,88,write,A,A,ok,4.3958,0,0,
+region,hotA,3,89,point,B,B,ok,0.931,0,31,610720
+region,hotA,3,90,global,A,"A,B,C",ok,348.9064,60,36,780500000
+region,hotA,3,91,write,A,A,ok,4.8335,0,0,
+region,hotA,3,92,global,A,"A,B,C",ok,306.4664,60,36,780500000
+region,hotA,3,93,point,C,C,ok,0.8343,0,33,941293
+region,hotA,3,94,write,A,A,ok,3.7923,0,0,
+region,hotA,3,95,point,A,A,ok,0.6624,0,32,289640
+region,hotA,3,96,point,A,A,ok,0.6839,0,32,201423
+region,hotA,3,97,point,C,C,ok,0.8116,0,32,946764
+region,hotA,3,98,write,B,B,ok,4.3642,0,0,
+region,hotA,3,99,point,C,C,ok,0.8222,0,32,919245
+region,hotA,4,0,point,A,A,ok,0.7021,0,32,199636
+region,hotA,4,1,point,C,C,ok,0.6215,0,32,966125
+region,hotA,4,2,write,A,A,ok,3.2366,0,0,
+region,hotA,4,3,point,A,A,ok,0.6487,0,31,79966
+region,hotA,4,4,point,A,A,ok,0.6431,0,31,300566
+region,hotA,4,5,regional,A,A,ok,92.0745,0,12,260085045
+region,hotA,4,6,point,A,A,ok,0.9502,0,32,104051
+region,hotA,4,7,write,A,A,ok,4.8698,0,0,
+region,hotA,4,8,point,A,A,ok,0.7032,0,31,58448
+region,hotA,4,9,write,A,A,ok,3.1468,0,0,
+region,hotA,4,10,point,A,A,ok,0.6217,0,32,289804
+region,hotA,4,11,write,B,B,ok,4.3356,0,0,
+region,hotA,4,12,global,A,"A,B,C",ok,296.5513,60,36,780500000
+region,hotA,4,13,point,A,A,ok,0.9527,0,32,161037
+region,hotA,4,14,global,B,"A,B,C",ok,285.8188,45,36,780500000
+region,hotA,4,15,point,A,A,ok,0.8533,0,31,83046
+region,hotA,4,16,point,A,A,ok,0.7216,0,32,327680
+region,hotA,4,17,regional,A,A,ok,81.1711,0,12,260085045
+region,hotA,4,18,point,A,A,ok,0.8531,0,31,240236
+region,hotA,4,19,point,A,A,ok,0.6582,0,31,69189
+region,hotA,4,20,point,A,A,ok,0.6365,0,32,174575
+region,hotA,4,21,point,A,A,ok,0.5957,0,31,89214
+region,hotA,4,22,write,A,A,ok,4.6173,0,0,
+region,hotA,4,23,write,A,A,ok,3.3428,0,0,
+region,hotA,4,24,point,A,A,ok,0.6307,0,32,138345
+region,hotA,4,25,point,A,A,ok,0.6279,0,32,128735
+region,hotA,4,26,point,A,A,ok,0.6033,0,32,245775
+region,hotA,4,27,global,C,"A,B,C",ok,302.5185,65,36,780500000
+region,hotA,4,28,write,A,A,ok,4.9996,0,0,
+region,hotA,4,29,point,A,A,ok,0.7277,0,33,113898
+region,hotA,4,30,point,A,A,ok,0.6604,0,31,14639
+region,hotA,4,31,regional,A,A,ok,83.2557,0,12,260085045
+region,hotA,4,32,write,A,A,ok,3.9679,0,0,
+region,hotA,4,33,point,A,A,ok,0.7609,0,32,299673
+region,hotA,4,34,write,A,A,ok,4.2941,0,0,
+region,hotA,4,35,write,A,A,ok,3.3017,0,0,
+region,hotA,4,36,global,A,"A,B,C",ok,305.0832,60,36,780500000
+region,hotA,4,37,point,A,A,ok,0.8711,0,31,270432
+region,hotA,4,38,point,A,A,ok,0.6951,0,32,310794
+region,hotA,4,39,point,A,A,ok,0.6432,0,32,109348
+region,hotA,4,40,point,A,A,ok,0.6457,0,32,303770
+region,hotA,4,41,point,B,B,ok,0.6742,0,32,574046
+region,hotA,4,42,write,A,A,ok,4.9767,0,0,
+region,hotA,4,43,point,C,C,ok,0.8257,0,32,835300
+region,hotA,4,44,write,C,C,ok,4.4173,0,0,
+region,hotA,4,45,point,A,A,ok,0.7446,0,32,166359
+region,hotA,4,46,point,A,A,ok,0.7061,0,32,201637
+region,hotA,4,47,point,C,C,ok,0.7093,0,32,827116
+region,hotA,4,48,point,A,A,ok,0.7141,0,31,43148
+region,hotA,4,49,point,A,A,ok,0.8861,0,31,320776
+region,hotA,4,50,point,A,A,ok,0.8177,0,31,45562
+region,hotA,4,51,point,A,A,ok,0.6175,0,31,94280
+region,hotA,4,52,write,A,A,ok,3.872,0,0,
+region,hotA,4,53,point,A,A,ok,0.7697,0,32,212565
+region,hotA,4,54,regional,B,B,ok,101.9001,0,12,260165123
+region,hotA,4,55,point,A,A,ok,0.8445,0,32,312285
+region,hotA,4,56,point,A,A,ok,0.7199,0,32,196857
+region,hotA,4,57,regional,A,A,ok,81.8681,0,12,260085045
+region,hotA,4,58,write,A,A,ok,3.6243,0,0,
+region,hotA,4,59,write,C,C,ok,4.2798,0,0,
+region,hotA,4,60,global,B,"A,B,C",ok,296.6093,45,36,780500000
+region,hotA,4,61,point,A,A,ok,0.9468,0,31,48412
+region,hotA,4,62,point,A,A,ok,0.6763,0,32,121331
+region,hotA,4,63,write,A,A,ok,4.9768,0,0,
+region,hotA,4,64,global,A,"A,B,C",ok,295.9532,60,36,780500000
+region,hotA,4,65,regional,C,C,ok,87.5166,0,12,260249832
+region,hotA,4,66,write,A,A,ok,4.8838,0,0,
+region,hotA,4,67,point,A,A,ok,0.7813,0,32,183458
+region,hotA,4,68,point,C,C,ok,0.7243,0,32,713430
+region,hotA,4,69,write,A,A,ok,3.2463,0,0,
+region,hotA,4,70,point,A,A,ok,0.6612,0,32,151654
+region,hotA,4,71,write,A,A,ok,4.1231,0,0,
+region,hotA,4,72,regional,A,A,ok,82.7219,0,12,260085045
+region,hotA,4,73,write,C,C,ok,3.817,0,0,
+region,hotA,4,74,point,A,A,ok,0.7795,0,32,265731
+region,hotA,4,75,regional,A,A,ok,82.6591,0,12,260085045
+region,hotA,4,76,write,C,C,ok,4.9512,0,0,
+region,hotA,4,77,write,A,A,ok,3.235,0,0,
+region,hotA,4,78,regional,A,A,ok,87.7717,0,12,260085045
+region,hotA,4,79,point,A,A,ok,0.8651,0,32,288271
+region,hotA,4,80,global,A,"A,B,C",ok,317.6431,60,36,780500000
+region,hotA,4,81,regional,A,A,ok,84.5263,0,12,260085045
+region,hotA,4,82,global,A,"A,B,C",ok,303.0204,60,36,780500000
+region,hotA,4,83,point,B,B,ok,0.8821,0,31,390218
+region,hotA,4,84,point,A,A,ok,0.7276,0,31,62123
+region,hotA,4,85,write,B,B,ok,4.382,0,0,
+region,hotA,4,86,write,A,A,ok,3.2263,0,0,
+region,hotA,4,87,global,A,"A,B,C",ok,308.5447,60,36,780500000
+region,hotA,4,88,point,A,A,ok,0.8984,0,31,300613
+region,hotA,4,89,point,B,B,ok,0.733,0,33,431499
+region,hotA,4,90,point,A,A,ok,0.6565,0,31,63710
+region,hotA,4,91,write,C,C,ok,4.6626,0,0,
+region,hotA,4,92,write,A,A,ok,3.2278,0,0,
+region,hotA,4,93,write,A,A,ok,4.3339,0,0,
+region,hotA,4,94,point,B,B,ok,0.8426,0,33,502390
+region,hotA,4,95,point,A,A,ok,0.6685,0,32,111009
+region,hotA,4,96,global,A,"A,B,C",ok,306.1713,60,36,780500000
+region,hotA,4,97,write,B,B,ok,3.8794,0,0,
+region,hotA,4,98,write,A,A,ok,4.4061,0,0,
+region,hotA,4,99,write,A,A,ok,3.2386,0,0,
+region,hotA,5,0,regional,A,A,ok,85.8214,0,12,260085045
+region,hotA,5,1,write,A,A,ok,4.8412,0,0,
+region,hotA,5,2,write,A,A,ok,3.4288,0,0,
+region,hotA,5,3,global,A,"A,B,C",ok,314.9786,60,36,780500000
+region,hotA,5,4,global,A,"A,B,C",ok,302.3225,60,36,780500000
+region,hotA,5,5,point,A,A,ok,0.8845,0,32,183859
+region,hotA,5,6,point,B,B,ok,0.7226,0,32,507010
+region,hotA,5,7,point,A,A,ok,0.6869,0,31,130821
+region,hotA,5,8,write,A,A,ok,3.2649,0,0,
+region,hotA,5,9,write,A,A,ok,4.252,0,0,
+region,hotA,5,10,global,A,"A,B,C",ok,315.8335,60,36,780500000
+region,hotA,5,11,point,A,A,ok,0.915,0,32,115947
+region,hotA,5,12,point,A,A,ok,0.7008,0,32,211681
+region,hotA,5,13,point,A,A,ok,0.6366,0,32,118458
+region,hotA,5,14,write,A,A,ok,3.43,0,0,
+region,hotA,5,15,point,A,A,ok,0.6263,0,32,139536
+region,hotA,5,16,write,C,C,ok,4.9959,0,0,
+region,hotA,5,17,point,A,A,ok,0.8771,0,32,263747
+region,hotA,5,18,write,A,A,ok,3.5501,0,0,
+region,hotA,5,19,write,A,A,ok,4.9134,0,0,
+region,hotA,5,20,point,C,C,ok,0.8938,0,32,987173
+region,hotA,5,21,regional,A,A,ok,101.1506,0,12,260085045
+region,hotA,5,22,regional,C,C,ok,84.5878,0,12,260249832
+region,hotA,5,23,global,C,"A,B,C",ok,315.7183,65,36,780500000
+region,hotA,5,24,write,A,A,ok,5.1646,0,0,
+region,hotA,5,25,write,A,A,ok,3.1941,0,0,
+region,hotA,5,26,point,A,A,ok,0.6292,0,32,208213
+region,hotA,5,27,point,A,A,ok,0.5736,0,32,293403
+region,hotA,5,28,point,A,A,ok,0.6586,0,31,45936
+region,hotA,5,29,write,A,A,ok,4.1746,0,0,
+region,hotA,5,30,write,A,A,ok,3.2814,0,0,
+region,hotA,5,31,point,A,A,ok,0.6341,0,33,162292
+region,hotA,5,32,regional,C,C,ok,83.48,0,12,260249832
+region,hotA,5,33,write,C,C,ok,4.7122,0,0,
+region,hotA,5,34,point,A,A,ok,0.7792,0,32,261764
+region,hotA,5,35,point,A,A,ok,0.6865,0,32,134017
+region,hotA,5,36,point,A,A,ok,0.6055,0,32,312134
+region,hotA,5,37,point,A,A,ok,0.5874,0,29,80080
+region,hotA,5,38,point,A,A,ok,0.6034,0,32,106317
+region,hotA,5,39,write,A,A,ok,3.3381,0,0,
+region,hotA,5,40,point,B,B,ok,0.6782,0,32,396071
+region,hotA,5,41,point,A,A,ok,0.6147,0,30,8154
+region,hotA,5,42,write,A,A,ok,4.3487,0,0,
+region,hotA,5,43,write,A,A,ok,3.1988,0,0,
+region,hotA,5,44,point,A,A,ok,0.6636,0,32,284164
+region,hotA,5,45,regional,A,A,ok,93.6265,0,12,260085045
+region,hotA,5,46,write,A,A,ok,4.7289,0,0,
+region,hotA,5,47,point,A,A,ok,0.7592,0,31,23821
+region,hotA,5,48,point,A,A,ok,0.6463,0,31,76458
+region,hotA,5,49,point,A,A,ok,0.6264,0,32,174487
+region,hotA,5,50,point,A,A,ok,0.6215,0,31,25763
+region,hotA,5,51,point,A,A,ok,0.5909,0,32,307934
+region,hotA,5,52,global,A,"A,B,C",ok,302.9925,60,36,780500000
+region,hotA,5,53,point,B,B,ok,0.8715,0,32,351919
+region,hotA,5,54,write,A,A,ok,4.4151,0,0,
+region,hotA,5,55,point,A,A,ok,0.8064,0,32,274944
+region,hotA,5,56,point,B,B,ok,0.6938,0,32,449904
+region,hotA,5,57,point,A,A,ok,0.5854,0,30,90919
+region,hotA,5,58,point,A,A,ok,0.621,0,32,133177
+region,hotA,5,59,write,A,A,ok,3.1632,0,0,
+region,hotA,5,60,point,A,A,ok,0.5885,0,32,293137
+region,hotA,5,61,point,A,A,ok,0.6636,0,33,209391
+region,hotA,5,62,point,A,A,ok,0.7663,0,32,297812
+region,hotA,5,63,point,A,A,ok,0.5842,0,31,260275
+region,hotA,5,64,point,A,A,ok,0.5769,0,30,8635
+region,hotA,5,65,point,A,A,ok,0.5673,0,32,144119
+region,hotA,5,66,global,A,"A,B,C",ok,320.4409,60,36,780500000
+region,hotA,5,67,point,A,A,ok,0.8376,0,31,25105
+region,hotA,5,68,write,A,A,ok,3.3763,0,0,
+region,hotA,5,69,write,A,A,ok,4.3495,0,0,
+region,hotA,5,70,write,A,A,ok,3.1953,0,0,
+region,hotA,5,71,regional,A,A,ok,95.1584,0,12,260085045
+region,hotA,5,72,write,A,A,ok,5.2619,0,0,
+region,hotA,5,73,point,A,A,ok,0.8728,0,32,234427
+region,hotA,5,74,point,A,A,ok,0.6212,0,32,142276
+region,hotA,5,75,global,B,"A,B,C",ok,313.299,45,36,780500000
+region,hotA,5,76,global,B,"A,B,C",ok,318.1509,45,36,780500000
+region,hotA,5,77,write,A,A,ok,4.9319,0,0,
+region,hotA,5,78,point,C,C,ok,0.7346,0,32,976710
+region,hotA,5,79,point,A,A,ok,0.6858,0,33,274593
+region,hotA,5,80,point,A,A,ok,0.6868,0,30,1928
+region,hotA,5,81,write,A,A,ok,3.1911,0,0,
+region,hotA,5,82,point,A,A,ok,0.6771,0,31,68733
+region,hotA,5,83,global,A,"A,B,C",ok,315.8418,60,36,780500000
+region,hotA,5,84,point,A,A,ok,0.9673,0,32,22693
+region,hotA,5,85,point,A,A,ok,0.7463,0,31,180231
+region,hotA,5,86,write,A,A,ok,4.5984,0,0,
+region,hotA,5,87,regional,A,A,ok,88.3646,0,12,260085045
+region,hotA,5,88,global,A,"A,B,C",ok,312.2232,60,36,780500000
+region,hotA,5,89,point,A,A,ok,0.9028,0,31,11266
+region,hotA,5,90,write,A,A,ok,3.6045,0,0,
+region,hotA,5,91,regional,A,A,ok,88.358,0,12,260085045
+region,hotA,5,92,write,A,A,ok,4.9251,0,0,
+region,hotA,5,93,point,A,A,ok,0.7722,0,32,115150
+region,hotA,5,94,point,A,A,ok,0.6359,0,31,39700
+region,hotA,5,95,write,A,A,ok,3.2528,0,0,
+region,hotA,5,96,regional,C,C,ok,88.7526,0,12,260249832
+region,hotA,5,97,write,A,A,ok,4.9067,0,0,
+region,hotA,5,98,point,A,A,ok,0.7263,0,32,202619
+region,hotA,5,99,regional,A,A,ok,89.5313,0,12,260085045
+region,failureC,1,0,write,C,C,unavailable,0.0126,0,0,C indisponible
+region,failureC,1,1,point,C,C,unavailable,0.0029,0,0,C indisponible
+region,failureC,1,2,write,A,A,ok,5.0809,0,0,
+region,failureC,1,3,point,C,C,unavailable,0.007,0,0,C indisponible
+region,failureC,1,4,point,B,B,ok,0.9193,0,32,348955
+region,failureC,1,5,global,B,"A,B,C",unavailable,226.1254,45,24,C indisponible
+region,failureC,1,6,point,A,A,ok,1.0735,0,31,330231
+region,failureC,1,7,write,C,C,unavailable,0.0044,0,0,C indisponible
+region,failureC,1,8,write,C,C,unavailable,0.0015,0,0,C indisponible
+region,failureC,1,9,write,C,C,unavailable,0.0012,0,0,C indisponible
+region,failureC,1,10,point,A,A,ok,0.699,0,32,142931
+region,failureC,1,11,write,A,A,ok,3.6041,0,0,
+region,failureC,1,12,point,B,B,ok,0.7341,0,31,510981
+region,failureC,1,13,write,C,C,unavailable,0.005,0,0,C indisponible
+region,failureC,1,14,point,A,A,ok,0.6042,0,32,319480
+region,failureC,1,15,write,C,C,unavailable,0.0031,0,0,C indisponible
+region,failureC,1,16,write,B,B,ok,4.3749,0,0,
+region,failureC,1,17,point,B,B,ok,0.7371,0,33,666198
+region,failureC,1,18,regional,A,A,ok,104.488,0,12,260085045
+region,failureC,1,19,point,A,A,ok,1.162,0,31,36877
+region,failureC,1,20,global,C,"A,B,C",unavailable,270.1504,65,24,C indisponible
+region,failureC,1,21,global,B,"A,B,C",unavailable,224.9052,45,24,C indisponible
+region,failureC,1,22,point,A,A,ok,1.1479,0,31,81559
+region,failureC,1,23,write,A,A,ok,4.5148,0,0,
+region,failureC,1,24,point,A,A,ok,0.7346,0,31,89617
+region,failureC,1,25,point,C,C,unavailable,0.0042,0,0,C indisponible
+region,failureC,1,26,point,C,C,unavailable,0.0012,0,0,C indisponible
+region,failureC,1,27,regional,C,C,unavailable,0.0023,0,0,C indisponible
+region,failureC,1,28,write,A,A,ok,3.4463,0,0,
+region,failureC,1,29,global,C,"A,B,C",unavailable,245.9668,65,24,C indisponible
+region,failureC,1,30,regional,C,C,unavailable,0.0033,0,0,C indisponible
+region,failureC,1,31,write,B,B,ok,4.8519,0,0,
+region,failureC,1,32,regional,B,B,ok,88.1099,0,12,260165123
+region,failureC,1,33,point,A,A,ok,0.9411,0,32,201971
+region,failureC,1,34,point,C,C,unavailable,0.0051,0,0,C indisponible
+region,failureC,1,35,write,A,A,ok,3.6307,0,0,
+region,failureC,1,36,point,C,C,unavailable,0.0048,0,0,C indisponible
+region,failureC,1,37,point,A,A,ok,0.7929,0,32,209279
+region,failureC,1,38,regional,B,B,ok,90.4602,0,12,260165123
+region,failureC,1,39,point,B,B,ok,0.8857,0,32,549166
+region,failureC,1,40,point,B,B,ok,0.6827,0,33,539496
+region,failureC,1,41,global,B,"A,B,C",unavailable,212.6088,45,24,C indisponible
+region,failureC,1,42,write,C,C,unavailable,0.0044,0,0,C indisponible
+region,failureC,1,43,point,C,C,unavailable,0.0018,0,0,C indisponible
+region,failureC,1,44,point,C,C,unavailable,0.0009,0,0,C indisponible
+region,failureC,1,45,point,B,B,ok,0.9216,0,32,518752
+region,failureC,1,46,write,A,A,ok,3.7502,0,0,
+region,failureC,1,47,point,B,B,ok,0.6985,0,32,588516
+region,failureC,1,48,global,B,"A,B,C",unavailable,219.2528,45,24,C indisponible
+region,failureC,1,49,write,C,C,unavailable,0.0046,0,0,C indisponible
+region,failureC,1,50,point,B,B,ok,1.1803,0,32,458626
+region,failureC,1,51,point,C,C,unavailable,0.0041,0,0,C indisponible
+region,failureC,1,52,global,C,"A,B,C",unavailable,231.9024,65,24,C indisponible
+region,failureC,1,53,write,B,B,ok,4.9855,0,0,
+region,failureC,1,54,point,C,C,unavailable,0.0053,0,0,C indisponible
+region,failureC,1,55,point,B,B,ok,0.7657,0,32,426407
+region,failureC,1,56,regional,C,C,unavailable,0.0045,0,0,C indisponible
+region,failureC,1,57,write,B,B,ok,3.3918,0,0,
+region,failureC,1,58,point,B,B,ok,0.7329,0,32,433244
+region,failureC,1,59,regional,A,A,ok,84.2105,0,12,260085045
+region,failureC,1,60,point,C,C,unavailable,0.0066,0,0,C indisponible
+region,failureC,1,61,point,B,B,ok,1.0086,0,32,576806
+region,failureC,1,62,write,B,B,ok,4.6722,0,0,
+region,failureC,1,63,point,C,C,unavailable,0.0057,0,0,C indisponible
+region,failureC,1,64,write,C,C,unavailable,0.0028,0,0,C indisponible
+region,failureC,1,65,write,A,A,ok,3.5874,0,0,
+region,failureC,1,66,point,A,A,ok,0.6575,0,31,34662
+region,failureC,1,67,point,C,C,unavailable,0.0042,0,0,C indisponible
+region,failureC,1,68,point,B,B,ok,0.6859,0,32,629775
+region,failureC,1,69,point,C,C,unavailable,0.0026,0,0,C indisponible
+region,failureC,1,70,point,B,B,ok,0.6531,0,32,416327
+region,failureC,1,71,write,B,B,ok,4.5095,0,0,
+region,failureC,1,72,point,B,B,ok,0.7503,0,32,606167
+region,failureC,1,73,point,A,A,ok,0.7171,0,32,243986
+region,failureC,1,74,point,B,B,ok,0.6264,0,32,441139
+region,failureC,1,75,point,B,B,ok,0.5979,0,32,547915
+region,failureC,1,76,write,B,B,ok,3.1957,0,0,
+region,failureC,1,77,global,B,"A,B,C",unavailable,192.6499,45,24,C indisponible
+region,failureC,1,78,point,B,B,ok,1.2338,0,32,516269
+region,failureC,1,79,point,B,B,ok,0.7758,0,32,574147
+region,failureC,1,80,point,C,C,unavailable,0.0038,0,0,C indisponible
+region,failureC,1,81,point,C,C,unavailable,0.0012,0,0,C indisponible
+region,failureC,1,82,write,B,B,ok,3.3105,0,0,
+region,failureC,1,83,regional,A,A,ok,93.4167,0,12,260085045
+region,failureC,1,84,write,C,C,unavailable,0.0079,0,0,C indisponible
+region,failureC,1,85,point,A,A,ok,0.8086,0,32,226372
+region,failureC,1,86,point,B,B,ok,0.7439,0,32,382923
+region,failureC,1,87,regional,C,C,unavailable,0.0039,0,0,C indisponible
+region,failureC,1,88,global,A,"A,B,C",unavailable,239.322,60,24,C indisponible
+region,failureC,1,89,point,A,A,ok,1.1303,0,31,26429
+region,failureC,1,90,write,C,C,unavailable,0.006,0,0,C indisponible
+region,failureC,1,91,write,C,C,unavailable,0.002,0,0,C indisponible
+region,failureC,1,92,write,C,C,unavailable,0.0012,0,0,C indisponible
+region,failureC,1,93,point,A,A,ok,0.7673,0,31,22060
+region,failureC,1,94,point,C,C,unavailable,0.0039,0,0,C indisponible
+region,failureC,1,95,write,C,C,unavailable,0.0024,0,0,C indisponible
+region,failureC,1,96,point,A,A,ok,0.6411,0,31,87630
+region,failureC,1,97,global,A,"A,B,C",unavailable,222.8422,60,24,C indisponible
+region,failureC,1,98,write,B,B,ok,4.3891,0,0,
+region,failureC,1,99,regional,C,C,unavailable,0.0073,0,0,C indisponible
+region,failureC,2,0,regional,A,A,ok,84.4992,0,12,260085045
+region,failureC,2,1,point,C,C,unavailable,0.0065,0,0,C indisponible
+region,failureC,2,2,regional,C,C,unavailable,0.0033,0,0,C indisponible
+region,failureC,2,3,point,B,B,ok,0.914,0,33,637193
+region,failureC,2,4,point,B,B,ok,0.7276,0,32,567442
+region,failureC,2,5,point,C,C,unavailable,0.0034,0,0,C indisponible
+region,failureC,2,6,write,B,B,ok,4.7576,0,0,
+region,failureC,2,7,point,B,B,ok,0.7434,0,32,492331
+region,failureC,2,8,global,B,"A,B,C",unavailable,211.0059,45,24,C indisponible
+region,failureC,2,9,point,B,B,ok,1.1533,0,32,611935
+region,failureC,2,10,write,B,B,ok,3.5816,0,0,
+region,failureC,2,11,point,A,A,ok,0.7537,0,32,175148
+region,failureC,2,12,point,C,C,unavailable,0.0046,0,0,C indisponible
+region,failureC,2,13,write,A,A,ok,4.2222,0,0,
+region,failureC,2,14,write,C,C,unavailable,0.0054,0,0,C indisponible
+region,failureC,2,15,point,B,B,ok,0.7103,0,32,337347
+region,failureC,2,16,write,C,C,unavailable,0.0039,0,0,C indisponible
+region,failureC,2,17,write,C,C,unavailable,0.0018,0,0,C indisponible
+region,failureC,2,18,write,A,A,ok,3.1335,0,0,
+region,failureC,2,19,point,C,C,unavailable,0.0037,0,0,C indisponible
+region,failureC,2,20,global,B,"A,B,C",unavailable,223.8896,45,24,C indisponible
+region,failureC,2,21,point,C,C,unavailable,0.0025,0,0,C indisponible
+region,failureC,2,22,write,A,A,ok,5.1535,0,0,
+region,failureC,2,23,point,B,B,ok,0.9644,0,32,621110
+region,failureC,2,24,point,B,B,ok,0.8087,0,32,435388
+region,failureC,2,25,global,B,"A,B,C",unavailable,209.6371,45,24,C indisponible
+region,failureC,2,26,write,C,C,unavailable,0.0041,0,0,C indisponible
+region,failureC,2,27,write,A,A,ok,4.1265,0,0,
+region,failureC,2,28,point,A,A,ok,0.7162,0,31,100779
+region,failureC,2,29,point,C,C,unavailable,0.0044,0,0,C indisponible
+region,failureC,2,30,point,C,C,unavailable,0.0012,0,0,C indisponible
+region,failureC,2,31,point,C,C,unavailable,0.0008,0,0,C indisponible
+region,failureC,2,32,point,C,C,unavailable,0.0007,0,0,C indisponible
+region,failureC,2,33,write,C,C,unavailable,0.0021,0,0,C indisponible
+region,failureC,2,34,point,C,C,unavailable,0.0006,0,0,C indisponible
+region,failureC,2,35,regional,A,A,ok,86.0082,0,12,260085045
+region,failureC,2,36,write,A,A,ok,4.6466,0,0,
+region,failureC,2,37,global,A,"A,B,C",unavailable,225.4737,60,24,C indisponible
+region,failureC,2,38,point,B,B,ok,1.2735,0,32,438661
+region,failureC,2,39,point,A,A,ok,0.8643,0,32,312261
+region,failureC,2,40,point,A,A,ok,0.6767,0,33,153999
+region,failureC,2,41,global,C,"A,B,C",unavailable,233.0386,65,24,C indisponible
+region,failureC,2,42,regional,B,B,ok,88.6596,0,12,260165123
+region,failureC,2,43,point,B,B,ok,0.8765,0,32,414782
+region,failureC,2,44,point,C,C,unavailable,0.0057,0,0,C indisponible
+region,failureC,2,45,write,A,A,ok,3.8557,0,0,
+region,failureC,2,46,point,B,B,ok,0.7415,0,32,601634
+region,failureC,2,47,point,B,B,ok,0.6284,0,32,484364
+region,failureC,2,48,write,C,C,unavailable,0.0056,0,0,C indisponible
+region,failureC,2,49,write,A,A,ok,4.4619,0,0,
+region,failureC,2,50,point,B,B,ok,0.79,0,32,643545
+region,failureC,2,51,point,C,C,unavailable,0.0051,0,0,C indisponible
+region,failureC,2,52,regional,B,B,ok,87.8835,0,12,260165123
+region,failureC,2,53,global,C,"A,B,C",unavailable,238.6743,65,24,C indisponible
+region,failureC,2,54,global,A,"A,B,C",unavailable,238.6529,60,24,C indisponible
+region,failureC,2,55,point,C,C,unavailable,0.0027,0,0,C indisponible
+region,failureC,2,56,point,B,B,ok,1.2207,0,31,610712
+region,failureC,2,57,regional,A,A,ok,95.5369,0,12,260085045
+region,failureC,2,58,point,B,B,ok,0.8881,0,32,608647
+region,failureC,2,59,write,C,C,unavailable,0.0066,0,0,C indisponible
+region,failureC,2,60,point,C,C,unavailable,0.0014,0,0,C indisponible
+region,failureC,2,61,write,A,A,ok,5.0075,0,0,
+region,failureC,2,62,regional,C,C,unavailable,0.0082,0,0,C indisponible
+region,failureC,2,63,write,C,C,unavailable,0.0025,0,0,C indisponible
+region,failureC,2,64,write,B,B,ok,4.5245,0,0,
+region,failureC,2,65,write,B,B,ok,5.0625,0,0,
+region,failureC,2,66,global,C,"A,B,C",unavailable,237.4502,65,24,C indisponible
+region,failureC,2,67,point,B,B,ok,0.8467,0,32,337473
+region,failureC,2,68,write,B,B,ok,4.6622,0,0,
+region,failureC,2,69,regional,C,C,unavailable,0.0072,0,0,C indisponible
+region,failureC,2,70,point,C,C,unavailable,0.0016,0,0,C indisponible
+region,failureC,2,71,point,B,B,ok,0.7168,0,32,593525
+region,failureC,2,72,global,A,"A,B,C",unavailable,232.3098,60,24,C indisponible
+region,failureC,2,73,write,A,A,ok,4.0,0,0,
+region,failureC,2,74,point,A,A,ok,0.6848,0,32,233783
+region,failureC,2,75,write,B,B,ok,4.5593,0,0,
+region,failureC,2,76,point,A,A,ok,0.7593,0,31,68311
+region,failureC,2,77,write,B,B,ok,3.3056,0,0,
+region,failureC,2,78,write,C,C,unavailable,0.0064,0,0,C indisponible
+region,failureC,2,79,regional,A,A,ok,84.9166,0,12,260085045
+region,failureC,2,80,point,B,B,ok,0.9528,0,32,545383
+region,failureC,2,81,write,B,B,ok,4.6873,0,0,
+region,failureC,2,82,point,B,B,ok,0.7006,0,32,656567
+region,failureC,2,83,point,C,C,unavailable,0.0038,0,0,C indisponible
+region,failureC,2,84,point,A,A,ok,0.7977,0,31,64083
+region,failureC,2,85,point,A,A,ok,0.6422,0,32,177758
+region,failureC,2,86,point,C,C,unavailable,0.0035,0,0,C indisponible
+region,failureC,2,87,point,C,C,unavailable,0.0013,0,0,C indisponible
+region,failureC,2,88,write,A,A,ok,3.3068,0,0,
+region,failureC,2,89,write,C,C,unavailable,0.0049,0,0,C indisponible
+region,failureC,2,90,global,C,"A,B,C",unavailable,239.4747,65,24,C indisponible
+region,failureC,2,91,point,A,A,ok,0.9282,0,32,222673
+region,failureC,2,92,point,A,A,ok,0.6838,0,32,275512
+region,failureC,2,93,regional,A,A,ok,88.1248,0,12,260085045
+region,failureC,2,94,write,C,C,unavailable,0.0135,0,0,C indisponible
+region,failureC,2,95,point,A,A,ok,0.9986,0,30,240010
+region,failureC,2,96,point,B,B,ok,0.788,0,32,389713
+region,failureC,2,97,point,A,A,ok,0.681,0,32,163551
+region,failureC,2,98,write,B,B,ok,4.6308,0,0,
+region,failureC,2,99,point,B,B,ok,0.766,0,32,569248
+region,failureC,3,0,point,C,C,unavailable,0.0089,0,0,C indisponible
+region,failureC,3,1,point,A,A,ok,0.7572,0,31,150843
+region,failureC,3,2,global,B,"A,B,C",unavailable,228.4518,45,24,C indisponible
+region,failureC,3,3,point,B,B,ok,1.1642,0,32,637738
+region,failureC,3,4,point,C,C,unavailable,0.0048,0,0,C indisponible
+region,failureC,3,5,write,B,B,ok,4.8007,0,0,
+region,failureC,3,6,point,B,B,ok,0.7539,0,32,438125
+region,failureC,3,7,write,C,C,unavailable,0.0059,0,0,C indisponible
+region,failureC,3,8,write,B,B,ok,3.3888,0,0,
+region,failureC,3,9,regional,A,A,ok,94.4179,0,12,260085045
+region,failureC,3,10,point,C,C,unavailable,0.0061,0,0,C indisponible
+region,failureC,3,11,write,C,C,unavailable,0.0025,0,0,C indisponible
+region,failureC,3,12,global,B,"A,B,C",unavailable,215.4646,45,24,C indisponible
+region,failureC,3,13,point,B,B,ok,1.2135,0,31,430853
+region,failureC,3,14,write,B,B,ok,3.5163,0,0,
+region,failureC,3,15,regional,B,B,ok,88.0094,0,12,260165123
+region,failureC,3,16,point,B,B,ok,0.8267,0,32,536209
+region,failureC,3,17,point,B,B,ok,0.7077,0,32,481541
+region,failureC,3,18,write,A,A,ok,4.5987,0,0,
+region,failureC,3,19,point,A,A,ok,0.903,0,32,122947
+region,failureC,3,20,write,C,C,unavailable,0.0064,0,0,C indisponible
+region,failureC,3,21,regional,B,B,ok,86.8891,0,12,260165123
+region,failureC,3,22,point,C,C,unavailable,0.0071,0,0,C indisponible
+region,failureC,3,23,regional,C,C,unavailable,0.0031,0,0,C indisponible
+region,failureC,3,24,point,A,A,ok,1.0105,0,30,6880
+region,failureC,3,25,point,B,B,ok,0.671,0,32,340597
+region,failureC,3,26,point,A,A,ok,0.6069,0,32,215684
+region,failureC,3,27,point,A,A,ok,0.7564,0,32,165917
+region,failureC,3,28,regional,B,B,ok,86.1695,0,12,260165123
+region,failureC,3,29,point,B,B,ok,0.866,0,32,367343
+region,failureC,3,30,write,A,A,ok,4.6944,0,0,
+region,failureC,3,31,point,A,A,ok,0.7178,0,32,122342
+region,failureC,3,32,global,C,"A,B,C",unavailable,232.338,65,24,C indisponible
+region,failureC,3,33,write,A,A,ok,3.8016,0,0,
+region,failureC,3,34,write,B,B,ok,4.4113,0,0,
+region,failureC,3,35,write,A,A,ok,3.1976,0,0,
+region,failureC,3,36,write,B,B,ok,4.3039,0,0,
+region,failureC,3,37,point,C,C,unavailable,0.0048,0,0,C indisponible
+region,failureC,3,38,point,B,B,ok,0.7046,0,33,418498
+region,failureC,3,39,point,C,C,unavailable,0.0031,0,0,C indisponible
+region,failureC,3,40,write,A,A,ok,3.4418,0,0,
+region,failureC,3,41,point,C,C,unavailable,0.004,0,0,C indisponible
+region,failureC,3,42,regional,C,C,unavailable,0.0025,0,0,C indisponible
+region,failureC,3,43,global,C,"A,B,C",unavailable,234.3429,65,24,C indisponible
+region,failureC,3,44,point,C,C,unavailable,0.0016,0,0,C indisponible
+region,failureC,3,45,regional,B,B,ok,88.8683,0,12,260165123
+region,failureC,3,46,global,A,"A,B,C",unavailable,239.0221,60,24,C indisponible
+region,failureC,3,47,point,B,B,ok,1.0964,0,33,335696
+region,failureC,3,48,regional,C,C,unavailable,0.0048,0,0,C indisponible
+region,failureC,3,49,point,B,B,ok,0.8548,0,32,565181
+region,failureC,3,50,point,A,A,ok,0.6814,0,32,309262
+region,failureC,3,51,write,C,C,unavailable,0.0037,0,0,C indisponible
+region,failureC,3,52,write,B,B,ok,3.4256,0,0,
+region,failureC,3,53,global,B,"A,B,C",unavailable,210.8668,45,24,C indisponible
+region,failureC,3,54,point,B,B,ok,1.1237,0,32,383785
+region,failureC,3,55,point,B,B,ok,0.6813,0,32,526626
+region,failureC,3,56,regional,B,B,ok,86.6182,0,12,260165123
+region,failureC,3,57,point,C,C,unavailable,0.0062,0,0,C indisponible
+region,failureC,3,58,point,B,B,ok,0.8356,0,32,420895
+region,failureC,3,59,write,C,C,unavailable,0.0038,0,0,C indisponible
+region,failureC,3,60,point,A,A,ok,0.723,0,32,258528
+region,failureC,3,61,point,C,C,unavailable,0.0026,0,0,C indisponible
+region,failureC,3,62,point,B,B,ok,0.6147,0,32,395318
+region,failureC,3,63,write,A,A,ok,3.4584,0,0,
+region,failureC,3,64,point,A,A,ok,0.6452,0,31,170288
+region,failureC,3,65,point,C,C,unavailable,0.0042,0,0,C indisponible
+region,failureC,3,66,global,C,"A,B,C",unavailable,225.5875,65,24,C indisponible
+region,failureC,3,67,write,B,B,ok,4.7424,0,0,
+region,failureC,3,68,point,C,C,unavailable,0.0048,0,0,C indisponible
+region,failureC,3,69,point,A,A,ok,0.7657,0,30,7033
+region,failureC,3,70,write,B,B,ok,3.2162,0,0,
+region,failureC,3,71,point,A,A,ok,0.7007,0,32,243701
+region,failureC,3,72,point,A,A,ok,0.7186,0,32,202472
+region,failureC,3,73,write,C,C,unavailable,0.005,0,0,C indisponible
+region,failureC,3,74,write,B,B,ok,4.3766,0,0,
+region,failureC,3,75,regional,B,B,ok,88.0823,0,12,260165123
+region,failureC,3,76,global,A,"A,B,C",unavailable,263.9535,60,24,C indisponible
+region,failureC,3,77,write,B,B,ok,6.3583,0,0,
+region,failureC,3,78,write,A,A,ok,4.3586,0,0,
+region,failureC,3,79,write,C,C,unavailable,0.0083,0,0,C indisponible
+region,failureC,3,80,point,C,C,unavailable,0.0021,0,0,C indisponible
+region,failureC,3,81,point,B,B,ok,0.8734,0,32,555152
+region,failureC,3,82,point,B,B,ok,0.8867,0,32,411857
+region,failureC,3,83,write,C,C,unavailable,0.006,0,0,C indisponible
+region,failureC,3,84,write,B,B,ok,5.5904,0,0,
+region,failureC,3,85,point,C,C,unavailable,0.007,0,0,C indisponible
+region,failureC,3,86,point,C,C,unavailable,0.002,0,0,C indisponible
+region,failureC,3,87,point,A,A,ok,1.021,0,31,210135
+region,failureC,3,88,write,B,B,ok,4.2628,0,0,
+region,failureC,3,89,point,A,A,ok,0.9265,0,32,327974
+region,failureC,3,90,global,C,"A,B,C",unavailable,291.6743,65,24,C indisponible
+region,failureC,3,91,write,B,B,ok,5.3985,0,0,
+region,failureC,3,92,global,A,"A,B,C",unavailable,260.7313,60,24,C indisponible
+region,failureC,3,93,point,C,C,unavailable,0.003,0,0,C indisponible
+region,failureC,3,94,write,B,B,ok,4.3847,0,0,
+region,failureC,3,95,point,A,A,ok,1.0131,0,31,64147
+region,failureC,3,96,point,A,A,ok,0.7467,0,31,310240
+region,failureC,3,97,point,B,B,ok,0.7199,0,33,452793
+region,failureC,3,98,write,B,B,ok,5.1579,0,0,
+region,failureC,3,99,point,C,C,unavailable,0.0054,0,0,C indisponible
+region,failureC,4,0,point,A,A,ok,0.7859,0,32,153429
+region,failureC,4,1,point,B,B,ok,0.7182,0,32,598317
+region,failureC,4,2,write,C,C,unavailable,0.006,0,0,C indisponible
+region,failureC,4,3,point,C,C,unavailable,0.0015,0,0,C indisponible
+region,failureC,4,4,point,A,A,ok,0.7797,0,31,11137
+region,failureC,4,5,regional,B,B,ok,94.0912,0,12,260165123
+region,failureC,4,6,point,A,A,ok,0.9365,0,31,300310
+region,failureC,4,7,write,C,C,unavailable,0.0055,0,0,C indisponible
+region,failureC,4,8,point,C,C,unavailable,0.0012,0,0,C indisponible
+region,failureC,4,9,write,B,B,ok,3.599,0,0,
+region,failureC,4,10,point,B,B,ok,0.6618,0,32,569801
+region,failureC,4,11,write,C,C,unavailable,0.005,0,0,C indisponible
+region,failureC,4,12,global,A,"A,B,C",unavailable,233.4337,60,24,C indisponible
+region,failureC,4,13,point,A,A,ok,1.2526,0,32,129866
+region,failureC,4,14,global,C,"A,B,C",unavailable,240.2162,65,24,C indisponible
+region,failureC,4,15,point,B,B,ok,0.9388,0,32,641382
+region,failureC,4,16,point,A,A,ok,0.8919,0,32,111809
+region,failureC,4,17,regional,A,A,ok,89.7755,0,12,260085045
+region,failureC,4,18,point,C,C,unavailable,0.0066,0,0,C indisponible
+region,failureC,4,19,point,B,B,ok,0.9018,0,31,460351
+region,failureC,4,20,point,C,C,unavailable,0.0034,0,0,C indisponible
+region,failureC,4,21,point,A,A,ok,0.681,0,31,83046
+region,failureC,4,22,write,A,A,ok,4.564,0,0,
+region,failureC,4,23,write,B,B,ok,4.6028,0,0,
+region,failureC,4,24,point,C,C,unavailable,0.0053,0,0,C indisponible
+region,failureC,4,25,point,B,B,ok,0.7658,0,32,659985
+region,failureC,4,26,point,C,C,unavailable,0.0027,0,0,C indisponible
+region,failureC,4,27,global,C,"A,B,C",unavailable,251.8968,65,24,C indisponible
+region,failureC,4,28,write,B,B,ok,4.7669,0,0,
+region,failureC,4,29,point,B,B,ok,0.8144,0,32,422548
+region,failureC,4,30,point,B,B,ok,0.6297,0,32,371128
+region,failureC,4,31,regional,A,A,ok,88.3541,0,12,260085045
+region,failureC,4,32,write,B,B,ok,5.1891,0,0,
+region,failureC,4,33,point,B,B,ok,0.7844,0,32,474858
+region,failureC,4,34,write,A,A,ok,3.269,0,0,
+region,failureC,4,35,write,A,A,ok,4.5201,0,0,
+region,failureC,4,36,global,B,"A,B,C",unavailable,223.6444,45,24,C indisponible
+region,failureC,4,37,point,C,C,unavailable,0.002,0,0,C indisponible
+region,failureC,4,38,point,B,B,ok,1.418,0,32,532241
+region,failureC,4,39,point,C,C,unavailable,0.004,0,0,C indisponible
+region,failureC,4,40,point,B,B,ok,0.7986,0,32,447232
+region,failureC,4,41,point,B,B,ok,0.8619,0,32,347973
+region,failureC,4,42,write,A,A,ok,3.6421,0,0,
+region,failureC,4,43,point,C,C,unavailable,0.0048,0,0,C indisponible
+region,failureC,4,44,write,C,C,unavailable,0.0026,0,0,C indisponible
+region,failureC,4,45,point,C,C,unavailable,0.0009,0,0,C indisponible
+region,failureC,4,46,point,C,C,unavailable,0.0006,0,0,C indisponible
+region,failureC,4,47,point,C,C,unavailable,0.0006,0,0,C indisponible
+region,failureC,4,48,point,B,B,ok,0.7318,0,32,372267
+region,failureC,4,49,point,A,A,ok,0.7188,0,32,253049
+region,failureC,4,50,point,C,C,unavailable,0.0056,0,0,C indisponible
+region,failureC,4,51,point,A,A,ok,0.7756,0,32,310794
+region,failureC,4,52,write,C,C,unavailable,0.0049,0,0,C indisponible
+region,failureC,4,53,point,C,C,unavailable,0.0012,0,0,C indisponible
+region,failureC,4,54,regional,C,C,unavailable,0.0023,0,0,C indisponible
+region,failureC,4,55,point,A,A,ok,0.7853,0,31,240712
+region,failureC,4,56,point,C,C,unavailable,0.0037,0,0,C indisponible
+region,failureC,4,57,regional,B,B,ok,120.8475,0,12,260165123
+region,failureC,4,58,write,B,B,ok,4.9214,0,0,
+region,failureC,4,59,write,B,B,ok,3.6093,0,0,
+region,failureC,4,60,global,C,"A,B,C",unavailable,237.0058,65,24,C indisponible
+region,failureC,4,61,point,B,B,ok,0.8984,0,32,629878
+region,failureC,4,62,point,B,B,ok,0.6375,0,32,493783
+region,failureC,4,63,write,C,C,unavailable,0.0047,0,0,C indisponible
+region,failureC,4,64,global,A,"A,B,C",unavailable,241.5423,60,24,C indisponible
+region,failureC,4,65,regional,C,C,unavailable,0.0045,0,0,C indisponible
+region,failureC,4,66,write,B,B,ok,5.0194,0,0,
+region,failureC,4,67,point,C,C,unavailable,0.005,0,0,C indisponible
+region,failureC,4,68,point,A,A,ok,0.8369,0,31,77841
+region,failureC,4,69,write,A,A,ok,3.314,0,0,
+region,failureC,4,70,point,B,B,ok,0.7097,0,32,638152
+region,failureC,4,71,write,B,B,ok,4.1923,0,0,
+region,failureC,4,72,regional,B,B,ok,99.7913,0,12,260165123
+region,failureC,4,73,write,C,C,unavailable,0.0072,0,0,C indisponible
+region,failureC,4,74,point,C,C,unavailable,0.0014,0,0,C indisponible
+region,failureC,4,75,regional,B,B,ok,94.6613,0,12,260165123
+region,failureC,4,76,write,A,A,ok,5.1608,0,0,
+region,failureC,4,77,write,C,C,unavailable,0.0073,0,0,C indisponible
+region,failureC,4,78,regional,C,C,unavailable,0.0033,0,0,C indisponible
+region,failureC,4,79,point,A,A,ok,0.7986,0,32,244056
+region,failureC,4,80,global,A,"A,B,C",unavailable,243.2769,60,24,C indisponible
+region,failureC,4,81,regional,B,B,ok,90.3628,0,12,260165123
+region,failureC,4,82,global,A,"A,B,C",unavailable,238.1667,60,24,C indisponible
+region,failureC,4,83,point,B,B,ok,1.1007,0,32,454665
+region,failureC,4,84,point,B,B,ok,0.7469,0,32,657489
+region,failureC,4,85,write,B,B,ok,4.725,0,0,
+region,failureC,4,86,write,B,B,ok,3.5163,0,0,
+region,failureC,4,87,global,B,"A,B,C",unavailable,231.8422,45,24,C indisponible
+region,failureC,4,88,point,B,B,ok,1.1023,0,33,551898
+region,failureC,4,89,point,C,C,unavailable,0.0035,0,0,C indisponible
+region,failureC,4,90,point,B,B,ok,0.6563,0,33,516792
+region,failureC,4,91,write,B,B,ok,4.5074,0,0,
+region,failureC,4,92,write,A,A,ok,3.3598,0,0,
+region,failureC,4,93,write,B,B,ok,4.3983,0,0,
+region,failureC,4,94,point,C,C,unavailable,0.0051,0,0,C indisponible
+region,failureC,4,95,point,B,B,ok,0.6993,0,32,571083
+region,failureC,4,96,global,C,"A,B,C",unavailable,230.6169,65,24,C indisponible
+region,failureC,4,97,write,A,A,ok,3.914,0,0,
+region,failureC,4,98,write,A,A,ok,4.2182,0,0,
+region,failureC,4,99,write,A,A,ok,3.098,0,0,
+region,failureC,5,0,regional,A,A,ok,89.517,0,12,260085045
+region,failureC,5,1,write,A,A,ok,5.2598,0,0,
+region,failureC,5,2,write,C,C,unavailable,0.0101,0,0,C indisponible
+region,failureC,5,3,global,C,"A,B,C",unavailable,262.8377,65,24,C indisponible
+region,failureC,5,4,global,A,"A,B,C",unavailable,234.7171,60,24,C indisponible
+region,failureC,5,5,point,A,A,ok,1.1522,0,31,160985
+region,failureC,5,6,point,B,B,ok,0.8153,0,31,480211
+region,failureC,5,7,point,C,C,unavailable,0.0039,0,0,C indisponible
+region,failureC,5,8,write,B,B,ok,3.5183,0,0,
+region,failureC,5,9,write,C,C,unavailable,0.0054,0,0,C indisponible
+region,failureC,5,10,global,B,"A,B,C",unavailable,225.6262,45,24,C indisponible
+region,failureC,5,11,point,A,A,ok,1.3681,0,31,130821
+region,failureC,5,12,point,B,B,ok,0.8578,0,32,338829
+region,failureC,5,13,point,C,C,unavailable,0.0041,0,0,C indisponible
+region,failureC,5,14,write,C,C,unavailable,0.0028,0,0,C indisponible
+region,failureC,5,15,point,A,A,ok,0.7442,0,32,241146
+region,failureC,5,16,write,C,C,unavailable,0.0033,0,0,C indisponible
+region,failureC,5,17,point,B,B,ok,0.6739,0,32,449281
+region,failureC,5,18,write,C,C,unavailable,0.0032,0,0,C indisponible
+region,failureC,5,19,write,B,B,ok,4.5788,0,0,
+region,failureC,5,20,point,B,B,ok,0.8485,0,33,451792
+region,failureC,5,21,regional,A,A,ok,92.6418,0,12,260085045
+region,failureC,5,22,regional,C,C,unavailable,0.0085,0,0,C indisponible
+region,failureC,5,23,global,C,"A,B,C",unavailable,250.4161,65,24,C indisponible
+region,failureC,5,24,write,C,C,unavailable,0.0036,0,0,C indisponible
+region,failureC,5,25,write,B,B,ok,4.9659,0,0,
+region,failureC,5,26,point,C,C,unavailable,0.0046,0,0,C indisponible
+region,failureC,5,27,point,C,C,unavailable,0.0013,0,0,C indisponible
+region,failureC,5,28,point,A,A,ok,0.8186,0,32,219357
+region,failureC,5,29,write,C,C,unavailable,0.0047,0,0,C indisponible
+region,failureC,5,30,write,B,B,ok,3.575,0,0,
+region,failureC,5,31,point,A,A,ok,0.7175,0,31,46188
+region,failureC,5,32,regional,A,A,ok,90.5473,0,12,260085045
+region,failureC,5,33,write,C,C,unavailable,0.0074,0,0,C indisponible
+region,failureC,5,34,point,B,B,ok,0.8652,0,32,482973
+region,failureC,5,35,point,A,A,ok,0.7193,0,32,266580
+region,failureC,5,36,point,A,A,ok,0.6358,0,30,2273
+region,failureC,5,37,point,C,C,unavailable,0.0041,0,0,C indisponible
+region,failureC,5,38,point,B,B,ok,0.6976,0,32,633589
+region,failureC,5,39,write,B,B,ok,4.6288,0,0,
+region,failureC,5,40,point,A,A,ok,0.8071,0,32,184736
+region,failureC,5,41,point,A,A,ok,0.7001,0,30,10705
+region,failureC,5,42,write,B,B,ok,3.4855,0,0,
+region,failureC,5,43,write,C,C,unavailable,0.0059,0,0,C indisponible
+region,failureC,5,44,point,B,B,ok,0.6453,0,32,493327
+region,failureC,5,45,regional,A,A,ok,86.0824,0,12,260085045
+region,failureC,5,46,write,B,B,ok,5.1276,0,0,
+region,failureC,5,47,point,B,B,ok,0.7614,0,32,532709
+region,failureC,5,48,point,A,A,ok,0.7472,0,31,63459
+region,failureC,5,49,point,A,A,ok,0.7483,0,32,261764
+region,failureC,5,50,point,A,A,ok,0.8106,0,32,311979
+region,failureC,5,51,point,B,B,ok,0.6895,0,32,653401
+region,failureC,5,52,global,A,"A,B,C",unavailable,226.9339,60,24,C indisponible
+region,failureC,5,53,point,C,C,unavailable,0.0025,0,0,C indisponible
+region,failureC,5,54,write,A,A,ok,4.0834,0,0,
+region,failureC,5,55,point,B,B,ok,0.7601,0,31,400430
+region,failureC,5,56,point,A,A,ok,0.6876,0,32,143542
+region,failureC,5,57,point,A,A,ok,0.6814,0,30,8154
+region,failureC,5,58,point,A,A,ok,0.6337,0,32,258372
+region,failureC,5,59,write,B,B,ok,4.2512,0,0,
+region,failureC,5,60,point,C,C,unavailable,0.0054,0,0,C indisponible
+region,failureC,5,61,point,B,B,ok,0.7135,0,33,617498
+region,failureC,5,62,point,A,A,ok,0.7028,0,32,141179
+region,failureC,5,63,point,B,B,ok,0.6457,0,32,521259
+region,failureC,5,64,point,B,B,ok,0.6164,0,32,357155
+region,failureC,5,65,point,B,B,ok,0.7134,0,33,409792
+region,failureC,5,66,global,B,"A,B,C",unavailable,224.0972,45,24,C indisponible
+region,failureC,5,67,point,B,B,ok,1.0887,0,32,353142
+region,failureC,5,68,write,A,A,ok,3.6682,0,0,
+region,failureC,5,69,write,A,A,ok,4.3197,0,0,
+region,failureC,5,70,write,A,A,ok,4.4506,0,0,
+region,failureC,5,71,regional,A,A,ok,88.3479,0,12,260085045
+region,failureC,5,72,write,B,B,ok,4.7724,0,0,
+region,failureC,5,73,point,C,C,unavailable,0.0074,0,0,C indisponible
+region,failureC,5,74,point,C,C,unavailable,0.0021,0,0,C indisponible
+region,failureC,5,75,global,A,"A,B,C",unavailable,244.4027,60,24,C indisponible
+region,failureC,5,76,global,B,"A,B,C",unavailable,225.6786,45,24,C indisponible
+region,failureC,5,77,write,A,A,ok,4.3145,0,0,
+region,failureC,5,78,point,B,B,ok,0.8353,0,33,531095
+region,failureC,5,79,point,B,B,ok,0.9051,0,32,626471
+region,failureC,5,80,point,A,A,ok,0.7524,0,32,329587
+region,failureC,5,81,write,B,B,ok,4.3835,0,0,
+region,failureC,5,82,point,A,A,ok,0.8434,0,32,297812
+region,failureC,5,83,global,B,"A,B,C",unavailable,229.9299,45,24,C indisponible
+region,failureC,5,84,point,A,A,ok,1.2696,0,32,277256
+region,failureC,5,85,point,C,C,unavailable,0.0041,0,0,C indisponible
+region,failureC,5,86,write,C,C,unavailable,0.0025,0,0,C indisponible
+region,failureC,5,87,regional,C,C,unavailable,0.0021,0,0,C indisponible
+region,failureC,5,88,global,A,"A,B,C",unavailable,239.9467,60,24,C indisponible
+region,failureC,5,89,point,B,B,ok,1.1721,0,32,628448
+region,failureC,5,90,write,C,C,unavailable,0.0063,0,0,C indisponible
+region,failureC,5,91,regional,A,A,ok,94.0051,0,12,260085045
+region,failureC,5,92,write,A,A,ok,5.2131,0,0,
+region,failureC,5,93,point,A,A,ok,0.8176,0,32,301860
+region,failureC,5,94,point,C,C,unavailable,0.006,0,0,C indisponible
+region,failureC,5,95,write,C,C,unavailable,0.0033,0,0,C indisponible
+region,failureC,5,96,regional,B,B,ok,96.424,0,12,260165123
+region,failureC,5,97,write,B,B,ok,5.2198,0,0,
+region,failureC,5,98,point,B,B,ok,0.8644,0,31,660773
+region,failureC,5,99,regional,C,C,unavailable,0.0066,0,0,C indisponible
+hash,normal,1,0,write,C,C,ok,3.5433,0,0,
+hash,normal,1,1,point,C,A,ok,41.8347,40,32,829324
+hash,normal,1,2,write,A,B,ok,26.2462,20,0,
+hash,normal,1,3,point,C,A,ok,42.012,40,33,727699
+hash,normal,1,4,point,B,A,ok,21.8805,20,32,348955
+hash,normal,1,5,global,B,"A,B,C",ok,342.6626,45,36,780500000
+hash,normal,1,6,point,A,C,ok,41.9233,40,31,330231
+hash,normal,1,7,write,C,A,ok,46.0173,40,0,
+hash,normal,1,8,write,C,B,ok,29.2634,25,0,
+hash,normal,1,9,write,C,C,ok,4.7264,0,0,
+hash,normal,1,10,point,A,B,ok,21.9937,20,32,142931
+hash,normal,1,11,write,A,B,ok,24.6916,20,0,
+hash,normal,1,12,point,B,C,ok,26.9724,25,31,510981
+hash,normal,1,13,write,C,A,ok,45.7598,40,0,
+hash,normal,1,14,point,A,A,ok,1.0236,0,32,319480
+hash,normal,1,15,write,C,C,ok,3.6236,0,0,
+hash,normal,1,16,write,B,A,ok,25.7917,20,0,
+hash,normal,1,17,point,B,C,ok,26.9025,25,33,666198
+hash,normal,1,18,regional,A,"A,B,C",ok,194.7701,60,33,260085045
+hash,normal,1,19,point,A,A,ok,1.2415,0,31,36877
+hash,normal,1,20,global,C,"A,B,C",ok,343.9572,65,36,780500000
+hash,normal,1,21,global,B,"A,B,C",ok,322.2101,45,36,780500000
+hash,normal,1,22,point,A,A,ok,2.0233,0,31,81559
+hash,normal,1,23,write,A,B,ok,25.5964,20,0,
+hash,normal,1,24,point,A,A,ok,1.0448,0,31,89617
+hash,normal,1,25,point,C,C,ok,1.0377,0,32,725916
+hash,normal,1,26,point,C,B,ok,26.9647,25,32,882989
+hash,normal,1,27,regional,C,"A,B,C",ok,201.748,65,33,260249832
+hash,normal,1,28,write,A,A,ok,5.116,0,0,
+hash,normal,1,29,global,C,"A,B,C",ok,343.0464,65,36,780500000
+hash,normal,1,30,regional,C,"A,B,C",ok,201.8754,65,33,260249832
+hash,normal,1,31,write,B,A,ok,24.4961,20,0,
+hash,normal,1,32,regional,B,"A,B,C",ok,182.4657,45,33,260165123
+hash,normal,1,33,point,A,B,ok,22.12,20,32,201971
+hash,normal,1,34,point,C,A,ok,41.3112,40,32,766207
+hash,normal,1,35,write,A,B,ok,26.3423,20,0,
+hash,normal,1,36,point,C,C,ok,1.3459,0,32,721017
+hash,normal,1,37,point,A,B,ok,22.2238,20,32,209279
+hash,normal,1,38,regional,B,"A,B,C",ok,189.6999,45,33,260165123
+hash,normal,1,39,point,B,A,ok,21.7176,20,32,549166
+hash,normal,1,40,point,B,C,ok,27.2695,25,33,539496
+hash,normal,1,41,global,B,"A,B,C",ok,328.0499,45,36,780500000
+hash,normal,1,42,write,C,C,ok,5.3172,0,0,
+hash,normal,1,43,point,C,B,ok,26.4525,25,32,892772
+hash,normal,1,44,point,C,C,ok,0.9694,0,32,801177
+hash,normal,1,45,point,B,A,ok,21.9705,20,32,518752
+hash,normal,1,46,write,A,A,ok,5.9105,0,0,
+hash,normal,1,47,point,B,C,ok,26.7623,25,32,588516
+hash,normal,1,48,global,B,"A,B,C",ok,332.2944,45,36,780500000
+hash,normal,1,49,write,C,A,ok,45.255,40,0,
+hash,normal,1,50,point,B,A,ok,21.6965,20,32,458626
+hash,normal,1,51,point,C,A,ok,41.5362,40,32,779674
+hash,normal,1,52,global,C,"A,B,C",ok,366.5176,65,36,780500000
+hash,normal,1,53,write,B,B,ok,6.1207,0,0,
+hash,normal,1,54,point,C,C,ok,1.073,0,31,710319
+hash,normal,1,55,point,B,B,ok,1.4927,0,32,426407
+hash,normal,1,56,regional,C,"A,B,C",ok,197.895,65,33,260249832
+hash,normal,1,57,write,B,C,ok,29.7288,25,0,
+hash,normal,1,58,point,B,B,ok,0.969,0,32,433244
+hash,normal,1,59,regional,A,"A,B,C",ok,197.2306,60,33,260085045
+hash,normal,1,60,point,C,C,ok,1.042,0,32,944049
+hash,normal,1,61,point,B,B,ok,0.9199,0,32,576806
+hash,normal,1,62,write,B,B,ok,3.7412,0,0,
+hash,normal,1,63,point,C,B,ok,26.9489,25,32,966785
+hash,normal,1,64,write,C,A,ok,45.6621,40,0,
+hash,normal,1,65,write,A,B,ok,24.7373,20,0,
+hash,normal,1,66,point,A,C,ok,41.4195,40,31,34662
+hash,normal,1,67,point,C,C,ok,0.6784,0,32,991422
+hash,normal,1,68,point,B,C,ok,26.6595,25,32,629775
+hash,normal,1,69,point,C,C,ok,0.8221,0,33,819195
+hash,normal,1,70,point,B,B,ok,1.0032,0,32,416327
+hash,normal,1,71,write,B,B,ok,4.8972,0,0,
+hash,normal,1,72,point,B,B,ok,1.1571,0,32,606167
+hash,normal,1,73,point,A,B,ok,21.7478,20,32,243986
+hash,normal,1,74,point,B,A,ok,21.7797,20,32,441139
+hash,normal,1,75,point,B,A,ok,21.734,20,32,547915
+hash,normal,1,76,write,B,A,ok,25.8197,20,0,
+hash,normal,1,77,global,B,"A,B,C",ok,333.679,45,36,780500000
+hash,normal,1,78,point,B,B,ok,0.941,0,32,516269
+hash,normal,1,79,point,B,A,ok,21.5335,20,32,574147
+hash,normal,1,80,point,C,C,ok,0.7353,0,32,937827
+hash,normal,1,81,point,C,A,ok,41.5212,40,32,865129
+hash,normal,1,82,write,B,A,ok,24.5059,20,0,
+hash,normal,1,83,regional,A,"A,B,C",ok,203.4016,60,33,260085045
+hash,normal,1,84,write,C,C,ok,6.2609,0,0,
+hash,normal,1,85,point,A,A,ok,0.8143,0,32,226372
+hash,normal,1,86,point,B,C,ok,26.3687,25,32,382923
+hash,normal,1,87,regional,C,"A,B,C",ok,204.4441,65,33,260249832
+hash,normal,1,88,global,A,"A,B,C",ok,350.7458,60,36,780500000
+hash,normal,1,89,point,A,B,ok,22.014,20,31,26429
+hash,normal,1,90,write,C,C,ok,3.788,0,0,
+hash,normal,1,91,write,C,A,ok,45.7607,40,0,
+hash,normal,1,92,write,C,B,ok,29.5902,25,0,
+hash,normal,1,93,point,A,A,ok,1.2072,0,31,22060
+hash,normal,1,94,point,C,C,ok,0.7252,0,32,959268
+hash,normal,1,95,write,C,B,ok,30.4125,25,0,
+hash,normal,1,96,point,A,C,ok,41.7999,40,31,87630
+hash,normal,1,97,global,A,"A,B,C",ok,354.1355,60,36,780500000
+hash,normal,1,98,write,B,B,ok,5.5509,0,0,
+hash,normal,1,99,regional,C,"A,B,C",ok,199.4725,65,33,260249832
+hash,normal,2,0,regional,A,"A,B,C",ok,218.1966,60,33,260085045
+hash,normal,2,1,point,C,C,ok,0.8644,0,32,858228
+hash,normal,2,2,regional,C,"A,B,C",ok,225.8226,65,33,260249832
+hash,normal,2,3,point,B,B,ok,0.9323,0,33,637193
+hash,normal,2,4,point,B,A,ok,21.5723,20,32,567442
+hash,normal,2,5,point,C,A,ok,41.4112,40,32,925558
+hash,normal,2,6,write,B,A,ok,24.5975,20,0,
+hash,normal,2,7,point,B,A,ok,21.5342,20,32,492331
+hash,normal,2,8,global,B,"A,B,C",ok,306.1626,45,36,780500000
+hash,normal,2,9,point,B,A,ok,21.5996,20,32,611935
+hash,normal,2,10,write,B,B,ok,4.5748,0,0,
+hash,normal,2,11,point,A,B,ok,21.2499,20,32,175148
+hash,normal,2,12,point,C,A,ok,41.3906,40,32,924223
+hash,normal,2,13,write,A,B,ok,25.6652,20,0,
+hash,normal,2,14,write,C,C,ok,3.3437,0,0,
+hash,normal,2,15,point,B,C,ok,26.323,25,32,337347
+hash,normal,2,16,write,C,B,ok,30.5008,25,0,
+hash,normal,2,17,write,C,C,ok,4.4495,0,0,
+hash,normal,2,18,write,A,A,ok,3.2856,0,0,
+hash,normal,2,19,point,C,A,ok,41.5359,40,33,825091
+hash,normal,2,20,global,B,"A,B,C",ok,312.6042,45,36,780500000
+hash,normal,2,21,point,C,C,ok,0.9427,0,32,976437
+hash,normal,2,22,write,A,B,ok,26.0489,20,0,
+hash,normal,2,23,point,B,B,ok,0.7039,0,32,621110
+hash,normal,2,24,point,B,A,ok,21.5089,20,32,435388
+hash,normal,2,25,global,B,"A,B,C",ok,287.9609,45,36,780500000
+hash,normal,2,26,write,C,C,ok,4.909,0,0,
+hash,normal,2,27,write,A,A,ok,4.4872,0,0,
+hash,normal,2,28,point,A,C,ok,41.5655,40,31,100779
+hash,normal,2,29,point,C,A,ok,41.6344,40,32,956434
+hash,normal,2,30,point,C,A,ok,41.4638,40,32,676402
+hash,normal,2,31,point,C,A,ok,41.8248,40,32,906046
+hash,normal,2,32,point,C,B,ok,26.6965,25,33,765596
+hash,normal,2,33,write,C,A,ok,45.9311,40,0,
+hash,normal,2,34,point,C,A,ok,41.4273,40,32,969352
+hash,normal,2,35,regional,A,"A,B,C",ok,231.0001,60,33,260085045
+hash,normal,2,36,write,A,A,ok,4.7992,0,0,
+hash,normal,2,37,global,A,"A,B,C",ok,329.2652,60,36,780500000
+hash,normal,2,38,point,B,A,ok,21.4407,20,32,438661
+hash,normal,2,39,point,A,C,ok,41.6529,40,32,312261
+hash,normal,2,40,point,A,C,ok,41.7379,40,33,153999
+hash,normal,2,41,global,C,"A,B,C",ok,336.5977,65,36,780500000
+hash,normal,2,42,regional,B,"A,B,C",ok,204.4242,45,33,260165123
+hash,normal,2,43,point,B,B,ok,0.9443,0,32,414782
+hash,normal,2,44,point,C,A,ok,41.8789,40,32,967624
+hash,normal,2,45,write,A,A,ok,4.0164,0,0,
+hash,normal,2,46,point,B,B,ok,0.7813,0,32,601634
+hash,normal,2,47,point,B,B,ok,0.6531,0,32,484364
+hash,normal,2,48,write,C,A,ok,45.7682,40,0,
+hash,normal,2,49,write,A,B,ok,24.5236,20,0,
+hash,normal,2,50,point,B,C,ok,26.5261,25,32,643545
+hash,normal,2,51,point,C,A,ok,41.4855,40,32,708925
+hash,normal,2,52,regional,B,"A,B,C",ok,215.3481,45,33,260165123
+hash,normal,2,53,global,C,"A,B,C",ok,323.8411,65,36,780500000
+hash,normal,2,54,global,A,"A,B,C",ok,312.6568,60,36,780500000
+hash,normal,2,55,point,C,A,ok,41.575,40,31,990427
+hash,normal,2,56,point,B,B,ok,0.7455,0,31,610712
+hash,normal,2,57,regional,A,"A,B,C",ok,216.927,60,33,260085045
+hash,normal,2,58,point,B,A,ok,21.6343,20,32,608647
+hash,normal,2,59,write,C,C,ok,3.6609,0,0,
+hash,normal,2,60,point,C,B,ok,26.5776,25,32,848543
+hash,normal,2,61,write,A,B,ok,25.4539,20,0,
+hash,normal,2,62,regional,C,"A,B,C",ok,222.9793,65,33,260249832
+hash,normal,2,63,write,C,A,ok,45.7814,40,0,
+hash,normal,2,64,write,B,B,ok,3.2918,0,0,
+hash,normal,2,65,write,B,C,ok,30.4415,25,0,
+hash,normal,2,66,global,C,"A,B,C",ok,323.8091,65,36,780500000
+hash,normal,2,67,point,B,C,ok,26.6701,25,32,337473
+hash,normal,2,68,write,B,C,ok,30.3818,25,0,
+hash,normal,2,69,regional,C,"A,B,C",ok,225.978,65,33,260249832
+hash,normal,2,70,point,C,B,ok,26.6299,25,32,811937
+hash,normal,2,71,point,B,B,ok,0.6904,0,32,593525
+hash,normal,2,72,global,A,"A,B,C",ok,343.3606,60,36,780500000
+hash,normal,2,73,write,A,B,ok,24.6966,20,0,
+hash,normal,2,74,point,A,B,ok,21.6368,20,32,233783
+hash,normal,2,75,write,B,A,ok,24.9828,20,0,
+hash,normal,2,76,point,A,A,ok,0.7692,0,31,68311
+hash,normal,2,77,write,B,C,ok,29.3358,25,0,
+hash,normal,2,78,write,C,A,ok,45.4701,40,0,
+hash,normal,2,79,regional,A,"A,B,C",ok,214.9656,60,33,260085045
+hash,normal,2,80,point,B,A,ok,21.7141,20,32,545383
+hash,normal,2,81,write,B,A,ok,24.526,20,0,
+hash,normal,2,82,point,B,B,ok,0.7241,0,32,656567
+hash,normal,2,83,point,C,C,ok,0.6835,0,32,754656
+hash,normal,2,84,point,A,C,ok,41.4864,40,31,64083
+hash,normal,2,85,point,A,B,ok,21.546,20,32,177758
+hash,normal,2,86,point,C,B,ok,26.6023,25,32,893834
+hash,normal,2,87,point,C,A,ok,41.2524,40,32,989041
+hash,normal,2,88,write,A,B,ok,25.8808,20,0,
+hash,normal,2,89,write,C,C,ok,3.3473,0,0,
+hash,normal,2,90,global,C,"A,B,C",ok,326.5938,65,36,780500000
+hash,normal,2,91,point,A,A,ok,0.9209,0,32,222673
+hash,normal,2,92,point,A,A,ok,0.7235,0,32,275512
+hash,normal,2,93,regional,A,"A,B,C",ok,248.4817,60,33,260085045
+hash,normal,2,94,write,C,B,ok,30.342,25,0,
+hash,normal,2,95,point,A,A,ok,0.858,0,30,240010
+hash,normal,2,96,point,B,A,ok,21.6216,20,32,389713
+hash,normal,2,97,point,A,C,ok,41.3044,40,32,163551
+hash,normal,2,98,write,B,C,ok,30.6452,25,0,
+hash,normal,2,99,point,B,A,ok,21.6601,20,32,569248
+hash,normal,3,0,point,C,B,ok,26.6233,25,32,679388
+hash,normal,3,1,point,A,C,ok,41.2502,40,31,150843
+hash,normal,3,2,global,B,"A,B,C",ok,310.2845,45,36,780500000
+hash,normal,3,3,point,B,A,ok,21.2847,20,32,637738
+hash,normal,3,4,point,C,C,ok,0.8465,0,32,728400
+hash,normal,3,5,write,B,A,ok,25.6851,20,0,
+hash,normal,3,6,point,B,B,ok,0.9531,0,32,438125
+hash,normal,3,7,write,C,C,ok,3.42,0,0,
+hash,normal,3,8,write,B,A,ok,25.3976,20,0,
+hash,normal,3,9,regional,A,"A,B,C",ok,222.2124,60,33,260085045
+hash,normal,3,10,point,C,B,ok,26.1249,25,32,746216
+hash,normal,3,11,write,C,A,ok,45.8015,40,0,
+hash,normal,3,12,global,B,"A,B,C",ok,301.0721,45,36,780500000
+hash,normal,3,13,point,B,B,ok,0.8862,0,31,430853
+hash,normal,3,14,write,B,A,ok,24.7325,20,0,
+hash,normal,3,15,regional,B,"A,B,C",ok,206.6192,45,33,260165123
+hash,normal,3,16,point,B,A,ok,21.5096,20,32,536209
+hash,normal,3,17,point,B,B,ok,0.7519,0,32,481541
+hash,normal,3,18,write,A,B,ok,25.1508,20,0,
+hash,normal,3,19,point,A,A,ok,0.7665,0,32,122947
+hash,normal,3,20,write,C,A,ok,45.5135,40,0,
+hash,normal,3,21,regional,B,"A,B,C",ok,209.3768,45,33,260165123
+hash,normal,3,22,point,C,B,ok,26.3433,25,32,904802
+hash,normal,3,23,regional,C,"A,B,C",ok,222.4849,65,33,260249832
+hash,normal,3,24,point,A,A,ok,1.1497,0,30,6880
+hash,normal,3,25,point,B,A,ok,21.588,20,32,340597
+hash,normal,3,26,point,A,B,ok,21.5767,20,32,215684
+hash,normal,3,27,point,A,B,ok,21.6,20,32,165917
+hash,normal,3,28,regional,B,"A,B,C",ok,208.0147,45,33,260165123
+hash,normal,3,29,point,B,B,ok,0.9536,0,32,367343
+hash,normal,3,30,write,A,B,ok,24.144,20,0,
+hash,normal,3,31,point,A,B,ok,21.7927,20,32,122342
+hash,normal,3,32,global,C,"A,B,C",ok,327.8419,65,36,780500000
+hash,normal,3,33,write,A,B,ok,24.5053,20,0,
+hash,normal,3,34,write,B,C,ok,30.2999,25,0,
+hash,normal,3,35,write,A,A,ok,4.4669,0,0,
+hash,normal,3,36,write,B,B,ok,3.4087,0,0,
+hash,normal,3,37,point,C,A,ok,41.2227,40,32,678175
+hash,normal,3,38,point,B,A,ok,21.5957,20,33,418498
+hash,normal,3,39,point,C,A,ok,41.6971,40,32,959368
+hash,normal,3,40,write,A,C,ok,45.547,40,0,
+hash,normal,3,41,point,C,C,ok,0.815,0,32,908163
+hash,normal,3,42,regional,C,"A,B,C",ok,221.091,65,33,260249832
+hash,normal,3,43,global,C,"A,B,C",ok,313.2199,65,36,780500000
+hash,normal,3,44,point,C,C,ok,0.8746,0,32,911400
+hash,normal,3,45,regional,B,"A,B,C",ok,199.5722,45,33,260165123
+hash,normal,3,46,global,A,"A,B,C",ok,315.8862,60,36,780500000
+hash,normal,3,47,point,B,B,ok,0.9211,0,33,335696
+hash,normal,3,48,regional,C,"A,B,C",ok,219.1471,65,33,260249832
+hash,normal,3,49,point,B,B,ok,0.9016,0,32,565181
+hash,normal,3,50,point,A,A,ok,0.7631,0,32,309262
+hash,normal,3,51,write,C,B,ok,29.453,25,0,
+hash,normal,3,52,write,B,C,ok,30.5076,25,0,
+hash,normal,3,53,global,B,"A,B,C",ok,302.0011,45,36,780500000
+hash,normal,3,54,point,B,A,ok,21.562,20,32,383785
+hash,normal,3,55,point,B,C,ok,26.6519,25,32,526626
+hash,normal,3,56,regional,B,"A,B,C",ok,225.7011,45,33,260165123
+hash,normal,3,57,point,C,A,ok,41.2476,40,32,872878
+hash,normal,3,58,point,B,A,ok,21.6834,20,32,420895
+hash,normal,3,59,write,C,A,ok,45.3591,40,0,
+hash,normal,3,60,point,A,C,ok,41.8362,40,32,258528
+hash,normal,3,61,point,C,B,ok,26.4153,25,32,943241
+hash,normal,3,62,point,B,B,ok,0.6298,0,32,395318
+hash,normal,3,63,write,A,B,ok,25.5162,20,0,
+hash,normal,3,64,point,A,B,ok,21.5363,20,31,170288
+hash,normal,3,65,point,C,C,ok,0.7253,0,32,807177
+hash,normal,3,66,global,C,"A,B,C",ok,336.646,65,36,780500000
+hash,normal,3,67,write,B,C,ok,31.2223,25,0,
+hash,normal,3,68,point,C,C,ok,0.742,0,32,928710
+hash,normal,3,69,point,A,A,ok,1.0038,0,30,7033
+hash,normal,3,70,write,B,C,ok,30.1327,25,0,
+hash,normal,3,71,point,A,B,ok,21.1816,20,32,243701
+hash,normal,3,72,point,A,B,ok,21.323,20,32,202472
+hash,normal,3,73,write,C,C,ok,3.913,0,0,
+hash,normal,3,74,write,B,A,ok,25.5841,20,0,
+hash,normal,3,75,regional,B,"A,B,C",ok,201.4123,45,33,260165123
+hash,normal,3,76,global,A,"A,B,C",ok,323.3553,60,36,780500000
+hash,normal,3,77,write,B,A,ok,25.7414,20,0,
+hash,normal,3,78,write,A,B,ok,24.4945,20,0,
+hash,normal,3,79,write,C,C,ok,4.3586,0,0,
+hash,normal,3,80,point,C,C,ok,0.7216,0,32,781452
+hash,normal,3,81,point,B,B,ok,0.7368,0,32,555152
+hash,normal,3,82,point,B,B,ok,0.5987,0,32,411857
+hash,normal,3,83,write,C,A,ok,45.5342,40,0,
+hash,normal,3,84,write,B,B,ok,3.2912,0,0,
+hash,normal,3,85,point,C,B,ok,26.7535,25,31,920675
+hash,normal,3,86,point,C,A,ok,41.7541,40,32,823255
+hash,normal,3,87,point,A,C,ok,41.5613,40,31,210135
+hash,normal,3,88,write,B,C,ok,31.0014,25,0,
+hash,normal,3,89,point,A,B,ok,21.4663,20,32,327974
+hash,normal,3,90,global,C,"A,B,C",ok,314.4998,65,36,780500000
+hash,normal,3,91,write,B,C,ok,30.8091,25,0,
+hash,normal,3,92,global,A,"A,B,C",ok,330.5819,60,36,780500000
+hash,normal,3,93,point,C,A,ok,41.6354,40,32,991309
+hash,normal,3,94,write,B,C,ok,29.5538,25,0,
+hash,normal,3,95,point,A,A,ok,0.8557,0,31,64147
+hash,normal,3,96,point,A,A,ok,0.7339,0,31,310240
+hash,normal,3,97,point,B,C,ok,26.3695,25,33,452793
+hash,normal,3,98,write,B,A,ok,25.6817,20,0,
+hash,normal,3,99,point,C,A,ok,41.3403,40,32,988786
+hash,normal,4,0,point,A,C,ok,41.2613,40,32,153429
+hash,normal,4,1,point,B,C,ok,26.7608,25,32,598317
+hash,normal,4,2,write,C,B,ok,29.6517,25,0,
+hash,normal,4,3,point,C,A,ok,41.3837,40,33,914890
+hash,normal,4,4,point,A,A,ok,0.9866,0,31,11137
+hash,normal,4,5,regional,B,"A,B,C",ok,218.8409,45,33,260165123
+hash,normal,4,6,point,A,A,ok,0.8999,0,31,300310
+hash,normal,4,7,write,C,A,ok,46.0363,40,0,
+hash,normal,4,8,point,C,C,ok,0.8377,0,31,770718
+hash,normal,4,9,write,B,C,ok,29.6922,25,0,
+hash,normal,4,10,point,B,B,ok,0.7399,0,32,569801
+hash,normal,4,11,write,C,B,ok,30.4611,25,0,
+hash,normal,4,12,global,A,"A,B,C",ok,321.1088,60,36,780500000
+hash,normal,4,13,point,A,B,ok,21.5436,20,32,129866
+hash,normal,4,14,global,C,"A,B,C",ok,337.2773,65,36,780500000
+hash,normal,4,15,point,B,C,ok,26.453,25,32,641382
+hash,normal,4,16,point,A,B,ok,21.8093,20,32,111809
+hash,normal,4,17,regional,A,"A,B,C",ok,220.6722,60,33,260085045
+hash,normal,4,18,point,C,A,ok,41.5367,40,32,827704
+hash,normal,4,19,point,B,A,ok,21.6112,20,31,460351
+hash,normal,4,20,point,C,A,ok,41.8555,40,32,707020
+hash,normal,4,21,point,A,C,ok,41.5303,40,31,83046
+hash,normal,4,22,write,A,A,ok,3.6222,0,0,
+hash,normal,4,23,write,B,B,ok,4.6227,0,0,
+hash,normal,4,24,point,C,A,ok,41.5674,40,32,974182
+hash,normal,4,25,point,B,C,ok,26.7735,25,32,659985
+hash,normal,4,26,point,C,A,ok,41.8286,40,32,735856
+hash,normal,4,27,global,C,"A,B,C",ok,351.791,65,36,780500000
+hash,normal,4,28,write,B,A,ok,24.7704,20,0,
+hash,normal,4,29,point,B,A,ok,21.3025,20,32,422548
+hash,normal,4,30,point,B,A,ok,21.4892,20,32,371128
+hash,normal,4,31,regional,A,"A,B,C",ok,225.063,60,33,260085045
+hash,normal,4,32,write,B,B,ok,4.8573,0,0,
+hash,normal,4,33,point,B,C,ok,26.4498,25,32,474858
+hash,normal,4,34,write,A,A,ok,3.507,0,0,
+hash,normal,4,35,write,A,B,ok,25.4145,20,0,
+hash,normal,4,36,global,B,"A,B,C",ok,317.0369,45,36,780500000
+hash,normal,4,37,point,C,B,ok,26.5499,25,32,918755
+hash,normal,4,38,point,B,B,ok,0.707,0,32,532241
+hash,normal,4,39,point,C,B,ok,26.4876,25,32,910193
+hash,normal,4,40,point,B,A,ok,21.394,20,32,447232
+hash,normal,4,41,point,B,C,ok,26.4547,25,32,347973
+hash,normal,4,42,write,A,C,ok,45.8245,40,0,
+hash,normal,4,43,point,C,B,ok,26.7219,25,32,733256
+hash,normal,4,44,write,C,B,ok,30.3247,25,0,
+hash,normal,4,45,point,C,A,ok,41.5679,40,32,748354
+hash,normal,4,46,point,C,A,ok,41.758,40,32,972334
+hash,normal,4,47,point,C,C,ok,0.7612,0,32,807150
+hash,normal,4,48,point,B,C,ok,26.4429,25,32,372267
+hash,normal,4,49,point,A,B,ok,21.5829,20,32,253049
+hash,normal,4,50,point,C,A,ok,41.6668,40,33,937099
+hash,normal,4,51,point,A,C,ok,41.3276,40,32,310794
+hash,normal,4,52,write,C,A,ok,45.5667,40,0,
+hash,normal,4,53,point,C,A,ok,41.6183,40,32,873631
+hash,normal,4,54,regional,C,"A,B,C",ok,240.1526,65,33,260249832
+hash,normal,4,55,point,A,A,ok,0.9723,0,31,240712
+hash,normal,4,56,point,C,B,ok,26.518,25,32,884156
+hash,normal,4,57,regional,B,"A,B,C",ok,211.7223,45,33,260165123
+hash,normal,4,58,write,B,A,ok,24.5617,20,0,
+hash,normal,4,59,write,B,B,ok,4.6502,0,0,
+hash,normal,4,60,global,C,"A,B,C",ok,365.3926,65,36,780500000
+hash,normal,4,61,point,B,A,ok,21.5052,20,32,629878
+hash,normal,4,62,point,B,A,ok,21.7955,20,32,493783
+hash,normal,4,63,write,C,C,ok,4.8958,0,0,
+hash,normal,4,64,global,A,"A,B,C",ok,331.7851,60,36,780500000
+hash,normal,4,65,regional,C,"A,B,C",ok,240.3431,65,33,260249832
+hash,normal,4,66,write,B,C,ok,29.7741,25,0,
+hash,normal,4,67,point,C,B,ok,26.703,25,33,992591
+hash,normal,4,68,point,A,C,ok,41.6999,40,31,77841
+hash,normal,4,69,write,A,C,ok,46.0603,40,0,
+hash,normal,4,70,point,B,A,ok,21.5996,20,32,638152
+hash,normal,4,71,write,B,B,ok,3.6916,0,0,
+hash,normal,4,72,regional,B,"A,B,C",ok,224.706,45,33,260165123
+hash,normal,4,73,write,C,A,ok,45.8676,40,0,
+hash,normal,4,74,point,C,B,ok,27.1266,25,32,781457
+hash,normal,4,75,regional,B,"A,B,C",ok,210.6005,45,33,260165123
+hash,normal,4,76,write,A,A,ok,5.0329,0,0,
+hash,normal,4,77,write,C,B,ok,31.1387,25,0,
+hash,normal,4,78,regional,C,"A,B,C",ok,245.744,65,33,260249832
+hash,normal,4,79,point,A,C,ok,41.5621,40,32,244056
+hash,normal,4,80,global,A,"A,B,C",ok,326.1241,60,36,780500000
+hash,normal,4,81,regional,B,"A,B,C",ok,212.5005,45,33,260165123
+hash,normal,4,82,global,A,"A,B,C",ok,339.5207,60,36,780500000
+hash,normal,4,83,point,B,C,ok,26.5276,25,32,454665
+hash,normal,4,84,point,B,C,ok,26.6918,25,32,657489
+hash,normal,4,85,write,B,A,ok,25.7108,20,0,
+hash,normal,4,86,write,B,B,ok,3.4987,0,0,
+hash,normal,4,87,global,B,"A,B,C",ok,322.6272,45,36,780500000
+hash,normal,4,88,point,B,C,ok,26.5977,25,33,551898
+hash,normal,4,89,point,C,A,ok,41.7798,40,33,892597
+hash,normal,4,90,point,B,C,ok,26.6363,25,33,516792
+hash,normal,4,91,write,B,A,ok,25.6811,20,0,
+hash,normal,4,92,write,A,B,ok,24.9423,20,0,
+hash,normal,4,93,write,B,C,ok,30.4675,25,0,
+hash,normal,4,94,point,C,B,ok,26.2788,25,32,983072
+hash,normal,4,95,point,B,C,ok,26.7037,25,32,571083
+hash,normal,4,96,global,C,"A,B,C",ok,356.337,65,36,780500000
+hash,normal,4,97,write,A,A,ok,4.061,0,0,
+hash,normal,4,98,write,A,B,ok,26.038,20,0,
+hash,normal,4,99,write,A,C,ok,44.3544,40,0,
+hash,normal,5,0,regional,A,"A,B,C",ok,239.0456,60,33,260085045
+hash,normal,5,1,write,A,B,ok,24.6305,20,0,
+hash,normal,5,2,write,C,C,ok,5.1759,0,0,
+hash,normal,5,3,global,C,"A,B,C",ok,383.4105,65,36,780500000
+hash,normal,5,4,global,A,"A,B,C",ok,351.2706,60,36,780500000
+hash,normal,5,5,point,A,B,ok,21.5374,20,31,160985
+hash,normal,5,6,point,B,A,ok,21.6944,20,31,480211
+hash,normal,5,7,point,C,A,ok,41.3356,40,32,822379
+hash,normal,5,8,write,B,C,ok,30.6023,25,0,
+hash,normal,5,9,write,C,A,ok,44.1553,40,0,
+hash,normal,5,10,global,B,"A,B,C",ok,307.7393,45,36,780500000
+hash,normal,5,11,point,A,C,ok,41.575,40,31,130821
+hash,normal,5,12,point,B,C,ok,26.6271,25,32,338829
+hash,normal,5,13,point,C,C,ok,0.7279,0,32,694233
+hash,normal,5,14,write,C,C,ok,4.3845,0,0,
+hash,normal,5,15,point,A,C,ok,41.4443,40,32,241146
+hash,normal,5,16,write,C,B,ok,29.2565,25,0,
+hash,normal,5,17,point,B,A,ok,21.5835,20,32,449281
+hash,normal,5,18,write,C,A,ok,45.4071,40,0,
+hash,normal,5,19,write,B,B,ok,3.3024,0,0,
+hash,normal,5,20,point,B,A,ok,21.7545,20,33,451792
+hash,normal,5,21,regional,A,"A,B,C",ok,214.3889,60,33,260085045
+hash,normal,5,22,regional,C,"A,B,C",ok,225.174,65,33,260249832
+hash,normal,5,23,global,C,"A,B,C",ok,316.6727,65,36,780500000
+hash,normal,5,24,write,C,A,ok,44.7334,40,0,
+hash,normal,5,25,write,B,B,ok,4.6931,0,0,
+hash,normal,5,26,point,C,A,ok,41.3931,40,31,770878
+hash,normal,5,27,point,C,C,ok,0.787,0,32,803277
+hash,normal,5,28,point,A,C,ok,41.6373,40,32,219357
+hash,normal,5,29,write,C,C,ok,3.4722,0,0,
+hash,normal,5,30,write,B,A,ok,25.4334,20,0,
+hash,normal,5,31,point,A,C,ok,41.7803,40,31,46188
+hash,normal,5,32,regional,A,"A,B,C",ok,216.3457,60,33,260085045
+hash,normal,5,33,write,C,A,ok,44.4185,40,0,
+hash,normal,5,34,point,B,C,ok,26.5879,25,32,482973
+hash,normal,5,35,point,A,C,ok,41.8113,40,32,266580
+hash,normal,5,36,point,A,B,ok,21.7856,20,30,2273
+hash,normal,5,37,point,C,C,ok,0.7904,0,32,973668
+hash,normal,5,38,point,B,A,ok,21.2748,20,32,633589
+hash,normal,5,39,write,B,A,ok,25.4603,20,0,
+hash,normal,5,40,point,A,B,ok,21.4944,20,32,184736
+hash,normal,5,41,point,A,A,ok,1.1383,0,30,10705
+hash,normal,5,42,write,B,A,ok,24.553,20,0,
+hash,normal,5,43,write,C,B,ok,30.1328,25,0,
+hash,normal,5,44,point,B,A,ok,21.3555,20,32,493327
+hash,normal,5,45,regional,A,"A,B,C",ok,215.0676,60,33,260085045
+hash,normal,5,46,write,B,B,ok,3.5838,0,0,
+hash,normal,5,47,point,B,B,ok,0.6871,0,32,532709
+hash,normal,5,48,point,A,C,ok,41.5207,40,31,63459
+hash,normal,5,49,point,A,B,ok,21.7018,20,32,261764
+hash,normal,5,50,point,A,C,ok,41.6392,40,32,311979
+hash,normal,5,51,point,B,A,ok,21.6339,20,32,653401
+hash,normal,5,52,global,A,"A,B,C",ok,321.7431,60,36,780500000
+hash,normal,5,53,point,C,B,ok,26.6785,25,32,746747
+hash,normal,5,54,write,A,A,ok,4.7336,0,0,
+hash,normal,5,55,point,B,B,ok,0.7011,0,31,400430
+hash,normal,5,56,point,A,A,ok,0.6321,0,32,143542
+hash,normal,5,57,point,A,C,ok,41.9231,40,30,8154
+hash,normal,5,58,point,A,C,ok,41.6313,40,32,258372
+hash,normal,5,59,write,B,C,ok,29.452,25,0,
+hash,normal,5,60,point,C,B,ok,26.244,25,33,786494
+hash,normal,5,61,point,B,B,ok,0.7377,0,33,617498
+hash,normal,5,62,point,A,B,ok,21.6528,20,32,141179
+hash,normal,5,63,point,B,C,ok,26.6343,25,32,521259
+hash,normal,5,64,point,B,B,ok,0.9145,0,32,357155
+hash,normal,5,65,point,B,A,ok,21.6689,20,33,409792
+hash,normal,5,66,global,B,"A,B,C",ok,302.4333,45,36,780500000
+hash,normal,5,67,point,B,C,ok,26.3556,25,32,353142
+hash,normal,5,68,write,A,C,ok,45.9639,40,0,
+hash,normal,5,69,write,A,A,ok,4.7435,0,0,
+hash,normal,5,70,write,A,B,ok,25.5276,20,0,
+hash,normal,5,71,regional,A,"A,B,C",ok,217.7926,60,33,260085045
+hash,normal,5,72,write,B,A,ok,25.3734,20,0,
+hash,normal,5,73,point,C,C,ok,0.7907,0,31,910656
+hash,normal,5,74,point,C,A,ok,41.7694,40,32,941611
+hash,normal,5,75,global,A,"A,B,C",ok,309.9627,60,36,780500000
+hash,normal,5,76,global,B,"A,B,C",ok,310.6613,45,36,780500000
+hash,normal,5,77,write,A,C,ok,45.6497,40,0,
+hash,normal,5,78,point,B,B,ok,0.8437,0,33,531095
+hash,normal,5,79,point,B,B,ok,0.6243,0,32,626471
+hash,normal,5,80,point,A,A,ok,0.6645,0,32,329587
+hash,normal,5,81,write,B,A,ok,24.3068,20,0,
+hash,normal,5,82,point,A,B,ok,21.4127,20,32,297812
+hash,normal,5,83,global,B,"A,B,C",ok,311.8949,45,36,780500000
+hash,normal,5,84,point,A,B,ok,21.4792,20,32,277256
+hash,normal,5,85,point,C,C,ok,0.7998,0,31,810786
+hash,normal,5,86,write,C,C,ok,5.592,0,0,
+hash,normal,5,87,regional,C,"A,B,C",ok,228.7032,65,33,260249832
+hash,normal,5,88,global,A,"A,B,C",ok,323.8205,60,36,780500000
+hash,normal,5,89,point,B,B,ok,0.9522,0,32,628448
+hash,normal,5,90,write,C,A,ok,45.5837,40,0,
+hash,normal,5,91,regional,A,"A,B,C",ok,226.0912,60,33,260085045
+hash,normal,5,92,write,A,C,ok,44.3932,40,0,
+hash,normal,5,93,point,A,C,ok,41.2991,40,32,301860
+hash,normal,5,94,point,C,C,ok,0.6771,0,33,931296
+hash,normal,5,95,write,C,C,ok,4.3496,0,0,
+hash,normal,5,96,regional,B,"A,B,C",ok,213.0434,45,33,260165123
+hash,normal,5,97,write,B,B,ok,3.6611,0,0,
+hash,normal,5,98,point,B,B,ok,0.8255,0,31,660773
+hash,normal,5,99,regional,C,"A,B,C",ok,229.5037,65,33,260249832
+hash,hotA,1,0,write,C,C,ok,4.3127,0,0,
+hash,hotA,1,1,point,B,A,ok,21.5232,20,31,560845
+hash,hotA,1,2,write,A,B,ok,24.4457,20,0,
+hash,hotA,1,3,point,C,B,ok,26.5872,25,32,816608
+hash,hotA,1,4,point,A,C,ok,41.6775,40,31,16917
+hash,hotA,1,5,global,B,"A,B,C",ok,313.9035,45,36,780500000
+hash,hotA,1,6,point,A,B,ok,21.5612,20,32,126674
+hash,hotA,1,7,write,A,A,ok,4.827,0,0,
+hash,hotA,1,8,write,A,B,ok,24.4638,20,0,
+hash,hotA,1,9,write,A,C,ok,45.2916,40,0,
+hash,hotA,1,10,point,A,C,ok,41.4624,40,31,89925
+hash,hotA,1,11,write,A,B,ok,24.5115,20,0,
+hash,hotA,1,12,point,A,A,ok,0.8802,0,32,313906
+hash,hotA,1,13,write,A,A,ok,4.3674,0,0,
+hash,hotA,1,14,point,A,A,ok,0.8333,0,31,81559
+hash,hotA,1,15,write,A,C,ok,44.0664,40,0,
+hash,hotA,1,16,write,A,A,ok,4.4095,0,0,
+hash,hotA,1,17,point,A,C,ok,41.5516,40,32,302940
+hash,hotA,1,18,regional,A,"A,B,C",ok,220.6346,60,33,260085045
+hash,hotA,1,19,point,A,C,ok,41.3809,40,31,34521
+hash,hotA,1,20,global,C,"A,B,C",ok,318.8473,65,36,780500000
+hash,hotA,1,21,global,A,"A,B,C",ok,313.8932,60,36,780500000
+hash,hotA,1,22,point,A,B,ok,21.6892,20,31,94268
+hash,hotA,1,23,write,B,B,ok,4.6678,0,0,
+hash,hotA,1,24,point,A,B,ok,21.5972,20,31,54350
+hash,hotA,1,25,point,A,A,ok,0.7527,0,31,240097
+hash,hotA,1,26,point,C,A,ok,41.4332,40,33,882499
+hash,hotA,1,27,regional,A,"A,B,C",ok,218.0968,60,33,260085045
+hash,hotA,1,28,write,A,A,ok,3.8583,0,0,
+hash,hotA,1,29,global,A,"A,B,C",ok,315.6681,60,36,780500000
+hash,hotA,1,30,regional,C,"A,B,C",ok,220.3118,65,33,260249832
+hash,hotA,1,31,write,A,A,ok,5.0361,0,0,
+hash,hotA,1,32,regional,A,"A,B,C",ok,213.0664,60,33,260085045
+hash,hotA,1,33,point,C,B,ok,26.641,25,32,923942
+hash,hotA,1,34,point,A,C,ok,41.6357,40,30,70341
+hash,hotA,1,35,write,A,B,ok,24.765,20,0,
+hash,hotA,1,36,point,A,A,ok,0.7669,0,32,167371
+hash,hotA,1,37,point,A,B,ok,21.4202,20,31,43652
+hash,hotA,1,38,regional,C,"A,B,C",ok,225.016,65,33,260249832
+hash,hotA,1,39,point,C,C,ok,0.8345,0,32,836934
+hash,hotA,1,40,point,A,A,ok,0.6977,0,31,99910
+hash,hotA,1,41,global,A,"A,B,C",ok,330.323,60,36,780500000
+hash,hotA,1,42,write,A,C,ok,44.2015,40,0,
+hash,hotA,1,43,point,A,A,ok,0.8781,0,31,300118
+hash,hotA,1,44,point,B,B,ok,0.7407,0,33,446891
+hash,hotA,1,45,point,A,A,ok,0.7049,0,31,99220
+hash,hotA,1,46,write,A,A,ok,4.6195,0,0,
+hash,hotA,1,47,point,C,C,ok,0.7543,0,32,963108
+hash,hotA,1,48,global,C,"A,B,C",ok,333.4437,65,36,780500000
+hash,hotA,1,49,write,C,A,ok,44.6125,40,0,
+hash,hotA,1,50,point,A,A,ok,1.5643,0,30,10939
+hash,hotA,1,51,point,A,C,ok,41.4474,40,32,188268
+hash,hotA,1,52,global,A,"A,B,C",ok,313.0647,60,36,780500000
+hash,hotA,1,53,write,A,B,ok,24.8154,20,0,
+hash,hotA,1,54,point,A,A,ok,0.9385,0,31,13582
+hash,hotA,1,55,point,A,C,ok,41.6845,40,32,276222
+hash,hotA,1,56,regional,A,"A,B,C",ok,222.8418,60,33,260085045
+hash,hotA,1,57,write,A,C,ok,45.3624,40,0,
+hash,hotA,1,58,point,A,B,ok,21.5175,20,32,161114
+hash,hotA,1,59,regional,A,"A,B,C",ok,220.1507,60,33,260085045
+hash,hotA,1,60,point,A,B,ok,21.69,20,31,64964
+hash,hotA,1,61,point,A,A,ok,0.7706,0,32,226372
+hash,hotA,1,62,write,A,B,ok,24.3303,20,0,
+hash,hotA,1,63,point,A,C,ok,41.3893,40,31,66729
+hash,hotA,1,64,write,B,A,ok,25.5329,20,0,
+hash,hotA,1,65,write,A,B,ok,24.6325,20,0,
+hash,hotA,1,66,point,A,C,ok,41.3763,40,31,49665
+hash,hotA,1,67,point,A,C,ok,41.5771,40,32,103614
+hash,hotA,1,68,point,A,C,ok,41.2281,40,32,149955
+hash,hotA,1,69,point,A,C,ok,41.7031,40,32,151338
+hash,hotA,1,70,point,A,A,ok,0.9227,0,32,196078
+hash,hotA,1,71,write,A,B,ok,25.4216,20,0,
+hash,hotA,1,72,point,B,B,ok,0.8166,0,32,486182
+hash,hotA,1,73,point,A,A,ok,0.826,0,31,93565
+hash,hotA,1,74,point,A,A,ok,1.0687,0,31,12259
+hash,hotA,1,75,point,A,B,ok,21.6395,20,32,296252
+hash,hotA,1,76,write,A,A,ok,3.6733,0,0,
+hash,hotA,1,77,global,A,"A,B,C",ok,335.969,60,36,780500000
+hash,hotA,1,78,point,A,C,ok,41.1604,40,33,132891
+hash,hotA,1,79,point,A,C,ok,41.764,40,32,189936
+hash,hotA,1,80,point,A,A,ok,0.7428,0,32,316753
+hash,hotA,1,81,point,C,A,ok,41.4995,40,32,852871
+hash,hotA,1,82,write,A,A,ok,3.6878,0,0,
+hash,hotA,1,83,regional,A,"A,B,C",ok,226.2466,60,33,260085045
+hash,hotA,1,84,write,A,C,ok,45.475,40,0,
+hash,hotA,1,85,point,A,B,ok,21.6543,20,32,135956
+hash,hotA,1,86,point,A,B,ok,21.6456,20,31,170747
+hash,hotA,1,87,regional,A,"A,B,C",ok,220.8382,60,33,260085045
+hash,hotA,1,88,global,B,"A,B,C",ok,314.0436,45,36,780500000
+hash,hotA,1,89,point,A,B,ok,21.4743,20,32,216527
+hash,hotA,1,90,write,A,C,ok,44.5885,40,0,
+hash,hotA,1,91,write,A,A,ok,4.5032,0,0,
+hash,hotA,1,92,write,A,B,ok,24.3356,20,0,
+hash,hotA,1,93,point,C,B,ok,26.3094,25,32,734879
+hash,hotA,1,94,point,A,C,ok,41.5926,40,31,22425
+hash,hotA,1,95,write,A,B,ok,25.7243,20,0,
+hash,hotA,1,96,point,B,B,ok,0.7454,0,32,626879
+hash,hotA,1,97,global,A,"A,B,C",ok,355.9158,60,36,780500000
+hash,hotA,1,98,write,B,B,ok,5.0062,0,0,
+hash,hotA,1,99,regional,A,"A,B,C",ok,231.4963,60,33,260085045
+hash,hotA,2,0,regional,C,"A,B,C",ok,218.5518,65,33,260249832
+hash,hotA,2,1,point,A,C,ok,41.51,40,32,215361
+hash,hotA,2,2,regional,A,"A,B,C",ok,218.962,60,33,260085045
+hash,hotA,2,3,point,A,C,ok,41.2544,40,33,258891
+hash,hotA,2,4,point,A,C,ok,41.3969,40,32,249537
+hash,hotA,2,5,point,A,C,ok,41.578,40,33,158997
+hash,hotA,2,6,write,C,A,ok,45.5041,40,0,
+hash,hotA,2,7,point,A,A,ok,0.7461,0,32,318748
+hash,hotA,2,8,global,A,"A,B,C",ok,353.0491,60,36,780500000
+hash,hotA,2,9,point,C,C,ok,0.9809,0,32,777258
+hash,hotA,2,10,write,A,B,ok,24.7742,20,0,
+hash,hotA,2,11,point,A,A,ok,0.9505,0,32,311215
+hash,hotA,2,12,point,A,C,ok,41.7353,40,32,279927
+hash,hotA,2,13,write,C,B,ok,30.7324,25,0,
+hash,hotA,2,14,write,A,C,ok,44.5294,40,0,
+hash,hotA,2,15,point,A,A,ok,0.8551,0,32,116386
+hash,hotA,2,16,write,A,B,ok,25.1531,20,0,
+hash,hotA,2,17,write,B,C,ok,29.4733,25,0,
+hash,hotA,2,18,write,A,A,ok,4.4996,0,0,
+hash,hotA,2,19,point,A,A,ok,0.9212,0,32,119953
+hash,hotA,2,20,global,A,"A,B,C",ok,335.6874,60,36,780500000
+hash,hotA,2,21,point,A,C,ok,41.6772,40,32,289767
+hash,hotA,2,22,write,B,B,ok,4.0138,0,0,
+hash,hotA,2,23,point,A,B,ok,21.5563,20,31,37775
+hash,hotA,2,24,point,B,C,ok,26.5012,25,32,602583
+hash,hotA,2,25,global,A,"A,B,C",ok,341.9384,60,36,780500000
+hash,hotA,2,26,write,B,C,ok,29.5449,25,0,
+hash,hotA,2,27,write,A,A,ok,4.5746,0,0,
+hash,hotA,2,28,point,A,C,ok,41.3694,40,32,312261
+hash,hotA,2,29,point,A,C,ok,41.7791,40,33,153999
+hash,hotA,2,30,point,A,C,ok,41.5856,40,31,21465
+hash,hotA,2,31,point,A,C,ok,41.8141,40,31,160905
+hash,hotA,2,32,point,B,A,ok,21.6064,20,33,634291
+hash,hotA,2,33,write,A,A,ok,3.4127,0,0,
+hash,hotA,2,34,point,C,B,ok,26.7085,25,33,817697
+hash,hotA,2,35,regional,A,"A,B,C",ok,221.3329,60,33,260085045
+hash,hotA,2,36,write,A,A,ok,3.9832,0,0,
+hash,hotA,2,37,global,A,"A,B,C",ok,335.0651,60,36,780500000
+hash,hotA,2,38,point,A,B,ok,21.3163,20,32,321362
+hash,hotA,2,39,point,A,A,ok,0.7887,0,32,232252
+hash,hotA,2,40,point,C,B,ok,26.4813,25,32,944045
+hash,hotA,2,41,global,A,"A,B,C",ok,321.6635,60,36,780500000
+hash,hotA,2,42,regional,A,"A,B,C",ok,229.1026,60,33,260085045
+hash,hotA,2,43,point,A,B,ok,21.4607,20,30,8978
+hash,hotA,2,44,point,A,C,ok,41.7594,40,31,92529
+hash,hotA,2,45,write,A,A,ok,4.674,0,0,
+hash,hotA,2,46,point,A,C,ok,41.6205,40,32,126636
+hash,hotA,2,47,point,A,B,ok,21.61,20,32,69095
+hash,hotA,2,48,write,A,A,ok,3.4744,0,0,
+hash,hotA,2,49,write,A,B,ok,25.1186,20,0,
+hash,hotA,2,50,point,B,A,ok,21.3427,20,32,648205
+hash,hotA,2,51,point,C,B,ok,26.5676,25,32,901118
+hash,hotA,2,52,regional,A,"A,B,C",ok,221.6947,60,33,260085045
+hash,hotA,2,53,global,A,"A,B,C",ok,335.4882,60,36,780500000
+hash,hotA,2,54,global,C,"A,B,C",ok,335.9789,65,36,780500000
+hash,hotA,2,55,point,A,A,ok,0.9832,0,31,68311
+hash,hotA,2,56,point,C,B,ok,26.7976,25,32,705779
+hash,hotA,2,57,regional,A,"A,B,C",ok,219.8522,60,33,260085045
+hash,hotA,2,58,point,A,C,ok,41.6758,40,32,217038
+hash,hotA,2,59,write,A,C,ok,44.8167,40,0,
+hash,hotA,2,60,point,C,B,ok,26.7381,25,32,989900
+hash,hotA,2,61,write,A,B,ok,25.5383,20,0,
+hash,hotA,2,62,regional,B,"A,B,C",ok,212.6807,45,33,260165123
+hash,hotA,2,63,write,C,A,ok,44.0894,40,0,
+hash,hotA,2,64,write,A,B,ok,25.7181,20,0,
+hash,hotA,2,65,write,C,C,ok,3.4838,0,0,
+hash,hotA,2,66,global,A,"A,B,C",ok,313.5529,60,36,780500000
+hash,hotA,2,67,point,A,C,ok,41.66,40,32,248466
+hash,hotA,2,68,write,A,C,ok,44.5296,40,0,
+hash,hotA,2,69,regional,A,"A,B,C",ok,220.7464,60,33,260085045
+hash,hotA,2,70,point,A,C,ok,41.2225,40,32,163551
+hash,hotA,2,71,point,A,A,ok,0.7805,0,31,79237
+hash,hotA,2,72,global,A,"A,B,C",ok,326.9532,60,36,780500000
+hash,hotA,2,73,write,A,B,ok,24.2086,20,0,
+hash,hotA,2,74,point,A,C,ok,41.3998,40,32,191640
+hash,hotA,2,75,write,A,A,ok,4.5929,0,0,
+hash,hotA,2,76,point,A,B,ok,21.3398,20,32,149672
+hash,hotA,2,77,write,B,C,ok,29.3909,25,0,
+hash,hotA,2,78,write,A,A,ok,4.3412,0,0,
+hash,hotA,2,79,regional,A,"A,B,C",ok,219.8397,60,33,260085045
+hash,hotA,2,80,point,A,C,ok,41.1479,40,32,296418
+hash,hotA,2,81,write,A,A,ok,3.6845,0,0,
+hash,hotA,2,82,point,B,A,ok,21.4786,20,32,429571
+hash,hotA,2,83,point,A,B,ok,21.7852,20,32,143306
+hash,hotA,2,84,point,B,B,ok,0.7547,0,32,553850
+hash,hotA,2,85,point,A,B,ok,21.4667,20,30,40772
+hash,hotA,2,86,point,A,A,ok,0.8569,0,31,54763
+hash,hotA,2,87,point,A,A,ok,0.7026,0,30,40825
+hash,hotA,2,88,write,A,B,ok,25.7465,20,0,
+hash,hotA,2,89,write,A,C,ok,44.5324,40,0,
+hash,hotA,2,90,global,A,"A,B,C",ok,317.6976,60,36,780500000
+hash,hotA,2,91,point,A,B,ok,21.5237,20,32,238571
+hash,hotA,2,92,point,A,A,ok,0.7661,0,32,102781
+hash,hotA,2,93,regional,A,"A,B,C",ok,215.9643,60,33,260085045
+hash,hotA,2,94,write,A,B,ok,24.4996,20,0,
+hash,hotA,2,95,point,C,A,ok,41.284,40,32,693646
+hash,hotA,2,96,point,A,B,ok,21.6762,20,31,76631
+hash,hotA,2,97,point,A,C,ok,41.6803,40,31,92361
+hash,hotA,2,98,write,A,C,ok,45.2233,40,0,
+hash,hotA,2,99,point,A,C,ok,41.3864,40,32,157389
+hash,hotA,3,0,point,A,A,ok,0.7037,0,31,34423
+hash,hotA,3,1,point,C,B,ok,26.7495,25,32,848429
+hash,hotA,3,2,global,A,"A,B,C",ok,320.801,60,36,780500000
+hash,hotA,3,3,point,A,B,ok,21.5348,20,31,61733
+hash,hotA,3,4,point,A,B,ok,21.2536,20,31,83006
+hash,hotA,3,5,write,A,A,ok,3.6162,0,0,
+hash,hotA,3,6,point,A,C,ok,41.6059,40,32,307212
+hash,hotA,3,7,write,A,C,ok,45.8627,40,0,
+hash,hotA,3,8,write,A,A,ok,4.6266,0,0,
+hash,hotA,3,9,regional,A,"A,B,C",ok,218.8782,60,33,260085045
+hash,hotA,3,10,point,A,C,ok,41.2774,40,31,330465
+hash,hotA,3,11,write,A,A,ok,4.3296,0,0,
+hash,hotA,3,12,global,A,"A,B,C",ok,320.2944,60,36,780500000
+hash,hotA,3,13,point,A,C,ok,41.5572,40,30,60843
+hash,hotA,3,14,write,A,A,ok,4.8709,0,0,
+hash,hotA,3,15,regional,A,"A,B,C",ok,218.5875,60,33,260085045
+hash,hotA,3,16,point,A,C,ok,41.584,40,33,232797
+hash,hotA,3,17,point,A,B,ok,21.3001,20,32,216251
+hash,hotA,3,18,write,B,B,ok,4.4857,0,0,
+hash,hotA,3,19,point,A,B,ok,21.4305,20,32,165917
+hash,hotA,3,20,write,A,A,ok,3.6256,0,0,
+hash,hotA,3,21,regional,A,"A,B,C",ok,219.6566,60,33,260085045
+hash,hotA,3,22,point,A,A,ok,0.913,0,31,290200
+hash,hotA,3,23,regional,B,"A,B,C",ok,207.0344,45,33,260165123
+hash,hotA,3,24,point,A,C,ok,41.5646,40,31,46302
+hash,hotA,3,25,point,A,A,ok,0.7498,0,33,154798
+hash,hotA,3,26,point,A,C,ok,41.8595,40,31,11508
+hash,hotA,3,27,point,A,C,ok,41.4132,40,32,292701
+hash,hotA,3,28,regional,A,"A,B,C",ok,233.2288,60,33,260085045
+hash,hotA,3,29,point,A,C,ok,41.5689,40,32,276852
+hash,hotA,3,30,write,A,B,ok,25.0703,20,0,
+hash,hotA,3,31,point,A,B,ok,21.3268,20,32,244733
+hash,hotA,3,32,global,A,"A,B,C",ok,320.9445,60,36,780500000
+hash,hotA,3,33,write,C,B,ok,29.5039,25,0,
+hash,hotA,3,34,write,A,C,ok,45.4014,40,0,
+hash,hotA,3,35,write,A,A,ok,4.3256,0,0,
+hash,hotA,3,36,write,A,B,ok,23.8951,20,0,
+hash,hotA,3,37,point,A,A,ok,0.7132,0,32,173950
+hash,hotA,3,38,point,A,C,ok,41.5448,40,32,124476
+hash,hotA,3,39,point,A,B,ok,21.586,20,32,238631
+hash,hotA,3,40,write,C,C,ok,4.5874,0,0,
+hash,hotA,3,41,point,A,B,ok,21.6117,20,32,231374
+hash,hotA,3,42,regional,A,"A,B,C",ok,215.7144,60,33,260085045
+hash,hotA,3,43,global,C,"A,B,C",ok,324.1829,65,36,780500000
+hash,hotA,3,44,point,A,A,ok,0.8836,0,31,61984
+hash,hotA,3,45,regional,A,"A,B,C",ok,218.9595,60,33,260085045
+hash,hotA,3,46,global,A,"A,B,C",ok,328.5381,60,36,780500000
+hash,hotA,3,47,point,A,B,ok,21.4751,20,32,109526
+hash,hotA,3,48,regional,A,"A,B,C",ok,219.6678,60,33,260085045
+hash,hotA,3,49,point,A,B,ok,21.7002,20,32,262043
+hash,hotA,3,50,point,A,A,ok,1.0382,0,30,7033
+hash,hotA,3,51,write,A,B,ok,25.5577,20,0,
+hash,hotA,3,52,write,B,C,ok,29.0448,25,0,
+hash,hotA,3,53,global,A,"A,B,C",ok,323.8707,60,36,780500000
+hash,hotA,3,54,point,A,B,ok,21.399,20,32,254123
+hash,hotA,3,55,point,A,C,ok,41.1978,40,32,168627
+hash,hotA,3,56,regional,A,"A,B,C",ok,208.0555,60,33,260085045
+hash,hotA,3,57,point,A,A,ok,0.856,0,32,225463
+hash,hotA,3,58,point,A,B,ok,21.7544,20,32,197285
+hash,hotA,3,59,write,C,A,ok,45.4214,40,0,
+hash,hotA,3,60,point,C,B,ok,26.2538,25,32,888485
+hash,hotA,3,61,point,A,A,ok,0.8101,0,31,51301
+hash,hotA,3,62,point,A,C,ok,41.3851,40,32,264102
+hash,hotA,3,63,write,A,B,ok,24.3588,20,0,
+hash,hotA,3,64,point,A,C,ok,41.3816,40,31,210135
+hash,hotA,3,65,point,A,C,ok,42.3877,40,30,30270
+hash,hotA,3,66,global,C,"A,B,C",ok,307.0191,65,36,780500000
+hash,hotA,3,67,write,A,C,ok,45.5789,40,0,
+hash,hotA,3,68,point,A,A,ok,0.9222,0,32,253165
+hash,hotA,3,69,point,A,A,ok,0.8202,0,31,64147
+hash,hotA,3,70,write,B,C,ok,29.3305,25,0,
+hash,hotA,3,71,point,A,B,ok,21.6525,20,32,119459
+hash,hotA,3,72,point,A,B,ok,21.6843,20,32,208214
+hash,hotA,3,73,write,A,C,ok,45.1837,40,0,
+hash,hotA,3,74,write,A,A,ok,3.5898,0,0,
+hash,hotA,3,75,regional,A,"A,B,C",ok,213.633,60,33,260085045
+hash,hotA,3,76,global,A,"A,B,C",ok,322.3833,60,36,780500000
+hash,hotA,3,77,write,C,A,ok,45.1531,40,0,
+hash,hotA,3,78,write,A,B,ok,25.5988,20,0,
+hash,hotA,3,79,write,A,C,ok,44.1739,40,0,
+hash,hotA,3,80,point,A,C,ok,41.3883,40,31,57528
+hash,hotA,3,81,point,A,C,ok,41.6162,40,32,166233
+hash,hotA,3,82,point,A,B,ok,21.7981,20,32,241586
+hash,hotA,3,83,write,A,A,ok,4.9101,0,0,
+hash,hotA,3,84,write,A,B,ok,24.3427,20,0,
+hash,hotA,3,85,point,A,C,ok,41.4973,40,32,189102
+hash,hotA,3,86,point,A,B,ok,21.5723,20,32,237776
+hash,hotA,3,87,point,B,A,ok,21.2412,20,32,506476
+hash,hotA,3,88,write,A,C,ok,46.2808,40,0,
+hash,hotA,3,89,point,B,A,ok,21.6349,20,31,610720
+hash,hotA,3,90,global,A,"A,B,C",ok,315.8998,60,36,780500000
+hash,hotA,3,91,write,A,C,ok,46.0061,40,0,
+hash,hotA,3,92,global,A,"A,B,C",ok,336.3271,60,36,780500000
+hash,hotA,3,93,point,C,A,ok,41.5133,40,33,941293
+hash,hotA,3,94,write,A,C,ok,44.1142,40,0,
+hash,hotA,3,95,point,A,B,ok,21.3838,20,32,289640
+hash,hotA,3,96,point,A,C,ok,41.7414,40,32,201423
+hash,hotA,3,97,point,C,C,ok,0.7019,0,32,946764
+hash,hotA,3,98,write,B,A,ok,26.0642,20,0,
+hash,hotA,3,99,point,C,C,ok,0.7593,0,32,919245
+hash,hotA,4,0,point,A,A,ok,0.8478,0,32,199636
+hash,hotA,4,1,point,C,B,ok,26.684,25,32,966125
+hash,hotA,4,2,write,A,B,ok,25.8615,20,0,
+hash,hotA,4,3,point,A,A,ok,0.783,0,31,79966
+hash,hotA,4,4,point,A,B,ok,21.4013,20,31,300566
+hash,hotA,4,5,regional,A,"A,B,C",ok,228.6336,60,33,260085045
+hash,hotA,4,6,point,A,B,ok,21.2333,20,32,104051
+hash,hotA,4,7,write,A,A,ok,4.6081,0,0,
+hash,hotA,4,8,point,A,B,ok,21.2211,20,31,58448
+hash,hotA,4,9,write,A,C,ok,44.633,40,0,
+hash,hotA,4,10,point,A,A,ok,0.7765,0,32,289804
+hash,hotA,4,11,write,B,B,ok,4.8031,0,0,
+hash,hotA,4,12,global,A,"A,B,C",ok,322.7225,60,36,780500000
+hash,hotA,4,13,point,A,C,ok,41.6418,40,32,161037
+hash,hotA,4,14,global,B,"A,B,C",ok,313.2448,45,36,780500000
+hash,hotA,4,15,point,A,C,ok,41.6998,40,31,83046
+hash,hotA,4,16,point,A,B,ok,21.669,20,32,327680
+hash,hotA,4,17,regional,A,"A,B,C",ok,227.1126,60,33,260085045
+hash,hotA,4,18,point,A,B,ok,21.5262,20,31,240236
+hash,hotA,4,19,point,A,C,ok,41.5784,40,31,69189
+hash,hotA,4,20,point,A,B,ok,21.5476,20,32,174575
+hash,hotA,4,21,point,A,C,ok,41.5461,40,31,89214
+hash,hotA,4,22,write,A,A,ok,3.6001,0,0,
+hash,hotA,4,23,write,A,B,ok,25.5342,20,0,
+hash,hotA,4,24,point,A,C,ok,41.5078,40,32,138345
+hash,hotA,4,25,point,A,B,ok,21.6535,20,32,128735
+hash,hotA,4,26,point,A,C,ok,41.5179,40,32,245775
+hash,hotA,4,27,global,C,"A,B,C",ok,348.9075,65,36,780500000
+hash,hotA,4,28,write,A,A,ok,3.7878,0,0,
+hash,hotA,4,29,point,A,C,ok,41.2781,40,33,113898
+hash,hotA,4,30,point,A,B,ok,21.6577,20,31,14639
+hash,hotA,4,31,regional,A,"A,B,C",ok,223.1715,60,33,260085045
+hash,hotA,4,32,write,A,B,ok,25.8192,20,0,
+hash,hotA,4,33,point,A,C,ok,41.8483,40,32,299673
+hash,hotA,4,34,write,A,A,ok,3.5175,0,0,
+hash,hotA,4,35,write,A,B,ok,25.5046,20,0,
+hash,hotA,4,36,global,A,"A,B,C",ok,327.2939,60,36,780500000
+hash,hotA,4,37,point,A,C,ok,41.3006,40,31,270432
+hash,hotA,4,38,point,A,C,ok,41.7502,40,32,310794
+hash,hotA,4,39,point,A,A,ok,0.8172,0,32,109348
+hash,hotA,4,40,point,A,B,ok,21.3729,20,32,303770
+hash,hotA,4,41,point,B,B,ok,0.7567,0,32,574046
+hash,hotA,4,42,write,A,C,ok,44.224,40,0,
+hash,hotA,4,43,point,C,A,ok,41.5512,40,32,835300
+hash,hotA,4,44,write,C,B,ok,30.5858,25,0,
+hash,hotA,4,45,point,A,C,ok,41.5317,40,32,166359
+hash,hotA,4,46,point,A,A,ok,0.7522,0,32,201637
+hash,hotA,4,47,point,C,A,ok,41.7424,40,32,827116
+hash,hotA,4,48,point,A,B,ok,21.7668,20,31,43148
+hash,hotA,4,49,point,A,A,ok,0.7754,0,31,320776
+hash,hotA,4,50,point,A,A,ok,0.74,0,31,45562
+hash,hotA,4,51,point,A,B,ok,21.5069,20,31,94280
+hash,hotA,4,52,write,A,A,ok,4.6748,0,0,
+hash,hotA,4,53,point,A,C,ok,41.6345,40,32,212565
+hash,hotA,4,54,regional,B,"A,B,C",ok,211.5577,45,33,260165123
+hash,hotA,4,55,point,A,C,ok,41.5005,40,32,312285
+hash,hotA,4,56,point,A,C,ok,41.4011,40,32,196857
+hash,hotA,4,57,regional,A,"A,B,C",ok,223.0604,60,33,260085045
+hash,hotA,4,58,write,A,A,ok,3.6232,0,0,
+hash,hotA,4,59,write,C,B,ok,30.3834,25,0,
+hash,hotA,4,60,global,B,"A,B,C",ok,297.1318,45,36,780500000
+hash,hotA,4,61,point,A,A,ok,0.9772,0,31,48412
+hash,hotA,4,62,point,A,B,ok,21.6787,20,32,121331
+hash,hotA,4,63,write,A,C,ok,45.6571,40,0,
+hash,hotA,4,64,global,A,"A,B,C",ok,332.3367,60,36,780500000
+hash,hotA,4,65,regional,C,"A,B,C",ok,229.8373,65,33,260249832
+hash,hotA,4,66,write,A,C,ok,44.4376,40,0,
+hash,hotA,4,67,point,A,B,ok,21.2951,20,32,183458
+hash,hotA,4,68,point,C,C,ok,0.793,0,32,713430
+hash,hotA,4,69,write,A,C,ok,45.3753,40,0,
+hash,hotA,4,70,point,A,A,ok,0.843,0,32,151654
+hash,hotA,4,71,write,A,B,ok,25.6166,20,0,
+hash,hotA,4,72,regional,A,"A,B,C",ok,255.977,60,33,260085045
+hash,hotA,4,73,write,C,A,ok,44.4731,40,0,
+hash,hotA,4,74,point,A,C,ok,41.7524,40,32,265731
+hash,hotA,4,75,regional,A,"A,B,C",ok,223.3154,60,33,260085045
+hash,hotA,4,76,write,C,A,ok,45.7763,40,0,
+hash,hotA,4,77,write,A,B,ok,24.586,20,0,
+hash,hotA,4,78,regional,A,"A,B,C",ok,224.0271,60,33,260085045
+hash,hotA,4,79,point,A,A,ok,1.0272,0,32,288271
+hash,hotA,4,80,global,A,"A,B,C",ok,363.8043,60,36,780500000
+hash,hotA,4,81,regional,A,"A,B,C",ok,220.2215,60,33,260085045
+hash,hotA,4,82,global,A,"A,B,C",ok,327.6449,60,36,780500000
+hash,hotA,4,83,point,B,B,ok,1.0964,0,31,390218
+hash,hotA,4,84,point,A,B,ok,21.5924,20,31,62123
+hash,hotA,4,85,write,B,A,ok,24.163,20,0,
+hash,hotA,4,86,write,A,B,ok,25.3435,20,0,
+hash,hotA,4,87,global,A,"A,B,C",ok,330.8682,60,36,780500000
+hash,hotA,4,88,point,A,A,ok,0.8446,0,31,300613
+hash,hotA,4,89,point,B,C,ok,26.5023,25,33,431499
+hash,hotA,4,90,point,A,B,ok,21.5392,20,31,63710
+hash,hotA,4,91,write,C,A,ok,44.833,40,0,
+hash,hotA,4,92,write,A,B,ok,25.8895,20,0,
+hash,hotA,4,93,write,A,C,ok,44.5531,40,0,
+hash,hotA,4,94,point,B,A,ok,21.2748,20,33,502390
+hash,hotA,4,95,point,A,C,ok,41.5928,40,32,111009
+hash,hotA,4,96,global,A,"A,B,C",ok,314.3065,60,36,780500000
+hash,hotA,4,97,write,B,A,ok,25.9094,20,0,
+hash,hotA,4,98,write,A,B,ok,25.0147,20,0,
+hash,hotA,4,99,write,A,C,ok,44.0661,40,0,
+hash,hotA,5,0,regional,A,"A,B,C",ok,221.1628,60,33,260085045
+hash,hotA,5,1,write,A,B,ok,25.4483,20,0,
+hash,hotA,5,2,write,A,C,ok,45.3757,40,0,
+hash,hotA,5,3,global,A,"A,B,C",ok,308.6559,60,36,780500000
+hash,hotA,5,4,global,A,"A,B,C",ok,323.7222,60,36,780500000
+hash,hotA,5,5,point,A,A,ok,0.9139,0,32,183859
+hash,hotA,5,6,point,B,A,ok,21.6038,20,32,507010
+hash,hotA,5,7,point,A,C,ok,41.6297,40,31,130821
+hash,hotA,5,8,write,A,C,ok,44.1693,40,0,
+hash,hotA,5,9,write,A,A,ok,4.5621,0,0,
+hash,hotA,5,10,global,A,"A,B,C",ok,312.82,60,36,780500000
+hash,hotA,5,11,point,A,C,ok,41.5661,40,32,115947
+hash,hotA,5,12,point,A,A,ok,0.7068,0,32,211681
+hash,hotA,5,13,point,A,C,ok,41.4634,40,32,118458
+hash,hotA,5,14,write,A,C,ok,44.0506,40,0,
+hash,hotA,5,15,point,A,C,ok,41.8418,40,32,139536
+hash,hotA,5,16,write,C,B,ok,30.672,25,0,
+hash,hotA,5,17,point,A,B,ok,21.5798,20,32,263747
+hash,hotA,5,18,write,A,A,ok,3.7074,0,0,
+hash,hotA,5,19,write,A,B,ok,25.132,20,0,
+hash,hotA,5,20,point,C,B,ok,26.2556,25,32,987173
+hash,hotA,5,21,regional,A,"A,B,C",ok,217.8755,60,33,260085045
+hash,hotA,5,22,regional,C,"A,B,C",ok,227.5087,65,33,260249832
+hash,hotA,5,23,global,C,"A,B,C",ok,321.5211,65,36,780500000
+hash,hotA,5,24,write,A,A,ok,5.1881,0,0,
+hash,hotA,5,25,write,A,B,ok,25.4348,20,0,
+hash,hotA,5,26,point,A,A,ok,0.8355,0,32,208213
+hash,hotA,5,27,point,A,C,ok,41.4727,40,32,293403
+hash,hotA,5,28,point,A,C,ok,41.6534,40,31,45936
+hash,hotA,5,29,write,A,C,ok,43.9065,40,0,
+hash,hotA,5,30,write,A,A,ok,4.6562,0,0,
+hash,hotA,5,31,point,A,A,ok,0.7398,0,33,162292
+hash,hotA,5,32,regional,C,"A,B,C",ok,218.8278,65,33,260249832
+hash,hotA,5,33,write,C,A,ok,46.8101,40,0,
+hash,hotA,5,34,point,A,B,ok,21.6466,20,32,261764
+hash,hotA,5,35,point,A,A,ok,0.7462,0,32,134017
+hash,hotA,5,36,point,A,B,ok,21.6223,20,32,312134
+hash,hotA,5,37,point,A,A,ok,0.6938,0,29,80080
+hash,hotA,5,38,point,A,C,ok,41.4091,40,32,106317
+hash,hotA,5,39,write,A,A,ok,3.4896,0,0,
+hash,hotA,5,40,point,B,B,ok,0.6886,0,32,396071
+hash,hotA,5,41,point,A,C,ok,41.4,40,30,8154
+hash,hotA,5,42,write,A,A,ok,4.974,0,0,
+hash,hotA,5,43,write,A,B,ok,25.508,20,0,
+hash,hotA,5,44,point,A,A,ok,0.733,0,32,284164
+hash,hotA,5,45,regional,A,"A,B,C",ok,213.755,60,33,260085045
+hash,hotA,5,46,write,A,B,ok,24.653,20,0,
+hash,hotA,5,47,point,A,A,ok,0.9953,0,31,23821
+hash,hotA,5,48,point,A,C,ok,41.5525,40,31,76458
+hash,hotA,5,49,point,A,A,ok,0.7193,0,32,174487
+hash,hotA,5,50,point,A,B,ok,21.6316,20,31,25763
+hash,hotA,5,51,point,A,B,ok,21.5673,20,32,307934
+hash,hotA,5,52,global,A,"A,B,C",ok,324.1676,60,36,780500000
+hash,hotA,5,53,point,B,A,ok,21.472,20,32,351919
+hash,hotA,5,54,write,A,A,ok,4.5675,0,0,
+hash,hotA,5,55,point,A,C,ok,41.2797,40,32,274944
+hash,hotA,5,56,point,B,C,ok,26.734,25,32,449904
+hash,hotA,5,57,point,A,A,ok,0.7511,0,30,90919
+hash,hotA,5,58,point,A,A,ok,0.6451,0,32,133177
+hash,hotA,5,59,write,A,C,ok,45.0654,40,0,
+hash,hotA,5,60,point,A,A,ok,0.7716,0,32,293137
+hash,hotA,5,61,point,A,C,ok,41.6321,40,33,209391
+hash,hotA,5,62,point,A,B,ok,21.5062,20,32,297812
+hash,hotA,5,63,point,A,A,ok,0.7294,0,31,260275
+hash,hotA,5,64,point,A,A,ok,0.7687,0,30,8635
+hash,hotA,5,65,point,A,B,ok,21.7887,20,32,144119
+hash,hotA,5,66,global,A,"A,B,C",ok,320.3573,60,36,780500000
+hash,hotA,5,67,point,A,A,ok,1.026,0,31,25105
+hash,hotA,5,68,write,A,C,ok,44.4202,40,0,
+hash,hotA,5,69,write,A,A,ok,4.2729,0,0,
+hash,hotA,5,70,write,A,B,ok,23.959,20,0,
+hash,hotA,5,71,regional,A,"A,B,C",ok,221.5699,60,33,260085045
+hash,hotA,5,72,write,A,A,ok,4.7825,0,0,
+hash,hotA,5,73,point,A,A,ok,0.7706,0,32,234427
+hash,hotA,5,74,point,A,A,ok,0.6565,0,32,142276
+hash,hotA,5,75,global,B,"A,B,C",ok,297.9007,45,36,780500000
+hash,hotA,5,76,global,B,"A,B,C",ok,289.7848,45,36,780500000
+hash,hotA,5,77,write,A,C,ok,44.2327,40,0,
+hash,hotA,5,78,point,C,C,ok,0.6294,0,32,976710
+hash,hotA,5,79,point,A,C,ok,41.2586,40,33,274593
+hash,hotA,5,80,point,A,B,ok,22.6564,20,30,1928
+hash,hotA,5,81,write,A,A,ok,4.5187,0,0,
+hash,hotA,5,82,point,A,C,ok,41.4069,40,31,68733
+hash,hotA,5,83,global,A,"A,B,C",ok,321.7772,60,36,780500000
+hash,hotA,5,84,point,A,A,ok,0.9049,0,32,22693
+hash,hotA,5,85,point,A,C,ok,41.5974,40,31,180231
+hash,hotA,5,86,write,A,C,ok,44.326,40,0,
+hash,hotA,5,87,regional,A,"A,B,C",ok,227.3024,60,33,260085045
+hash,hotA,5,88,global,A,"A,B,C",ok,320.361,60,36,780500000
+hash,hotA,5,89,point,A,A,ok,0.8829,0,31,11266
+hash,hotA,5,90,write,A,A,ok,4.7189,0,0,
+hash,hotA,5,91,regional,A,"A,B,C",ok,222.3312,60,33,260085045
+hash,hotA,5,92,write,A,C,ok,44.7173,40,0,
+hash,hotA,5,93,point,A,A,ok,0.7857,0,32,115150
+hash,hotA,5,94,point,A,A,ok,0.6967,0,31,39700
+hash,hotA,5,95,write,A,C,ok,45.5071,40,0,
+hash,hotA,5,96,regional,C,"A,B,C",ok,223.5134,65,33,260249832
+hash,hotA,5,97,write,A,B,ok,24.3493,20,0,
+hash,hotA,5,98,point,A,B,ok,21.3477,20,32,202619
+hash,hotA,5,99,regional,A,"A,B,C",ok,229.6235,60,33,260085045
+hash,failureC,1,0,write,C,C,unavailable,0.0159,0,0,C indisponible
+hash,failureC,1,1,point,C,A,ok,41.7369,40,32,829324
+hash,failureC,1,2,write,A,B,ok,25.8417,20,0,
+hash,failureC,1,3,point,C,A,ok,41.5289,40,33,727699
+hash,failureC,1,4,point,B,A,ok,21.6682,20,32,348955
+hash,failureC,1,5,global,B,"A,B,C",unavailable,222.3994,45,24,C indisponible
+hash,failureC,1,6,point,A,C,unavailable,40.5615,40,0,C indisponible
+hash,failureC,1,7,write,C,A,ok,45.9329,40,0,
+hash,failureC,1,8,write,C,B,ok,30.5291,25,0,
+hash,failureC,1,9,write,C,C,unavailable,0.0058,0,0,C indisponible
+hash,failureC,1,10,point,A,B,ok,21.5242,20,32,142931
+hash,failureC,1,11,write,A,B,ok,26.0848,20,0,
+hash,failureC,1,12,point,B,C,unavailable,25.2513,25,0,C indisponible
+hash,failureC,1,13,write,C,A,ok,46.2657,40,0,
+hash,failureC,1,14,point,A,A,ok,0.8358,0,32,319480
+hash,failureC,1,15,write,C,C,unavailable,0.0063,0,0,C indisponible
+hash,failureC,1,16,write,B,A,ok,24.5115,20,0,
+hash,failureC,1,17,point,B,C,unavailable,25.4789,25,0,C indisponible
+hash,failureC,1,18,regional,A,"A,B,C",unavailable,174.1496,60,22,C indisponible
+hash,failureC,1,19,point,A,A,ok,1.2044,0,31,36877
+hash,failureC,1,20,global,C,"A,B,C",unavailable,250.1861,65,24,C indisponible
+hash,failureC,1,21,global,B,"A,B,C",unavailable,228.7872,45,24,C indisponible
+hash,failureC,1,22,point,A,A,ok,1.2108,0,31,81559
+hash,failureC,1,23,write,A,B,ok,25.9759,20,0,
+hash,failureC,1,24,point,A,A,ok,2.0713,0,31,89617
+hash,failureC,1,25,point,C,C,unavailable,0.009,0,0,C indisponible
+hash,failureC,1,26,point,C,B,ok,26.5675,25,32,882989
+hash,failureC,1,27,regional,C,"A,B,C",unavailable,184.0954,65,22,C indisponible
+hash,failureC,1,28,write,A,A,ok,5.1418,0,0,
+hash,failureC,1,29,global,C,"A,B,C",unavailable,253.3563,65,24,C indisponible
+hash,failureC,1,30,regional,C,"A,B,C",unavailable,177.291,65,22,C indisponible
+hash,failureC,1,31,write,B,A,ok,25.7208,20,0,
+hash,failureC,1,32,regional,B,"A,B,C",unavailable,161.0435,45,22,C indisponible
+hash,failureC,1,33,point,A,B,ok,21.7182,20,32,201971
+hash,failureC,1,34,point,C,A,ok,41.7977,40,32,766207
+hash,failureC,1,35,write,A,B,ok,25.3886,20,0,
+hash,failureC,1,36,point,C,C,unavailable,0.0052,0,0,C indisponible
+hash,failureC,1,37,point,A,B,ok,21.8072,20,32,209279
+hash,failureC,1,38,regional,B,"A,B,C",unavailable,158.2256,45,22,C indisponible
+hash,failureC,1,39,point,B,A,ok,21.6925,20,32,549166
+hash,failureC,1,40,point,B,C,unavailable,25.4644,25,0,C indisponible
+hash,failureC,1,41,global,B,"A,B,C",unavailable,224.521,45,24,C indisponible
+hash,failureC,1,42,write,C,C,unavailable,0.0044,0,0,C indisponible
+hash,failureC,1,43,point,C,B,ok,26.7377,25,32,892772
+hash,failureC,1,44,point,C,C,unavailable,0.0054,0,0,C indisponible
+hash,failureC,1,45,point,B,A,ok,21.4773,20,32,518752
+hash,failureC,1,46,write,A,A,ok,3.5485,0,0,
+hash,failureC,1,47,point,B,C,unavailable,25.4484,25,0,C indisponible
+hash,failureC,1,48,global,B,"A,B,C",unavailable,236.5697,45,24,C indisponible
+hash,failureC,1,49,write,C,A,ok,45.7211,40,0,
+hash,failureC,1,50,point,B,A,ok,21.6708,20,32,458626
+hash,failureC,1,51,point,C,A,ok,41.6551,40,32,779674
+hash,failureC,1,52,global,C,"A,B,C",unavailable,260.4511,65,24,C indisponible
+hash,failureC,1,53,write,B,B,ok,3.8905,0,0,
+hash,failureC,1,54,point,C,C,unavailable,0.0056,0,0,C indisponible
+hash,failureC,1,55,point,B,B,ok,0.9313,0,32,426407
+hash,failureC,1,56,regional,C,"A,B,C",unavailable,181.2059,65,22,C indisponible
+hash,failureC,1,57,write,B,C,unavailable,25.36,25,0,C indisponible
+hash,failureC,1,58,point,B,B,ok,1.2257,0,32,433244
+hash,failureC,1,59,regional,A,"A,B,C",unavailable,173.4595,60,22,C indisponible
+hash,failureC,1,60,point,C,C,unavailable,0.0022,0,0,C indisponible
+hash,failureC,1,61,point,B,B,ok,1.2587,0,32,576806
+hash,failureC,1,62,write,B,B,ok,3.5859,0,0,
+hash,failureC,1,63,point,C,B,ok,26.7424,25,32,966785
+hash,failureC,1,64,write,C,A,ok,45.5808,40,0,
+hash,failureC,1,65,write,A,B,ok,24.633,20,0,
+hash,failureC,1,66,point,A,C,unavailable,40.556,40,0,C indisponible
+hash,failureC,1,67,point,C,C,unavailable,0.0025,0,0,C indisponible
+hash,failureC,1,68,point,B,C,unavailable,25.5239,25,0,C indisponible
+hash,failureC,1,69,point,C,C,unavailable,0.002,0,0,C indisponible
+hash,failureC,1,70,point,B,B,ok,1.3003,0,32,416327
+hash,failureC,1,71,write,B,B,ok,4.8897,0,0,
+hash,failureC,1,72,point,B,B,ok,0.869,0,32,606167
+hash,failureC,1,73,point,A,B,ok,21.9066,20,32,243986
+hash,failureC,1,74,point,B,A,ok,21.5971,20,32,441139
+hash,failureC,1,75,point,B,A,ok,21.5979,20,32,547915
+hash,failureC,1,76,write,B,A,ok,25.3978,20,0,
+hash,failureC,1,77,global,B,"A,B,C",unavailable,233.3848,45,24,C indisponible
+hash,failureC,1,78,point,B,B,ok,1.2102,0,32,516269
+hash,failureC,1,79,point,B,A,ok,21.3032,20,32,574147
+hash,failureC,1,80,point,C,C,unavailable,0.0056,0,0,C indisponible
+hash,failureC,1,81,point,C,A,ok,41.6868,40,32,865129
+hash,failureC,1,82,write,B,A,ok,25.4956,20,0,
+hash,failureC,1,83,regional,A,"A,B,C",unavailable,175.6864,60,22,C indisponible
+hash,failureC,1,84,write,C,C,unavailable,0.0067,0,0,C indisponible
+hash,failureC,1,85,point,A,A,ok,1.1751,0,32,226372
+hash,failureC,1,86,point,B,C,unavailable,25.4286,25,0,C indisponible
+hash,failureC,1,87,regional,C,"A,B,C",unavailable,179.7467,65,22,C indisponible
+hash,failureC,1,88,global,A,"A,B,C",unavailable,248.5171,60,24,C indisponible
+hash,failureC,1,89,point,A,B,ok,22.083,20,31,26429
+hash,failureC,1,90,write,C,C,unavailable,0.0062,0,0,C indisponible
+hash,failureC,1,91,write,C,A,ok,44.7847,40,0,
+hash,failureC,1,92,write,C,B,ok,30.3829,25,0,
+hash,failureC,1,93,point,A,A,ok,0.8095,0,31,22060
+hash,failureC,1,94,point,C,C,unavailable,0.0044,0,0,C indisponible
+hash,failureC,1,95,write,C,B,ok,30.5332,25,0,
+hash,failureC,1,96,point,A,C,unavailable,40.3623,40,0,C indisponible
+hash,failureC,1,97,global,A,"A,B,C",unavailable,242.8964,60,24,C indisponible
+hash,failureC,1,98,write,B,B,ok,5.5198,0,0,
+hash,failureC,1,99,regional,C,"A,B,C",unavailable,179.3936,65,22,C indisponible
+hash,failureC,2,0,regional,A,"A,B,C",unavailable,176.0336,60,22,C indisponible
+hash,failureC,2,1,point,C,C,unavailable,0.0022,0,0,C indisponible
+hash,failureC,2,2,regional,C,"A,B,C",unavailable,175.3303,65,22,C indisponible
+hash,failureC,2,3,point,B,B,ok,0.8667,0,33,637193
+hash,failureC,2,4,point,B,A,ok,21.6355,20,32,567442
+hash,failureC,2,5,point,C,A,ok,41.7931,40,32,925558
+hash,failureC,2,6,write,B,A,ok,25.5518,20,0,
+hash,failureC,2,7,point,B,A,ok,21.8056,20,32,492331
+hash,failureC,2,8,global,B,"A,B,C",unavailable,216.8866,45,24,C indisponible
+hash,failureC,2,9,point,B,A,ok,21.4738,20,32,611935
+hash,failureC,2,10,write,B,B,ok,4.6321,0,0,
+hash,failureC,2,11,point,A,B,ok,21.2781,20,32,175148
+hash,failureC,2,12,point,C,A,ok,41.3496,40,32,924223
+hash,failureC,2,13,write,A,B,ok,25.8803,20,0,
+hash,failureC,2,14,write,C,C,unavailable,0.0104,0,0,C indisponible
+hash,failureC,2,15,point,B,C,unavailable,25.5364,25,0,C indisponible
+hash,failureC,2,16,write,C,B,ok,30.6343,25,0,
+hash,failureC,2,17,write,C,C,unavailable,0.0088,0,0,C indisponible
+hash,failureC,2,18,write,A,A,ok,4.5568,0,0,
+hash,failureC,2,19,point,C,A,ok,41.7793,40,33,825091
+hash,failureC,2,20,global,B,"A,B,C",unavailable,245.2142,45,24,C indisponible
+hash,failureC,2,21,point,C,C,unavailable,0.0025,0,0,C indisponible
+hash,failureC,2,22,write,A,B,ok,24.7258,20,0,
+hash,failureC,2,23,point,B,B,ok,0.8242,0,32,621110
+hash,failureC,2,24,point,B,A,ok,21.5003,20,32,435388
+hash,failureC,2,25,global,B,"A,B,C",unavailable,223.225,45,24,C indisponible
+hash,failureC,2,26,write,C,C,unavailable,0.0052,0,0,C indisponible
+hash,failureC,2,27,write,A,A,ok,5.2428,0,0,
+hash,failureC,2,28,point,A,C,unavailable,40.2006,40,0,C indisponible
+hash,failureC,2,29,point,C,A,ok,41.8446,40,32,956434
+hash,failureC,2,30,point,C,A,ok,41.3297,40,32,676402
+hash,failureC,2,31,point,C,A,ok,41.7576,40,32,906046
+hash,failureC,2,32,point,C,B,ok,26.6158,25,33,765596
+hash,failureC,2,33,write,C,A,ok,45.5872,40,0,
+hash,failureC,2,34,point,C,A,ok,41.436,40,32,969352
+hash,failureC,2,35,regional,A,"A,B,C",unavailable,169.0288,60,22,C indisponible
+hash,failureC,2,36,write,A,A,ok,5.4228,0,0,
+hash,failureC,2,37,global,A,"A,B,C",unavailable,245.475,60,24,C indisponible
+hash,failureC,2,38,point,B,A,ok,21.4622,20,32,438661
+hash,failureC,2,39,point,A,C,unavailable,40.5403,40,0,C indisponible
+hash,failureC,2,40,point,A,C,unavailable,40.3304,40,0,C indisponible
+hash,failureC,2,41,global,C,"A,B,C",unavailable,245.6361,65,24,C indisponible
+hash,failureC,2,42,regional,B,"A,B,C",unavailable,162.1896,45,22,C indisponible
+hash,failureC,2,43,point,B,B,ok,1.149,0,32,414782
+hash,failureC,2,44,point,C,A,ok,41.2455,40,32,967624
+hash,failureC,2,45,write,A,A,ok,4.8376,0,0,
+hash,failureC,2,46,point,B,B,ok,0.855,0,32,601634
+hash,failureC,2,47,point,B,B,ok,0.7009,0,32,484364
+hash,failureC,2,48,write,C,A,ok,45.3033,40,0,
+hash,failureC,2,49,write,A,B,ok,25.5255,20,0,
+hash,failureC,2,50,point,B,C,unavailable,25.3277,25,0,C indisponible
+hash,failureC,2,51,point,C,A,ok,41.3864,40,32,708925
+hash,failureC,2,52,regional,B,"A,B,C",unavailable,155.2698,45,22,C indisponible
+hash,failureC,2,53,global,C,"A,B,C",unavailable,235.3097,65,24,C indisponible
+hash,failureC,2,54,global,A,"A,B,C",unavailable,230.4825,60,24,C indisponible
+hash,failureC,2,55,point,C,A,ok,41.3517,40,31,990427
+hash,failureC,2,56,point,B,B,ok,0.7689,0,31,610712
+hash,failureC,2,57,regional,A,"A,B,C",unavailable,169.4173,60,22,C indisponible
+hash,failureC,2,58,point,B,A,ok,21.8802,20,32,608647
+hash,failureC,2,59,write,C,C,unavailable,0.0094,0,0,C indisponible
+hash,failureC,2,60,point,C,B,ok,26.9052,25,32,848543
+hash,failureC,2,61,write,A,B,ok,26.224,20,0,
+hash,failureC,2,62,regional,C,"A,B,C",unavailable,194.9894,65,22,C indisponible
+hash,failureC,2,63,write,C,A,ok,45.8363,40,0,
+hash,failureC,2,64,write,B,B,ok,3.5724,0,0,
+hash,failureC,2,65,write,B,C,unavailable,25.1579,25,0,C indisponible
+hash,failureC,2,66,global,C,"A,B,C",unavailable,241.0886,65,24,C indisponible
+hash,failureC,2,67,point,B,C,unavailable,25.1362,25,0,C indisponible
+hash,failureC,2,68,write,B,C,unavailable,25.2913,25,0,C indisponible
+hash,failureC,2,69,regional,C,"A,B,C",unavailable,173.3486,65,22,C indisponible
+hash,failureC,2,70,point,C,B,ok,26.591,25,32,811937
+hash,failureC,2,71,point,B,B,ok,0.7956,0,32,593525
+hash,failureC,2,72,global,A,"A,B,C",unavailable,241.4993,60,24,C indisponible
+hash,failureC,2,73,write,A,B,ok,25.7835,20,0,
+hash,failureC,2,74,point,A,B,ok,21.5225,20,32,233783
+hash,failureC,2,75,write,B,A,ok,24.1878,20,0,
+hash,failureC,2,76,point,A,A,ok,0.6978,0,31,68311
+hash,failureC,2,77,write,B,C,unavailable,25.1204,25,0,C indisponible
+hash,failureC,2,78,write,C,A,ok,46.7421,40,0,
+hash,failureC,2,79,regional,A,"A,B,C",unavailable,169.5577,60,22,C indisponible
+hash,failureC,2,80,point,B,A,ok,21.5669,20,32,545383
+hash,failureC,2,81,write,B,A,ok,24.7747,20,0,
+hash,failureC,2,82,point,B,B,ok,0.7571,0,32,656567
+hash,failureC,2,83,point,C,C,unavailable,0.0054,0,0,C indisponible
+hash,failureC,2,84,point,A,C,unavailable,40.1235,40,0,C indisponible
+hash,failureC,2,85,point,A,B,ok,21.3767,20,32,177758
+hash,failureC,2,86,point,C,B,ok,26.3973,25,32,893834
+hash,failureC,2,87,point,C,A,ok,41.2624,40,32,989041
+hash,failureC,2,88,write,A,B,ok,24.5341,20,0,
+hash,failureC,2,89,write,C,C,unavailable,0.0069,0,0,C indisponible
+hash,failureC,2,90,global,C,"A,B,C",unavailable,262.9677,65,24,C indisponible
+hash,failureC,2,91,point,A,A,ok,1.131,0,32,222673
+hash,failureC,2,92,point,A,A,ok,0.7518,0,32,275512
+hash,failureC,2,93,regional,A,"A,B,C",unavailable,188.999,60,22,C indisponible
+hash,failureC,2,94,write,C,B,ok,29.4582,25,0,
+hash,failureC,2,95,point,A,A,ok,0.7878,0,30,240010
+hash,failureC,2,96,point,B,A,ok,21.5871,20,32,389713
+hash,failureC,2,97,point,A,C,unavailable,40.3248,40,0,C indisponible
+hash,failureC,2,98,write,B,C,unavailable,25.2009,25,0,C indisponible
+hash,failureC,2,99,point,B,A,ok,21.9714,20,32,569248
+hash,failureC,3,0,point,C,B,ok,27.027,25,32,679388
+hash,failureC,3,1,point,A,C,unavailable,40.2549,40,0,C indisponible
+hash,failureC,3,2,global,B,"A,B,C",unavailable,241.7075,45,24,C indisponible
+hash,failureC,3,3,point,B,A,ok,21.6929,20,32,637738
+hash,failureC,3,4,point,C,C,unavailable,0.0061,0,0,C indisponible
+hash,failureC,3,5,write,B,A,ok,25.7424,20,0,
+hash,failureC,3,6,point,B,B,ok,1.3036,0,32,438125
+hash,failureC,3,7,write,C,C,unavailable,0.0064,0,0,C indisponible
+hash,failureC,3,8,write,B,A,ok,24.2376,20,0,
+hash,failureC,3,9,regional,A,"A,B,C",unavailable,173.6189,60,22,C indisponible
+hash,failureC,3,10,point,C,B,ok,26.3184,25,32,746216
+hash,failureC,3,11,write,C,A,ok,49.2401,40,0,
+hash,failureC,3,12,global,B,"A,B,C",unavailable,228.8668,45,24,C indisponible
+hash,failureC,3,13,point,B,B,ok,1.2844,0,31,430853
+hash,failureC,3,14,write,B,A,ok,24.4729,20,0,
+hash,failureC,3,15,regional,B,"A,B,C",unavailable,157.756,45,22,C indisponible
+hash,failureC,3,16,point,B,A,ok,21.4122,20,32,536209
+hash,failureC,3,17,point,B,B,ok,0.8663,0,32,481541
+hash,failureC,3,18,write,A,B,ok,25.7496,20,0,
+hash,failureC,3,19,point,A,A,ok,1.0746,0,32,122947
+hash,failureC,3,20,write,C,A,ok,44.8337,40,0,
+hash,failureC,3,21,regional,B,"A,B,C",unavailable,154.8668,45,22,C indisponible
+hash,failureC,3,22,point,C,B,ok,26.4592,25,32,904802
+hash,failureC,3,23,regional,C,"A,B,C",unavailable,185.8477,65,22,C indisponible
+hash,failureC,3,24,point,A,A,ok,0.8959,0,30,6880
+hash,failureC,3,25,point,B,A,ok,21.7203,20,32,340597
+hash,failureC,3,26,point,A,B,ok,21.8152,20,32,215684
+hash,failureC,3,27,point,A,B,ok,21.4065,20,32,165917
+hash,failureC,3,28,regional,B,"A,B,C",unavailable,155.5705,45,22,C indisponible
+hash,failureC,3,29,point,B,B,ok,1.195,0,32,367343
+hash,failureC,3,30,write,A,B,ok,25.4514,20,0,
+hash,failureC,3,31,point,A,B,ok,21.4207,20,32,122342
+hash,failureC,3,32,global,C,"A,B,C",unavailable,254.6034,65,24,C indisponible
+hash,failureC,3,33,write,A,B,ok,24.516,20,0,
+hash,failureC,3,34,write,B,C,unavailable,25.3316,25,0,C indisponible
+hash,failureC,3,35,write,A,A,ok,5.1513,0,0,
+hash,failureC,3,36,write,B,B,ok,4.7074,0,0,
+hash,failureC,3,37,point,C,A,ok,41.2801,40,32,678175
+hash,failureC,3,38,point,B,A,ok,21.1913,20,33,418498
+hash,failureC,3,39,point,C,A,ok,41.9029,40,32,959368
+hash,failureC,3,40,write,A,C,unavailable,40.5528,40,0,C indisponible
+hash,failureC,3,41,point,C,C,unavailable,0.0026,0,0,C indisponible
+hash,failureC,3,42,regional,C,"A,B,C",unavailable,174.9337,65,22,C indisponible
+hash,failureC,3,43,global,C,"A,B,C",unavailable,250.0908,65,24,C indisponible
+hash,failureC,3,44,point,C,C,unavailable,0.0015,0,0,C indisponible
+hash,failureC,3,45,regional,B,"A,B,C",unavailable,157.1075,45,22,C indisponible
+hash,failureC,3,46,global,A,"A,B,C",unavailable,242.7206,60,24,C indisponible
+hash,failureC,3,47,point,B,B,ok,1.1944,0,33,335696
+hash,failureC,3,48,regional,C,"A,B,C",unavailable,175.9399,65,22,C indisponible
+hash,failureC,3,49,point,B,B,ok,1.0402,0,32,565181
+hash,failureC,3,50,point,A,A,ok,0.7544,0,32,309262
+hash,failureC,3,51,write,C,B,ok,29.6299,25,0,
+hash,failureC,3,52,write,B,C,unavailable,25.299,25,0,C indisponible
+hash,failureC,3,53,global,B,"A,B,C",unavailable,231.7567,45,24,C indisponible
+hash,failureC,3,54,point,B,A,ok,21.7175,20,32,383785
+hash,failureC,3,55,point,B,C,unavailable,25.5371,25,0,C indisponible
+hash,failureC,3,56,regional,B,"A,B,C",unavailable,162.1718,45,22,C indisponible
+hash,failureC,3,57,point,C,A,ok,41.5925,40,32,872878
+hash,failureC,3,58,point,B,A,ok,21.6196,20,32,420895
+hash,failureC,3,59,write,C,A,ok,45.2502,40,0,
+hash,failureC,3,60,point,A,C,unavailable,40.2216,40,0,C indisponible
+hash,failureC,3,61,point,C,B,ok,26.3533,25,32,943241
+hash,failureC,3,62,point,B,B,ok,0.6803,0,32,395318
+hash,failureC,3,63,write,A,B,ok,25.7978,20,0,
+hash,failureC,3,64,point,A,B,ok,21.6867,20,31,170288
+hash,failureC,3,65,point,C,C,unavailable,0.0057,0,0,C indisponible
+hash,failureC,3,66,global,C,"A,B,C",unavailable,254.2449,65,24,C indisponible
+hash,failureC,3,67,write,B,C,unavailable,25.2763,25,0,C indisponible
+hash,failureC,3,68,point,C,C,unavailable,0.0025,0,0,C indisponible
+hash,failureC,3,69,point,A,A,ok,1.237,0,30,7033
+hash,failureC,3,70,write,B,C,unavailable,25.3784,25,0,C indisponible
+hash,failureC,3,71,point,A,B,ok,21.8126,20,32,243701
+hash,failureC,3,72,point,A,B,ok,21.6062,20,32,202472
+hash,failureC,3,73,write,C,C,unavailable,0.0066,0,0,C indisponible
+hash,failureC,3,74,write,B,A,ok,25.8195,20,0,
+hash,failureC,3,75,regional,B,"A,B,C",unavailable,160.5512,45,22,C indisponible
+hash,failureC,3,76,global,A,"A,B,C",unavailable,250.7692,60,24,C indisponible
+hash,failureC,3,77,write,B,A,ok,25.0897,20,0,
+hash,failureC,3,78,write,A,B,ok,25.4644,20,0,
+hash,failureC,3,79,write,C,C,unavailable,0.0071,0,0,C indisponible
+hash,failureC,3,80,point,C,C,unavailable,0.0017,0,0,C indisponible
+hash,failureC,3,81,point,B,B,ok,0.933,0,32,555152
+hash,failureC,3,82,point,B,B,ok,0.8477,0,32,411857
+hash,failureC,3,83,write,C,A,ok,44.958,40,0,
+hash,failureC,3,84,write,B,B,ok,4.4839,0,0,
+hash,failureC,3,85,point,C,B,ok,26.6702,25,31,920675
+hash,failureC,3,86,point,C,A,ok,41.7809,40,32,823255
+hash,failureC,3,87,point,A,C,unavailable,40.155,40,0,C indisponible
+hash,failureC,3,88,write,B,C,unavailable,25.495,25,0,C indisponible
+hash,failureC,3,89,point,A,B,ok,21.7996,20,32,327974
+hash,failureC,3,90,global,C,"A,B,C",unavailable,279.3123,65,24,C indisponible
+hash,failureC,3,91,write,B,C,unavailable,25.2316,25,0,C indisponible
+hash,failureC,3,92,global,A,"A,B,C",unavailable,253.3917,60,24,C indisponible
+hash,failureC,3,93,point,C,A,ok,41.7273,40,32,991309
+hash,failureC,3,94,write,B,C,unavailable,25.3541,25,0,C indisponible
+hash,failureC,3,95,point,A,A,ok,1.2047,0,31,64147
+hash,failureC,3,96,point,A,A,ok,0.7661,0,31,310240
+hash,failureC,3,97,point,B,C,unavailable,25.3193,25,0,C indisponible
+hash,failureC,3,98,write,B,A,ok,26.3791,20,0,
+hash,failureC,3,99,point,C,A,ok,41.4417,40,32,988786
+hash,failureC,4,0,point,A,C,unavailable,40.2039,40,0,C indisponible
+hash,failureC,4,1,point,B,C,unavailable,25.5074,25,0,C indisponible
+hash,failureC,4,2,write,C,B,ok,30.5561,25,0,
+hash,failureC,4,3,point,C,A,ok,41.5544,40,33,914890
+hash,failureC,4,4,point,A,A,ok,0.8573,0,31,11137
+hash,failureC,4,5,regional,B,"A,B,C",unavailable,162.9162,45,22,C indisponible
+hash,failureC,4,6,point,A,A,ok,1.2262,0,31,300310
+hash,failureC,4,7,write,C,A,ok,44.8658,40,0,
+hash,failureC,4,8,point,C,C,unavailable,0.0054,0,0,C indisponible
+hash,failureC,4,9,write,B,C,unavailable,25.2187,25,0,C indisponible
+hash,failureC,4,10,point,B,B,ok,1.2669,0,32,569801
+hash,failureC,4,11,write,C,B,ok,30.6967,25,0,
+hash,failureC,4,12,global,A,"A,B,C",unavailable,243.5176,60,24,C indisponible
+hash,failureC,4,13,point,A,B,ok,21.8144,20,32,129866
+hash,failureC,4,14,global,C,"A,B,C",unavailable,265.2649,65,24,C indisponible
+hash,failureC,4,15,point,B,C,unavailable,25.3645,25,0,C indisponible
+hash,failureC,4,16,point,A,B,ok,21.3443,20,32,111809
+hash,failureC,4,17,regional,A,"A,B,C",unavailable,173.2326,60,22,C indisponible
+hash,failureC,4,18,point,C,A,ok,41.3224,40,32,827704
+hash,failureC,4,19,point,B,A,ok,21.4807,20,31,460351
+hash,failureC,4,20,point,C,A,ok,41.8277,40,32,707020
+hash,failureC,4,21,point,A,C,unavailable,40.5345,40,0,C indisponible
+hash,failureC,4,22,write,A,A,ok,5.3893,0,0,
+hash,failureC,4,23,write,B,B,ok,3.9385,0,0,
+hash,failureC,4,24,point,C,A,ok,41.4351,40,32,974182
+hash,failureC,4,25,point,B,C,unavailable,25.5637,25,0,C indisponible
+hash,failureC,4,26,point,C,A,ok,41.2593,40,32,735856
+hash,failureC,4,27,global,C,"A,B,C",unavailable,257.9831,65,24,C indisponible
+hash,failureC,4,28,write,B,A,ok,24.7225,20,0,
+hash,failureC,4,29,point,B,A,ok,21.7923,20,32,422548
+hash,failureC,4,30,point,B,A,ok,21.8111,20,32,371128
+hash,failureC,4,31,regional,A,"A,B,C",unavailable,173.4053,60,22,C indisponible
+hash,failureC,4,32,write,B,B,ok,4.3326,0,0,
+hash,failureC,4,33,point,B,C,unavailable,25.3872,25,0,C indisponible
+hash,failureC,4,34,write,A,A,ok,5.4016,0,0,
+hash,failureC,4,35,write,A,B,ok,24.8758,20,0,
+hash,failureC,4,36,global,B,"A,B,C",unavailable,269.9208,45,24,C indisponible
+hash,failureC,4,37,point,C,B,ok,26.6891,25,32,918755
+hash,failureC,4,38,point,B,B,ok,0.8508,0,32,532241
+hash,failureC,4,39,point,C,B,ok,26.3008,25,32,910193
+hash,failureC,4,40,point,B,A,ok,21.6732,20,32,447232
+hash,failureC,4,41,point,B,C,unavailable,25.4709,25,0,C indisponible
+hash,failureC,4,42,write,A,C,unavailable,40.4965,40,0,C indisponible
+hash,failureC,4,43,point,C,B,ok,26.4935,25,32,733256
+hash,failureC,4,44,write,C,B,ok,30.2522,25,0,
+hash,failureC,4,45,point,C,A,ok,41.7528,40,32,748354
+hash,failureC,4,46,point,C,A,ok,41.6943,40,32,972334
+hash,failureC,4,47,point,C,C,unavailable,0.0057,0,0,C indisponible
+hash,failureC,4,48,point,B,C,unavailable,25.4428,25,0,C indisponible
+hash,failureC,4,49,point,A,B,ok,21.7192,20,32,253049
+hash,failureC,4,50,point,C,A,ok,41.339,40,33,937099
+hash,failureC,4,51,point,A,C,unavailable,40.5206,40,0,C indisponible
+hash,failureC,4,52,write,C,A,ok,46.0817,40,0,
+hash,failureC,4,53,point,C,A,ok,41.3863,40,32,873631
+hash,failureC,4,54,regional,C,"A,B,C",unavailable,180.2752,65,22,C indisponible
+hash,failureC,4,55,point,A,A,ok,0.9709,0,31,240712
+hash,failureC,4,56,point,C,B,ok,26.8012,25,32,884156
+hash,failureC,4,57,regional,B,"A,B,C",unavailable,160.1025,45,22,C indisponible
+hash,failureC,4,58,write,B,A,ok,25.8674,20,0,
+hash,failureC,4,59,write,B,B,ok,4.7324,0,0,
+hash,failureC,4,60,global,C,"A,B,C",unavailable,266.9052,65,24,C indisponible
+hash,failureC,4,61,point,B,A,ok,21.6265,20,32,629878
+hash,failureC,4,62,point,B,A,ok,21.6842,20,32,493783
+hash,failureC,4,63,write,C,C,unavailable,0.0063,0,0,C indisponible
+hash,failureC,4,64,global,A,"A,B,C",unavailable,260.4805,60,24,C indisponible
+hash,failureC,4,65,regional,C,"A,B,C",unavailable,180.7007,65,22,C indisponible
+hash,failureC,4,66,write,B,C,unavailable,25.2274,25,0,C indisponible
+hash,failureC,4,67,point,C,B,ok,26.2897,25,33,992591
+hash,failureC,4,68,point,A,C,unavailable,40.3057,40,0,C indisponible
+hash,failureC,4,69,write,A,C,unavailable,40.341,40,0,C indisponible
+hash,failureC,4,70,point,B,A,ok,21.2457,20,32,638152
+hash,failureC,4,71,write,B,B,ok,4.7047,0,0,
+hash,failureC,4,72,regional,B,"A,B,C",unavailable,166.711,45,22,C indisponible
+hash,failureC,4,73,write,C,A,ok,45.7325,40,0,
+hash,failureC,4,74,point,C,B,ok,26.7079,25,32,781457
+hash,failureC,4,75,regional,B,"A,B,C",unavailable,167.3121,45,22,C indisponible
+hash,failureC,4,76,write,A,A,ok,4.9038,0,0,
+hash,failureC,4,77,write,C,B,ok,30.9778,25,0,
+hash,failureC,4,78,regional,C,"A,B,C",unavailable,198.479,65,22,C indisponible
+hash,failureC,4,79,point,A,C,unavailable,40.5746,40,0,C indisponible
+hash,failureC,4,80,global,A,"A,B,C",unavailable,263.1844,60,24,C indisponible
+hash,failureC,4,81,regional,B,"A,B,C",unavailable,165.5282,45,22,C indisponible
+hash,failureC,4,82,global,A,"A,B,C",unavailable,255.7946,60,24,C indisponible
+hash,failureC,4,83,point,B,C,unavailable,25.4519,25,0,C indisponible
+hash,failureC,4,84,point,B,C,unavailable,25.5104,25,0,C indisponible
+hash,failureC,4,85,write,B,A,ok,25.9905,20,0,
+hash,failureC,4,86,write,B,B,ok,3.6327,0,0,
+hash,failureC,4,87,global,B,"A,B,C",unavailable,235.4545,45,24,C indisponible
+hash,failureC,4,88,point,B,C,unavailable,25.1291,25,0,C indisponible
+hash,failureC,4,89,point,C,A,ok,41.6887,40,33,892597
+hash,failureC,4,90,point,B,C,unavailable,25.1513,25,0,C indisponible
+hash,failureC,4,91,write,B,A,ok,25.1571,20,0,
+hash,failureC,4,92,write,A,B,ok,25.1584,20,0,
+hash,failureC,4,93,write,B,C,unavailable,25.1337,25,0,C indisponible
+hash,failureC,4,94,point,C,B,ok,26.6802,25,32,983072
+hash,failureC,4,95,point,B,C,unavailable,25.2348,25,0,C indisponible
+hash,failureC,4,96,global,C,"A,B,C",unavailable,251.7096,65,24,C indisponible
+hash,failureC,4,97,write,A,A,ok,3.6376,0,0,
+hash,failureC,4,98,write,A,B,ok,25.3837,20,0,
+hash,failureC,4,99,write,A,C,unavailable,40.5193,40,0,C indisponible
+hash,failureC,5,0,regional,A,"A,B,C",unavailable,172.6558,60,22,C indisponible
+hash,failureC,5,1,write,A,B,ok,25.4532,20,0,
+hash,failureC,5,2,write,C,C,unavailable,0.0064,0,0,C indisponible
+hash,failureC,5,3,global,C,"A,B,C",unavailable,236.6102,65,24,C indisponible
+hash,failureC,5,4,global,A,"A,B,C",unavailable,236.72,60,24,C indisponible
+hash,failureC,5,5,point,A,B,ok,21.4784,20,31,160985
+hash,failureC,5,6,point,B,A,ok,21.6838,20,31,480211
+hash,failureC,5,7,point,C,A,ok,41.2443,40,32,822379
+hash,failureC,5,8,write,B,C,unavailable,25.4242,25,0,C indisponible
+hash,failureC,5,9,write,C,A,ok,45.5858,40,0,
+hash,failureC,5,10,global,B,"A,B,C",unavailable,217.4268,45,24,C indisponible
+hash,failureC,5,11,point,A,C,unavailable,40.6048,40,0,C indisponible
+hash,failureC,5,12,point,B,C,unavailable,25.203,25,0,C indisponible
+hash,failureC,5,13,point,C,C,unavailable,0.0023,0,0,C indisponible
+hash,failureC,5,14,write,C,C,unavailable,0.0027,0,0,C indisponible
+hash,failureC,5,15,point,A,C,unavailable,40.5221,40,0,C indisponible
+hash,failureC,5,16,write,C,B,ok,29.394,25,0,
+hash,failureC,5,17,point,B,A,ok,21.4438,20,32,449281
+hash,failureC,5,18,write,C,A,ok,45.1149,40,0,
+hash,failureC,5,19,write,B,B,ok,3.2414,0,0,
+hash,failureC,5,20,point,B,A,ok,21.6221,20,33,451792
+hash,failureC,5,21,regional,A,"A,B,C",unavailable,165.7916,60,22,C indisponible
+hash,failureC,5,22,regional,C,"A,B,C",unavailable,174.7691,65,22,C indisponible
+hash,failureC,5,23,global,C,"A,B,C",unavailable,245.7727,65,24,C indisponible
+hash,failureC,5,24,write,C,A,ok,44.2969,40,0,
+hash,failureC,5,25,write,B,B,ok,4.6331,0,0,
+hash,failureC,5,26,point,C,A,ok,41.6153,40,31,770878
+hash,failureC,5,27,point,C,C,unavailable,0.0054,0,0,C indisponible
+hash,failureC,5,28,point,A,C,unavailable,40.5737,40,0,C indisponible
+hash,failureC,5,29,write,C,C,unavailable,0.0049,0,0,C indisponible
+hash,failureC,5,30,write,B,A,ok,24.6835,20,0,
+hash,failureC,5,31,point,A,C,unavailable,40.1685,40,0,C indisponible
+hash,failureC,5,32,regional,A,"A,B,C",unavailable,167.9254,60,22,C indisponible
+hash,failureC,5,33,write,C,A,ok,45.0352,40,0,
+hash,failureC,5,34,point,B,C,unavailable,25.1027,25,0,C indisponible
+hash,failureC,5,35,point,A,C,unavailable,40.0586,40,0,C indisponible
+hash,failureC,5,36,point,A,B,ok,21.68,20,30,2273
+hash,failureC,5,37,point,C,C,unavailable,0.0052,0,0,C indisponible
+hash,failureC,5,38,point,B,A,ok,21.6528,20,32,633589
+hash,failureC,5,39,write,B,A,ok,24.1496,20,0,
+hash,failureC,5,40,point,A,B,ok,21.8843,20,32,184736
+hash,failureC,5,41,point,A,A,ok,0.9253,0,30,10705
+hash,failureC,5,42,write,B,A,ok,25.6184,20,0,
+hash,failureC,5,43,write,C,B,ok,28.862,25,0,
+hash,failureC,5,44,point,B,A,ok,21.5045,20,32,493327
+hash,failureC,5,45,regional,A,"A,B,C",unavailable,166.4019,60,22,C indisponible
+hash,failureC,5,46,write,B,B,ok,5.4197,0,0,
+hash,failureC,5,47,point,B,B,ok,0.7317,0,32,532709
+hash,failureC,5,48,point,A,C,unavailable,40.2068,40,0,C indisponible
+hash,failureC,5,49,point,A,B,ok,22.1077,20,32,261764
+hash,failureC,5,50,point,A,C,unavailable,40.4576,40,0,C indisponible
+hash,failureC,5,51,point,B,A,ok,21.3346,20,32,653401
+hash,failureC,5,52,global,A,"A,B,C",unavailable,234.4641,60,24,C indisponible
+hash,failureC,5,53,point,C,B,ok,26.4625,25,32,746747
+hash,failureC,5,54,write,A,A,ok,4.2977,0,0,
+hash,failureC,5,55,point,B,B,ok,0.8007,0,31,400430
+hash,failureC,5,56,point,A,A,ok,0.6638,0,32,143542
+hash,failureC,5,57,point,A,C,unavailable,40.4649,40,0,C indisponible
+hash,failureC,5,58,point,A,C,unavailable,40.1734,40,0,C indisponible
+hash,failureC,5,59,write,B,C,unavailable,25.057,25,0,C indisponible
+hash,failureC,5,60,point,C,B,ok,26.6018,25,33,786494
+hash,failureC,5,61,point,B,B,ok,0.8719,0,33,617498
+hash,failureC,5,62,point,A,B,ok,21.4579,20,32,141179
+hash,failureC,5,63,point,B,C,unavailable,25.4094,25,0,C indisponible
+hash,failureC,5,64,point,B,B,ok,1.0547,0,32,357155
+hash,failureC,5,65,point,B,A,ok,21.2291,20,33,409792
+hash,failureC,5,66,global,B,"A,B,C",unavailable,227.5379,45,24,C indisponible
+hash,failureC,5,67,point,B,C,unavailable,25.257,25,0,C indisponible
+hash,failureC,5,68,write,A,C,unavailable,40.4367,40,0,C indisponible
+hash,failureC,5,69,write,A,A,ok,5.2416,0,0,
+hash,failureC,5,70,write,A,B,ok,25.0614,20,0,
+hash,failureC,5,71,regional,A,"A,B,C",unavailable,169.9068,60,22,C indisponible
+hash,failureC,5,72,write,B,A,ok,25.2082,20,0,
+hash,failureC,5,73,point,C,C,unavailable,0.0053,0,0,C indisponible
+hash,failureC,5,74,point,C,A,ok,41.4413,40,32,941611
+hash,failureC,5,75,global,A,"A,B,C",unavailable,248.2174,60,24,C indisponible
+hash,failureC,5,76,global,B,"A,B,C",unavailable,216.6829,45,24,C indisponible
+hash,failureC,5,77,write,A,C,unavailable,40.2476,40,0,C indisponible
+hash,failureC,5,78,point,B,B,ok,1.2592,0,33,531095
+hash,failureC,5,79,point,B,B,ok,0.7527,0,32,626471
+hash,failureC,5,80,point,A,A,ok,0.7254,0,32,329587
+hash,failureC,5,81,write,B,A,ok,25.4982,20,0,
+hash,failureC,5,82,point,A,B,ok,21.6768,20,32,297812
+hash,failureC,5,83,global,B,"A,B,C",unavailable,224.7833,45,24,C indisponible
+hash,failureC,5,84,point,A,B,ok,21.6373,20,32,277256
+hash,failureC,5,85,point,C,C,unavailable,0.0052,0,0,C indisponible
+hash,failureC,5,86,write,C,C,unavailable,0.0025,0,0,C indisponible
+hash,failureC,5,87,regional,C,"A,B,C",unavailable,169.4275,65,22,C indisponible
+hash,failureC,5,88,global,A,"A,B,C",unavailable,236.5771,60,24,C indisponible
+hash,failureC,5,89,point,B,B,ok,1.1607,0,32,628448
+hash,failureC,5,90,write,C,A,ok,44.8936,40,0,
+hash,failureC,5,91,regional,A,"A,B,C",unavailable,165.0988,60,22,C indisponible
+hash,failureC,5,92,write,A,C,unavailable,40.2974,40,0,C indisponible
+hash,failureC,5,93,point,A,C,unavailable,40.5322,40,0,C indisponible
+hash,failureC,5,94,point,C,C,unavailable,0.0024,0,0,C indisponible
+hash,failureC,5,95,write,C,C,unavailable,0.0028,0,0,C indisponible
+hash,failureC,5,96,regional,B,"A,B,C",unavailable,152.1894,45,22,C indisponible
+hash,failureC,5,97,write,B,B,ok,4.0108,0,0,
+hash,failureC,5,98,point,B,B,ok,0.7428,0,31,660773
+hash,failureC,5,99,regional,C,"A,B,C",unavailable,169.3227,65,22,C indisponible

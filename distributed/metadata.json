@@ -1,0 +1,94 @@
+{
+  "n": 1000000,
+  "reps": 5,
+  "host": "Windows-10-10.0.26200-SP0",
+  "settings": {
+    "A": [
+      [
+        "fsync",
+        "on",
+        null
+      ],
+      [
+        "server_version",
+        "18.7 (Debian 18.7-1.pgdg12+5)",
+        null
+      ],
+      [
+        "shared_buffers",
+        "16384",
+        "8kB"
+      ],
+      [
+        "synchronous_commit",
+        "on",
+        null
+      ],
+      [
+        "work_mem",
+        "4096",
+        "kB"
+      ]
+    ],
+    "B": [
+      [
+        "fsync",
+        "on",
+        null
+      ],
+      [
+        "server_version",
+        "18.7 (Debian 18.7-1.pgdg12+5)",
+        null
+      ],
+      [
+        "shared_buffers",
+        "16384",
+        "8kB"
+      ],
+      [
+        "synchronous_commit",
+        "on",
+        null
+      ],
+      [
+        "work_mem",
+        "4096",
+        "kB"
+      ]
+    ],
+    "C": [
+      [
+        "fsync",
+        "on",
+        null
+      ],
+      [
+        "server_version",
+        "18.7 (Debian 18.7-1.pgdg12+5)",
+        null
+      ],
+      [
+        "shared_buffers",
+        "16384",
+        "8kB"
+      ],
+      [
+        "synchronous_commit",
+        "on",
+        null
+      ],
+      [
+        "work_mem",
+        "4096",
+        "kB"
+      ]
+    ]
+  },
+  "latency_ms": {
+    "AB": 20,
+    "AC": 40,
+    "BC": 25
+  },
+  "model": "sequential simulated RTT per remote logical request; real SQL/transactions; local RTT not injected; bytes approximate textual result payload only, not wire bytes; 50 point 10 regional 10 global 30 inserts; hotA 80% origin A; seed=20261130+rep; static dimensions fully replicated; no order replicas; global queries contact all nodes; regional queries routed locally for region and fan-out for hash; unavailable node C stopped via Docker"
+}

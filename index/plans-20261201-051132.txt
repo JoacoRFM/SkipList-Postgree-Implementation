@@ -1,0 +1,186 @@
+
+D3 100000 seq W1
+Seq Scan on bench_data  (cost=0.00..1714.00 rows=1 width=4) (actual time=0.491..3.119 rows=1.00 loops=1)
+  Filter: (id = 228191395)
+  Rows Removed by Filter: 99999
+  Buffers: local hit=464
+Planning:
+  Buffers: shared hit=5
+Planning Time: 0.036 ms
+Execution Time: 3.127 ms
+
+D3 100000 seq W4
+Seq Scan on bench_data  (cost=0.00..1964.00 rows=96 width=4) (actual time=0.016..4.123 rows=100.00 loops=1)
+  Filter: ((id >= 160289422) AND (id <= 161246626))
+  Rows Removed by Filter: 99900
+  Buffers: local hit=464
+Planning:
+  Buffers: shared hit=6
+Planning Time: 0.036 ms
+Execution Time: 4.134 ms
+
+D3 100000 btree W1
+Index Only Scan using bench_data_idx on bench_data  (cost=0.29..8.31 rows=1 width=4) (actual time=0.017..0.017 rows=1.00 loops=1)
+  Index Cond: (id = 228191395)
+  Heap Fetches: 1
+  Index Searches: 1
+  Buffers: local hit=1 read=2
+Planning:
+  Buffers: shared hit=4, local read=1
+Planning Time: 0.112 ms
+Execution Time: 0.033 ms
+
+D3 100000 btree W4
+Bitmap Heap Scan on bench_data  (cost=5.37..257.99 rows=105 width=4) (actual time=0.024..0.080 rows=100.00 loops=1)
+  Recheck Cond: ((id >= 160289422) AND (id <= 161246626))
+  Heap Blocks: exact=86
+  Buffers: local hit=87 read=1
+  ->  Bitmap Index Scan on bench_data_idx  (cost=0.00..5.34 rows=105 width=0) (actual time=0.014..0.014 rows=100.00 loops=1)
+        Index Cond: ((id >= 160289422) AND (id <= 161246626))
+        Index Searches: 1
+        Buffers: local hit=1 read=1
+Planning Time: 0.030 ms
+Execution Time: 0.089 ms
+
+D3 100000 skiplist W1
+Tid Scan on bench_data  (cost=0.02..4.03 rows=1 width=4) (actual time=0.008..0.008 rows=1.00 loops=1)
+  TID Cond: (ctid = (InitPlan 1).col1)
+  Buffers: local hit=1
+  InitPlan 1
+    ->  Result  (cost=0.00..0.01 rows=1 width=6) (actual time=0.002..0.003 rows=1.00 loops=1)
+Planning:
+  Buffers: shared hit=7
+Planning Time: 0.059 ms
+Execution Time: 0.052 ms
+
+D3 100000 skiplist W4
+Tid Scan on bench_data  (cost=5.03..45.13 rows=10 width=4) (actual time=0.040..0.094 rows=100.00 loops=1)
+  TID Cond: (ctid = ANY ((InitPlan 1).col1))
+  Buffers: local hit=100
+  InitPlan 1
+    ->  ProjectSet  (cost=0.00..5.02 rows=1000 width=6) (actual time=0.020..0.025 rows=100.00 loops=1)
+          ->  Result  (cost=0.00..0.01 rows=1 width=0) (actual time=0.000..0.000 rows=1.00 loops=1)
+Planning:
+  Buffers: shared hit=46
+Planning Time: 0.086 ms
+Execution Time: 0.118 ms
+
+D3 500000 seq W1
+Seq Scan on bench_data  (cost=0.00..8506.00 rows=1 width=4) (actual time=1.786..18.922 rows=1.00 loops=1)
+  Filter: (id = 238849180)
+  Rows Removed by Filter: 499999
+  Buffers: local read=2256
+Planning Time: 0.032 ms
+Execution Time: 18.936 ms
+
+D3 500000 seq W4
+Seq Scan on bench_data  (cost=0.00..9756.00 rows=109 width=4) (actual time=0.020..20.413 rows=100.00 loops=1)
+  Filter: ((id >= 863139721) AND (id <= 863362367))
+  Rows Removed by Filter: 499900
+  Buffers: local read=2256
+Planning Time: 0.037 ms
+Execution Time: 20.433 ms
+
+D3 500000 btree W1
+Index Only Scan using bench_data_idx on bench_data  (cost=0.42..8.44 rows=1 width=4) (actual time=0.024..0.024 rows=1.00 loops=1)
+  Index Cond: (id = 238849180)
+  Heap Fetches: 1
+  Index Searches: 1
+  Buffers: local read=4
+Planning:
+  Buffers: shared hit=4, local read=1
+Planning Time: 0.068 ms
+Execution Time: 0.033 ms
+
+D3 500000 btree W4
+Bitmap Heap Scan on bench_data  (cost=5.48..346.91 rows=103 width=4) (actual time=0.034..0.210 rows=100.00 loops=1)
+  Recheck Cond: ((id >= 863139721) AND (id <= 863362367))
+  Heap Blocks: exact=97
+  Buffers: local hit=40 read=61
+  ->  Bitmap Index Scan on bench_data_idx  (cost=0.00..5.45 rows=103 width=0) (actual time=0.018..0.019 rows=100.00 loops=1)
+        Index Cond: ((id >= 863139721) AND (id <= 863362367))
+        Index Searches: 1
+        Buffers: local hit=1 read=3
+Planning Time: 0.027 ms
+Execution Time: 0.219 ms
+
+D3 500000 skiplist W1
+Tid Scan on bench_data  (cost=0.02..4.03 rows=1 width=4) (actual time=0.016..0.016 rows=1.00 loops=1)
+  TID Cond: (ctid = (InitPlan 1).col1)
+  Buffers: local read=1
+  InitPlan 1
+    ->  Result  (cost=0.00..0.01 rows=1 width=6) (actual time=0.002..0.002 rows=1.00 loops=1)
+Planning:
+  Buffers: shared hit=2
+Planning Time: 0.045 ms
+Execution Time: 0.023 ms
+
+D3 500000 skiplist W4
+Tid Scan on bench_data  (cost=5.03..45.13 rows=10 width=4) (actual time=0.035..0.200 rows=100.00 loops=1)
+  TID Cond: (ctid = ANY ((InitPlan 1).col1))
+  Buffers: local hit=43 read=57
+  InitPlan 1
+    ->  ProjectSet  (cost=0.00..5.02 rows=1000 width=6) (actual time=0.012..0.018 rows=100.00 loops=1)
+          ->  Result  (cost=0.00..0.01 rows=1 width=0) (actual time=0.000..0.000 rows=1.00 loops=1)
+Planning Time: 0.021 ms
+Execution Time: 0.209 ms
+
+D3 1000000 seq W1
+Seq Scan on bench_data  (cost=0.00..16932.00 rows=1 width=4) (actual time=3.088..33.489 rows=1.00 loops=1)
+  Filter: (id = 111645029)
+  Rows Removed by Filter: 999999
+  Buffers: local read=4432
+Planning Time: 0.022 ms
+Execution Time: 33.498 ms
+
+D3 1000000 seq W4
+Seq Scan on bench_data  (cost=0.00..19432.00 rows=105 width=4) (actual time=0.241..39.237 rows=100.00 loops=1)
+  Filter: ((id >= 222877243) AND (id <= 222982774))
+  Rows Removed by Filter: 999900
+  Buffers: local read=4432
+Planning Time: 0.029 ms
+Execution Time: 39.255 ms
+
+D3 1000000 btree W1
+Index Only Scan using bench_data_idx on bench_data  (cost=0.42..8.44 rows=1 width=4) (actual time=0.026..0.026 rows=1.00 loops=1)
+  Index Cond: (id = 111645029)
+  Heap Fetches: 1
+  Index Searches: 1
+  Buffers: local read=4
+Planning:
+  Buffers: shared hit=4, local read=1
+Planning Time: 0.104 ms
+Execution Time: 0.033 ms
+
+D3 1000000 btree W4
+Bitmap Heap Scan on bench_data  (cost=5.47..365.26 rows=102 width=4) (actual time=0.037..0.267 rows=100.00 loops=1)
+  Recheck Cond: ((id >= 222877243) AND (id <= 222982774))
+  Heap Blocks: exact=100
+  Buffers: local hit=32 read=71
+  ->  Bitmap Index Scan on bench_data_idx  (cost=0.00..5.44 rows=102 width=0) (actual time=0.019..0.019 rows=100.00 loops=1)
+        Index Cond: ((id >= 222877243) AND (id <= 222982774))
+        Index Searches: 1
+        Buffers: local hit=1 read=2
+Planning Time: 0.027 ms
+Execution Time: 0.278 ms
+
+D3 1000000 skiplist W1
+Tid Scan on bench_data  (cost=0.02..4.03 rows=1 width=4) (actual time=0.017..0.017 rows=1.00 loops=1)
+  TID Cond: (ctid = (InitPlan 1).col1)
+  Buffers: local read=1
+  InitPlan 1
+    ->  Result  (cost=0.00..0.01 rows=1 width=6) (actual time=0.003..0.003 rows=1.00 loops=1)
+Planning:
+  Buffers: shared hit=2
+Planning Time: 0.057 ms
+Execution Time: 0.025 ms
+
+D3 1000000 skiplist W4
+Tid Scan on bench_data  (cost=5.03..45.13 rows=10 width=4) (actual time=0.043..0.281 rows=100.00 loops=1)
+  TID Cond: (ctid = ANY ((InitPlan 1).col1))
+  Buffers: local hit=31 read=69
+  InitPlan 1
+    ->  ProjectSet  (cost=0.00..5.02 rows=1000 width=6) (actual time=0.015..0.022 rows=100.00 loops=1)
+          ->  Result  (cost=0.00..0.01 rows=1 width=0) (actual time=0.000..0.000 rows=1.00 loops=1)
+Planning Time: 0.025 ms
+Execution Time: 0.293 ms

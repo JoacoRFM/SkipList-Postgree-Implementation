@@ -1,0 +1,25 @@
+strategy	scenario	type	attempts	successes	availability_pct	median_success_ms	median_success_rtt_ms	median_returned_payload_bytes
+hash	failureC	global	50	0	0.0			
+hash	failureC	point	250	172	68.8	21.636400000000002	20.0	32.0
+hash	failureC	regional	50	0	0.0			
+hash	failureC	write	150	106	70.66666666666667	25.4588	20.0	0.0
+hash	hotA	global	50	50	100.0	322.08025	60.0	36.0
+hash	hotA	point	250	250	100.0	21.616999999999997	20.0	32.0
+hash	hotA	regional	50	50	100.0	220.6905	60.0	33.0
+hash	hotA	write	150	150	100.0	25.2483	20.0	0.0
+hash	normal	global	50	50	100.0	324.9826	60.0	36.0
+hash	normal	point	250	250	100.0	21.69915	20.0	32.0
+hash	normal	regional	50	50	100.0	216.63635	60.0	33.0
+hash	normal	write	150	150	100.0	25.4571	20.0	0.0
+region	failureC	global	50	0	0.0			
+region	failureC	point	250	168	67.2	0.76575	0.0	32.0
+region	failureC	regional	50	33	66.0	88.8683	0.0	12.0
+region	failureC	write	150	97	64.66666666666667	4.3835	0.0	0.0
+region	hotA	global	50	50	100.0	307.9883	60.0	36.0
+region	hotA	point	250	250	100.0	0.7084	0.0	32.0
+region	hotA	regional	50	50	100.0	86.91205	0.0	12.0
+region	hotA	write	150	150	100.0	4.24275	0.0	0.0
+region	normal	global	50	50	100.0	299.7328	60.0	36.0
+region	normal	point	250	250	100.0	0.7235499999999999	0.0	32.0
+region	normal	regional	50	50	100.0	86.159	0.0	12.0
+region	normal	write	150	150	100.0	4.20045	0.0	0.0

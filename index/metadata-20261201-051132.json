@@ -1,0 +1,67 @@
+{
+  "settings": [
+    [
+      "effective_cache_size",
+      "524288",
+      "8kB"
+    ],
+    [
+      "fsync",
+      "on",
+      null
+    ],
+    [
+      "jit",
+      "off",
+      null
+    ],
+    [
+      "maintenance_work_mem",
+      "65536",
+      "kB"
+    ],
+    [
+      "max_parallel_workers_per_gather",
+      "0",
+      null
+    ],
+    [
+      "server_version",
+      "18.7 (Debian 18.7-1.pgdg12+5)",
+      null
+    ],
+    [
+      "shared_buffers",
+      "16384",
+      "8kB"
+    ],
+    [
+      "synchronous_commit",
+      "on",
+      null
+    ],
+    [
+      "work_mem",
+      "4096",
+      "kB"
+    ]
+  ],
+  "host": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.9",
+  "families": [
+    "D3"
+  ],
+  "sizes": [
+    100000,
+    500000,
+    1000000
+  ],
+  "reps": 5,
+  "quick": false,
+  "seed_data": "20261130+N",
+  "seed_ops": "20261201+N",
+  "skew": "80% from first 20% of keys; 20% from remaining",
+  "range_rows": 100,
+  "timing": "wall time including one function call per workload; serial SQL per operation; warm data after ANALYZE and scan; no forced cold cache; build separate; insertion one transaction",
+  "memory": "allocated total_bytes of skiplist_backend; B-tree relation bytes on disk"
+}
