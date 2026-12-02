@@ -217,8 +217,6 @@ Con `failureC`, las consultas globales fallan en ambas estrategias (0 % de dispo
 
 ## Limitaciones
 
-Es una implementación académica; conviene tener presente lo siguiente:
-
 - **No es un método de acceso real.** El planificador de PostgreSQL no la usa de forma automática: hay que invocar las funciones `sl_*` explícitamente.
 - **Por sesión y volátil.** Cada conexión tiene su propia lista; se pierde al cerrar la sesión y hay que reconstruirla con `sl_build`.
 - **No sigue los cambios de la tabla.** `UPDATE`, `DELETE` y `VACUUM` no se reflejan: un `ctid` puede quedar obsoleto. Tras modificaciones, hay que reconstruir o llamar a `sl_insert` manualmente.
